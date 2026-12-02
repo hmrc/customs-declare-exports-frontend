@@ -48,7 +48,7 @@ class CountryHelperSpec extends UnitSpec with Injector {
     }
 
     "get the full name for a country when a short name is not available" in {
-      countryHelper.getShortNameForCountryCode("NC").get mustBe "New Caledonia, Including Loyalty Islands (Lifou, Mare and Ouvea)"
+      countryHelper.getShortNameForCountryCode("NC").get mustBe "New Caledonia: including Loyalty Islands (Lifou, Mare and Ouvea)"
     }
   }
 }

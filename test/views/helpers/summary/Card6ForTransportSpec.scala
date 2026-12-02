@@ -254,7 +254,13 @@ class Card6ForTransportSpec extends UnitViewSpec with ExportsTestHelper with Inj
       val row = view.getElementsByClass(activeTransportCountry)
 
       val call = Some(TransportCountryController.displayPage)
-      checkSummaryRow(row, "transport.registrationCountry", "United Kingdom, Great Britain, Northern Ireland", call, "transport.registrationCountry")
+      checkSummaryRow(
+        row,
+        "transport.registrationCountry",
+        "United Kingdom: Great Britain and Northern Ireland",
+        call,
+        "transport.registrationCountry"
+      )
     }
 
     "not display an 'transport-country' row if question not answered" in {
