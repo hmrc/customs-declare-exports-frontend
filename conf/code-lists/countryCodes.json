@@ -1,1287 +1,1227 @@
 [
   {
-    "en": "Andorra",
-    "cy": "Andorra",
-    "code": "AD"
+    "code": "AD",
+    "en": "Andorra - Country with which the EU has a Customs Union",
+    "cy": "Andorra - Gwlad y mae gan yr UE Undeb Tollau â hi"
   },
   {
-    "en": "United Arab Emirates (the) - Abu Dhabi, Ajman, Dubai, Fujairah, Ras al Khaimah, Sharjah and Umm al Qaiwain",
-    "cy": "Yr Emiradau Arabaidd Unedig - Abu Dhabi, Ajman, Dubai, Fujairah, Ras al Khaimah, Sharjah and Umm al Qaiwain",
-    "code": "AE"
+    "code": "AE",
+    "en": "United Arab Emirates, The: Abu Dhabi, Ajman, Dubai, Fujairah, Ras al Khaimah, Sharjah and Umm al Qaiwain",
+    "cy": "Yr Emiradau Arabaidd Unedig - Abu Dhabi, Ajman, Dubai, Fujairah, Ras al Khaimah, Sharjah and Umm al Qaiwain"
   },
   {
+    "code": "AF",
     "en": "Afghanistan",
-    "cy": "Affganistan",
-    "code": "AF"
+    "cy": "Affganistan"
   },
   {
+    "code": "AG",
     "en": "Antigua and Barbuda",
-    "cy": "Antigua a Barbuda",
-    "code": "AG"
+    "cy": "Antigua a Barbuda"
   },
   {
+    "code": "AI",
     "en": "Anguilla",
-    "cy": "Anguilla",
-    "code": "AI"
+    "cy": "Anguilla"
   },
   {
+    "code": "AL",
     "en": "Albania",
-    "cy": "Albania",
-    "code": "AL"
+    "cy": "Albania"
   },
   {
+    "code": "AM",
     "en": "Armenia",
-    "cy": "Armenia",
-    "code": "AM"
+    "cy": "Armenia"
   },
   {
-    "en": "Angola including Cabinda",
-    "cy": "Angola gan gynnwys Cabinda",
-    "code": "AO"
+    "code": "AO",
+    "en": "Angola: including Cabinda",
+    "cy": "Angola gan gynnwys Cabinda"
   },
   {
-    "en": "Antarctica - Territory south of 60 degree south latitude; not including the French Southern Territories (TF), Bouvet Island (BV), South Georgia and South Sandwich Islands (GS)",
-    "cy": "Antarctica - Tiriogaeth i\u2019r de o ledred 60 gradd i\u2019r de; heb gynnwys Y Tiriogaethau Deheuol Ffrengig (TF), Ynys Bouvet (BV), De Georgia a Ynysoedd Sandwich y De (GS)",
-    "code": "AQ"
+    "code": "AQ",
+    "en": "Antarctica: Territory south of 60 degrees south latitude; not including the French Southern Territories (TF), Bouvet Island (BV), South Georgia and South Sandwich Islands (GS)",
+    "cy": "Antarctica: Tiriogaeth i’r de o 60 gradd lledred deheuol; heb gynnwys Tiriogaethau Deheuol Ffrainc (TF), Ynys Bouvet (BV), De Georgia ac Ynysoedd Sandwich y De (GS)"
   },
   {
+    "code": "AR",
     "en": "Argentina",
-    "cy": "Yr Ariannin",
-    "code": "AR"
+    "cy": "Yr Ariannin"
   },
   {
+    "code": "AS",
     "en": "American Samoa",
-    "cy": "Samoa Americanaidd",
-    "code": "AS"
+    "cy": "Samoa Americanaidd"
   },
   {
+    "code": "AT",
     "en": "Austria",
-    "cy": "Awstria",
-    "code": "AT"
+    "cy": "Awstria"
   },
   {
+    "code": "AU",
     "en": "Australia",
-    "cy": "Awstralia",
-    "code": "AU"
+    "cy": "Awstralia"
   },
   {
+    "code": "AW",
     "en": "Aruba",
-    "cy": "Aruba",
-    "code": "AW"
+    "cy": "Aruba"
   },
   {
+    "code": "AZ",
     "en": "Azerbaijan",
-    "cy": "Azerbaijan",
-    "code": "AZ"
+    "cy": "Azerbaijan"
   },
   {
+    "code": "BA",
     "en": "Bosnia and Herzegovina",
-    "cy": "Bosnia a Herzegovina",
-    "code": "BA"
+    "cy": "Bosnia a Herzegovina"
   },
   {
+    "code": "BB",
     "en": "Barbados",
-    "cy": "Barbados",
-    "code": "BB"
+    "cy": "Barbados"
   },
   {
+    "code": "BD",
     "en": "Bangladesh",
-    "cy": "Bangladesh",
-    "code": "BD"
+    "cy": "Bangladesh"
   },
   {
+    "code": "BE",
     "en": "Belgium",
-    "cy": "Gwlad Belg",
-    "code": "BE"
+    "cy": "Gwlad Belg"
   },
   {
+    "code": "BF",
     "en": "Burkina Faso",
-    "cy": "Burkina Faso",
-    "code": "BF"
+    "cy": "Burkina Faso"
   },
   {
+    "code": "BG",
     "en": "Bulgaria",
-    "cy": "Bwlgaria",
-    "code": "BG"
+    "cy": "Bwlgaria"
   },
   {
+    "code": "BH",
     "en": "Bahrain",
-    "cy": "Bahrain",
-    "code": "BH"
+    "cy": "Bahrain"
   },
   {
+    "code": "BI",
     "en": "Burundi",
-    "cy": "Burundi",
-    "code": "BI"
+    "cy": "Burundi"
   },
   {
+    "code": "BJ",
     "en": "Benin",
-    "cy": "Benin",
-    "code": "BJ"
+    "cy": "Benin"
   },
   {
+    "code": "BL",
     "en": "Saint Barthelemy",
-    "cy": "St Barth\u00e9lemy",
-    "code": "BL"
+    "cy": "St Barthélemy"
   },
   {
+    "code": "BM",
     "en": "Bermuda",
-    "cy": "Bermuda",
-    "code": "BM"
+    "cy": "Bermuda"
   },
   {
-    "en": "Brunei Darussalam, Often referred to as Brunei",
-    "cy": "Brunei Darussalam, a elwir yn aml yn Brunei",
-    "code": "BN"
+    "code": "BN",
+    "en": "Brunei Darussalam (often referred to as Brunei)",
+    "cy": "Brunei Darussalam, a elwir yn aml yn Brunei"
   },
   {
-    "en": "Bolivia (Plurinational State of), Often referred to as Bolivia",
-    "cy": "Bolivia (Gwladwriaeth Amlgenhedlig), a elwir yn aml yn Bolivia",
-    "code": "BO"
+    "code": "BO",
+    "en": "Bolivia, Plurinational State of",
+    "cy": "Gwladwriaeth Amlgenedlaethol Bolivia"
   },
   {
+    "code": "BQ",
     "en": "Bonaire, Sint Eustatius and Saba",
-    "cy": "Bonaire, Sint Eustatius a Saba",
-    "code": "BQ"
+    "cy": "Bonaire, Sint Eustatius a Saba"
   },
   {
+    "code": "BR",
     "en": "Brazil",
-    "cy": "Brasil",
-    "code": "BR"
+    "cy": "Brasil"
   },
   {
-    "en": "Bahamas (the)",
-    "cy": "(Y) Bahamas",
-    "code": "BS"
+    "code": "BS",
+    "en": "Bahamas, The",
+    "cy": "(Y) Bahamas"
   },
   {
+    "code": "BT",
     "en": "Bhutan",
-    "cy": "Bhutan",
-    "code": "BT"
+    "cy": "Bhutan"
   },
   {
+    "code": "BV",
     "en": "Bouvet Island",
-    "cy": "Ynys Bouvet",
-    "code": "BV"
+    "cy": "Ynys Bouvet"
   },
   {
+    "code": "BW",
     "en": "Botswana",
-    "cy": "Botswana",
-    "code": "BW"
+    "cy": "Botswana"
   },
   {
-    "en": "Belarus, Often referred to as Belorussia",
-    "cy": "Belarus, a elwir yn aml yn Belorussia",
-    "code": "BY"
+    "code": "BY",
+    "en": "Belarus",
+    "cy": "Belarws"
   },
   {
+    "code": "BZ",
     "en": "Belize",
-    "cy": "Belize",
-    "code": "BZ"
+    "cy": "Belize"
   },
   {
+    "code": "CA",
     "en": "Canada",
-    "cy": "Canada",
-    "code": "CA"
+    "cy": "Canada"
   },
   {
-    "en": "Cocos (Keeling) Islands (the)",
-    "cy": "(Yr) Ynysoedd Cocos (Keeling)",
-    "code": "CC"
+    "code": "CC",
+    "en": "Cocos (Keeling) Islands, The",
+    "cy": "(Yr) Ynysoedd Cocos (Keeling)"
   },
   {
-    "en": "Congo (the Democratic Republic of the), Formerly Zaire",
-    "cy": "Congo (Gweriniaeth Ddemocrataidd), a alwyd yn Zaire yn gynt",
-    "code": "CD"
+    "code": "CD",
+    "en": "Congo, The Democratic Republic of the (often referred to as DR Congo)",
+    "cy": "Gweriniaeth Ddemocrataidd Congo (y cyfeirir ati’n aml fel DR Congo)"
   },
   {
-    "en": "Central African Republic (the)",
-    "cy": "Gweriniaeth Canolbarth Affrica",
-    "code": "CF"
+    "code": "CF",
+    "en": "Central African Republic, The",
+    "cy": "Gweriniaeth Canolbarth Affrica"
   },
   {
-    "en": "Congo (the)",
-    "cy": "(Y) Congo",
-    "code": "CG"
+    "code": "CG",
+    "en": "Congo, The Republic of the",
+    "cy": "Gweriniaeth Ddemocrataidd Congo"
   },
   {
-    "en": "Switzerland, Including the German territory of Busingen and the Italian municipality of Campione d\u2019Italia",
-    "cy": "Y Swistir, gan gynnwys tiriogaeth Almaenig Busingen a bwrdeistref Eidalaidd Campione d\u2019Italia",
-    "code": "CH"
+    "code": "CH",
+    "en": "Switzerland: including the German territory of Busingen",
+    "cy": "Y Swistir: gan gynnwys tiriogaeth Busingen yn yr Almaen"
   },
   {
-    "en": "Cote d\u2019Ivoire, Often referred to as Ivory Coast",
-    "cy": "Cote d\u2019Ivoire, a elwir yn aml Y Traeth Ifori (Ivory Coast)",
-    "code": "CI"
+    "code": "CI",
+    "en": "Cote d’Ivoire (often referred to as Ivory Coast)",
+    "cy": "Cote d’Ivoire, a elwir yn aml Y Traeth Ifori (Ivory Coast)"
   },
   {
-    "en": "Cook Islands (the)",
-    "cy": "Ynysoedd Cook",
-    "code": "CK"
+    "code": "CK",
+    "en": "Cook Islands, The",
+    "cy": "Ynysoedd Cook"
   },
   {
+    "code": "CL",
     "en": "Chile",
-    "cy": "Chile",
-    "code": "CL"
+    "cy": "Chile"
   },
   {
+    "code": "CM",
     "en": "Cameroon",
-    "cy": "Cameroon",
-    "code": "CM"
+    "cy": "Cameroon"
   },
   {
+    "code": "CN",
     "en": "China",
-    "cy": "Tsieina",
-    "code": "CN"
+    "cy": "Tsieina"
   },
   {
+    "code": "CO",
     "en": "Colombia",
-    "cy": "Colombia",
-    "code": "CO"
+    "cy": "Colombia"
   },
   {
+    "code": "CR",
     "en": "Costa Rica",
-    "cy": "Costa Rica",
-    "code": "CR"
+    "cy": "Costa Rica"
   },
   {
+    "code": "CU",
     "en": "Cuba",
-    "cy": "Ciwba",
-    "code": "CU"
+    "cy": "Ciwba"
   },
   {
-    "en": "Cape Verde",
-    "cy": "Cabo Verde",
-    "code": "CV"
+    "code": "CV",
+    "en": "Cape Verde (also referred to as Cabo Verde)",
+    "cy": "Cape Verde (y cyfeirir ati hefyd fel Cabo Verde)"
   },
   {
+    "code": "CW",
     "en": "Curacao",
-    "cy": "Curacao",
-    "code": "CW"
+    "cy": "Curacao"
   },
   {
+    "code": "CX",
     "en": "Christmas Island",
-    "cy": "Ynys y Nadolig",
-    "code": "CX"
+    "cy": "Ynys y Nadolig"
   },
   {
+    "code": "CY",
     "en": "Cyprus",
-    "cy": "Cyprus",
-    "code": "CY"
+    "cy": "Cyprus"
   },
   {
-    "en": "Czech Republic",
-    "cy": "Y Weriniaeth Tsiec",
-    "code": "CZ"
+    "code": "CZ",
+    "en": "Czechia (often to referred to as Czech Republic)",
+    "cy": "Tsiec (y cyfeirir ati’n aml fel y Weriniaeth Tsiec)"
   },
   {
-    "en": "Germany, Including the island of Heligoland; excluding the territory of Busingen",
-    "cy": "Yr Almaen, gan gynnwys ynys Heligoland; ac eithrio tiriogaeth Busingen",
-    "code": "DE"
+    "code": "DE",
+    "en": "Germany: including the island of Heligoland; excluding the territory of Busingen",
+    "cy": "Yr Almaen, gan gynnwys ynys Heligoland; ac eithrio tiriogaeth Busingen"
   },
   {
+    "code": "DJ",
     "en": "Djibouti",
-    "cy": "Djibouti",
-    "code": "DJ"
+    "cy": "Djibouti"
   },
   {
+    "code": "DK",
     "en": "Denmark",
-    "cy": "Denmarc",
-    "code": "DK"
+    "cy": "Denmarc"
   },
   {
+    "code": "DM",
     "en": "Dominica",
-    "cy": "Dominica",
-    "code": "DM"
+    "cy": "Dominica"
   },
   {
-    "en": "Dominican Republic (the)",
-    "cy": "Gweriniaeth Dominica",
-    "code": "DO"
+    "code": "DO",
+    "en": "Dominican Republic, The",
+    "cy": "Gweriniaeth Dominica"
   },
   {
+    "code": "DZ",
     "en": "Algeria",
-    "cy": "Algeria",
-    "code": "DZ"
+    "cy": "Algeria"
   },
   {
-    "en": "Ecuador, Including the Galapagos Islands",
-    "cy": "Ecwador, gan gynnwys Ynysoedd y Galapagos",
-    "code": "EC"
+    "code": "EC",
+    "en": "Ecuador: including the Galapagos Islands",
+    "cy": "Ecwador, gan gynnwys Ynysoedd y Galapagos"
   },
   {
+    "code": "EE",
     "en": "Estonia",
-    "cy": "Estonia",
-    "code": "EE"
+    "cy": "Estonia"
   },
   {
+    "code": "EG",
     "en": "Egypt",
-    "cy": "Yr Aifft",
-    "code": "EG"
+    "cy": "Yr Aifft"
   },
   {
+    "code": "EH",
     "en": "Western Sahara",
-    "cy": "Gorllewin Sahara",
-    "code": "EH"
+    "cy": "Gorllewin Sahara"
   },
   {
+    "code": "ER",
     "en": "Eritrea",
-    "cy": "Eritrea",
-    "code": "ER"
+    "cy": "Eritrea"
   },
   {
-    "en": "Spain, Including the Balearic Islands and the Canary Islands; excluding Ceuta (XC) and Melilla (XL)",
-    "cy": "Sbaen, gan gynnwys yr Ynysoedd Baleares a\u2019r Ynysoedd Dedwydd; ac eithrio Ceuta (XC) a Melilla (XL)",
-    "code": "ES"
+    "code": "ES",
+    "en": "Spain: including the Balearic Islands and the Canary Islands; excluding Ceuta (XC) and Melilla (XL)",
+    "cy": "Sbaen, gan gynnwys yr Ynysoedd Baleares a’r Ynysoedd Dedwydd; ac eithrio Ceuta (XC) a Melilla (XL)"
   },
   {
+    "code": "ET",
     "en": "Ethiopia",
-    "cy": "Ethiopia",
-    "code": "ET"
+    "cy": "Ethiopia"
   },
   {
-    "en": "Finland, Including the Aland Islands",
-    "cy": "Y Ffindir, gan gynnwys Ynysoedd Aland",
-    "code": "FI"
+    "code": "EU",
+    "en": "European Union - Only permitted to be declared as a (DE 5/16) Country of Preferential Origin",
+    "cy": "Yr Undeb Ewropeaidd - Dim ond fel Gwlad Tarddiad Ffafraethol (DE 5/16) y caniateir ei ddatgan"
   },
   {
+    "code": "FI",
+    "en": "Finland: including the EU Special Fiscal Territoy of the Aland Islands",
+    "cy": "Y Ffindir: gan gynnwys Tiriogaeth Gyllidol Arbennig yr UE, sef Ynysoedd Åland"
+  },
+  {
+    "code": "FJ",
     "en": "Fiji",
-    "cy": "Ffiji",
-    "code": "FJ"
+    "cy": "Ffiji"
   },
   {
-    "en": "Falkland Islands (the)",
-    "cy": "Ynysoedd Falkland",
-    "code": "FK"
+    "code": "FK",
+    "en": "Falkland Islands, The",
+    "cy": "Ynysoedd Falkland"
   },
   {
-    "en": "Micronesia (Federated States of), Chuuk, Kosrae, Pohnpei and Yap",
-    "cy": "Micronesia (Taleithiau Ffederal), Chuuk, Kosrae, Pohnpei a Yap",
-    "code": "FM"
+    "code": "FM",
+    "en": "Micronesia, Federated States of: Chuuk, Kosrae, Pohnpei and Yap",
+    "cy": "Micronesia (Taleithiau Ffederal), Chuuk, Kosrae, Pohnpei a Yap"
   },
   {
-    "en": "Faroe Islands (the)",
-    "cy": "Ynysoedd Ffaro",
-    "code": "FO"
+    "code": "FO",
+    "en": "Faroe Islands, The",
+    "cy": "Ynysoedd Ffaro"
   },
   {
-    "en": "France, Including Monaco, the French overseas departments (French Guiana, Guadeloupe, Martinique and Reunion) and the French northern part of St Martin",
-    "cy": "Ffrainc, gan gynnwys Monaco, yr adrannau tramor Ffrengig (Guiana Ffrengig, Guadeloupe, Martinique a Reunion) a rhan ogleddol Ffrengig St Martin",
-    "code": "FR"
+    "code": "FR",
+    "en": "France: including Monaco, the French overseas departments (French Guiana, Guadeloupe, Martinique and Reunion) and the French northern part of St Martin Island",
+    "cy": "Ffrainc: gan gynnwys Monaco, adrannau tramor Ffrainc (Guiana Ffrengig, Guadeloupe, Martinique a Réunion) a rhan ogleddol Ffrengig Ynys St Martin"
   },
   {
+    "code": "GA",
     "en": "Gabon",
-    "cy": "Gabon",
-    "code": "GA"
+    "cy": "Gabon"
   },
   {
-    "en": "United Kingdom, Great Britain, Northern Ireland",
-    "cy": "Y Deyrnas Unedig, Prydain Fawr, Gogledd Iwerddon",
-    "code": "GB"
+    "code": "GB",
+    "en": "United Kingdom: Great Britain and Northern Ireland",
+    "cy": "Y Deyrnas Unedig (DU) Prydain Fawr a Gogledd Iwerddon"
   },
   {
-    "en": "Grenada, Including Southern Grenadines",
-    "cy": "Grenada, gan gynnwys y Grenadines Deheuol",
-    "code": "GD"
+    "code": "GD",
+    "en": "Grenada: including Southern Grenadines",
+    "cy": "Grenada, gan gynnwys y Grenadines Deheuol"
   },
   {
+    "code": "GE",
     "en": "Georgia",
-    "cy": "Georgia",
-    "code": "GE"
+    "cy": "Georgia"
   },
   {
-    "en": "Guernsey",
-    "cy": "Guernsey",
-    "code": "GG"
+    "code": "GG",
+    "en": "Guernsey - Crown Dependency treated as a Special Fiscal Territory of GB (only allowed on GB declarations. NI declarations must use country code GB)",
+    "cy": "Guernsey - Dibyniaeth y Goron sy’n cael ei thrin fel Tiriogaeth Gyllidol Arbennig Prydain Fawr (dim ond ar ddatganiadau Prydain Fawr y caniateir hyn. Mae’n rhaid defnyddio cod gwlad GB ar ddatganiadau Gogledd Iwerddon)"
   },
   {
+    "code": "GH",
     "en": "Ghana",
-    "cy": "Ghana",
-    "code": "GH"
+    "cy": "Ghana"
   },
   {
+    "code": "GI",
     "en": "Gibraltar",
-    "cy": "Gibraltar",
-    "code": "GI"
+    "cy": "Gibraltar"
   },
   {
+    "code": "GL",
     "en": "Greenland",
-    "cy": "Yr Ynys Las",
-    "code": "GL"
+    "cy": "Yr Ynys Las"
   },
   {
-    "en": "Gambia (the)",
-    "cy": "Y Gambia",
-    "code": "GM"
+    "code": "GM",
+    "en": "Gambia, The",
+    "cy": "Y Gambia"
   },
   {
+    "code": "GN",
     "en": "Guinea",
-    "cy": "Guinea",
-    "code": "GN"
+    "cy": "Guinea"
   },
   {
-    "en": "Desirade",
-    "cy": "Desirade",
-    "code": "GP"
-  },
-  {
+    "code": "GQ",
     "en": "Equatorial Guinea",
-    "cy": "Guinea Gyhydeddol",
-    "code": "GQ"
+    "cy": "Guinea Gyhydeddol"
   },
   {
+    "code": "GR",
     "en": "Greece",
-    "cy": "Gwlad Groeg",
-    "code": "GR"
+    "cy": "Gwlad Groeg"
   },
   {
+    "code": "GS",
     "en": "South Georgia and the South Sandwich Islands",
-    "cy": "De Georgia ac Ynysoedd Sandwich y De",
-    "code": "GS"
+    "cy": "De Georgia ac Ynysoedd Sandwich y De"
   },
   {
+    "code": "GT",
     "en": "Guatemala",
-    "cy": "Guatemala",
-    "code": "GT"
+    "cy": "Guatemala"
   },
   {
+    "code": "GU",
     "en": "Guam",
-    "cy": "Guam",
-    "code": "GU"
+    "cy": "Guam"
   },
   {
+    "code": "GW",
     "en": "Guinea-Bissau",
-    "cy": "Guinea-Bissau",
-    "code": "GW"
+    "cy": "Guinea-Bissau"
   },
   {
+    "code": "GY",
     "en": "Guyana",
-    "cy": "Guyana",
-    "code": "GY"
+    "cy": "Guyana"
   },
   {
-    "en": "Hong Kong, Hong Kong Special Administrative Region of the People\u2019s Republic of China",
-    "cy": "Hong Kong, Rhanbarth Gweinyddol Arbennig Hong Kong o Weriniaeth Pobl Tsieina",
-    "code": "HK"
+    "code": "HK",
+    "en": "Hong Kong (Hong Kong Special Administrative Region of the People’s Republic of China)",
+    "cy": "Hong Kong, Rhanbarth Gweinyddol Arbennig Hong Kong o Weriniaeth Pobl Tsieina"
   },
   {
+    "code": "HM",
     "en": "Heard Island and McDonald Islands",
-    "cy": "Ynys Heard ac Ynysoedd McDonald",
-    "code": "HM"
+    "cy": "Ynys Heard ac Ynysoedd McDonald"
   },
   {
-    "en": "Honduras, Including Swan Islands",
-    "cy": "Honduras, gan gynnwys Ynysoedd Swan",
-    "code": "HN"
+    "code": "HN",
+    "en": "Honduras: including Swan Islands",
+    "cy": "Honduras, gan gynnwys Ynysoedd Swan"
   },
   {
+    "code": "HR",
     "en": "Croatia",
-    "cy": "Croatia",
-    "code": "HR"
+    "cy": "Croatia"
   },
   {
+    "code": "HT",
     "en": "Haiti",
-    "cy": "Haiti",
-    "code": "HT"
+    "cy": "Haiti"
   },
   {
+    "code": "HU",
     "en": "Hungary",
-    "cy": "Hwngari",
-    "code": "HU"
+    "cy": "Hwngari"
   },
   {
+    "code": "ID",
     "en": "Indonesia",
-    "cy": "Indonesia",
-    "code": "ID"
+    "cy": "Indonesia"
   },
   {
+    "code": "IE",
     "en": "Ireland",
-    "cy": "Iwerddon",
-    "code": "IE"
+    "cy": "Iwerddon"
   },
   {
+    "code": "IL",
     "en": "Israel",
-    "cy": "Israel",
-    "code": "IL"
+    "cy": "Israel"
   },
   {
-    "en": "Isle of Man",
-    "cy": "Ynys Manaw",
-    "code": "IM"
+    "code": "IM",
+    "en": "Isle of Man - Crown Dependency not treated as a Special Fiscal Territory of GB (only allowed on GB declarations. NI declarations must use country code GB)",
+    "cy": "Ynys Manaw - Dibyniaeth y Goron nad yw’n cael ei thrin fel Tiriogaeth Gyllidol Arbennig Prydain Fawr (dim ond ar ddatganiadau Prydain Fawr y caniateir hyn. Mae’n rhaid defnyddio cod gwlad GB ar ddatganiadau Gogledd Iwerddon)"
   },
   {
+    "code": "IN",
     "en": "India",
-    "cy": "India",
-    "code": "IN"
+    "cy": "India"
   },
   {
-    "en": "British Indian Ocean Territory (the), Chagos Archipelago",
-    "cy": "Tiriogaeth Brydeinig Cefnfor India, Chagos Archipelago",
-    "code": "IO"
+    "code": "IO",
+    "en": "British Indian Ocean Territory, The: Chagos Archipelago",
+    "cy": "Tiriogaeth Brydeinig Cefnfor India, Chagos Archipelago"
   },
   {
+    "code": "IQ",
     "en": "Iraq",
-    "cy": "Irac",
-    "code": "IQ"
+    "cy": "Irac"
   },
   {
-    "en": "Iran (Islamic Republic of)",
-    "cy": "Gweriniaeth Islamaidd Iran",
-    "code": "IR"
+    "code": "IR",
+    "en": "Iran, Islamic Republic of",
+    "cy": "Gweriniaeth Islamaidd Iran"
   },
   {
+    "code": "IS",
     "en": "Iceland",
-    "cy": "Gwlad yr I\u00e2",
-    "code": "IS"
+    "cy": "Gwlad yr Iâ"
   },
   {
-    "en": "Italy, Including Livigno; excluding the municipality of Campione d\u2019Italia",
-    "cy": "Yr Eidal, gan gynnwys Livigno; ac eithrio bwrdeistref Campione d\u2019Italia",
-    "code": "IT"
+    "code": "IT",
+    "en": "Italy: including Livigno and the municipality of Campione d’Italia",
+    "cy": "Yr Eidal: gan gynnwys Livigno a bwrdeistref Campione d’Italia"
   },
   {
-    "en": "Jersey",
-    "cy": "Jersey",
-    "code": "JE"
+    "code": "JE",
+    "en": "Jersey - Crown Dependency treated as a Special Fiscal Territory of GB (only allowed on GB declarations. NI declarations must use country code GB)",
+    "cy": "Jersey - Dibyniaeth y Goron sy’n cael ei thrin fel Tiriogaeth Gyllidol Arbennig Prydain Fawr (dim ond ar ddatganiadau Prydain Fawr y caniateir hyn. Mae’n rhaid defnyddio cod gwlad GB ar ddatganiadau Gogledd Iwerddon)"
   },
   {
+    "code": "JM",
     "en": "Jamaica",
-    "cy": "Jamaica",
-    "code": "JM"
+    "cy": "Jamaica"
   },
   {
+    "code": "JO",
     "en": "Jordan",
-    "cy": "Gwlad yr Iorddonen",
-    "code": "JO"
+    "cy": "Gwlad yr Iorddonen"
   },
   {
+    "code": "JP",
     "en": "Japan",
-    "cy": "Japan",
-    "code": "JP"
+    "cy": "Japan"
   },
   {
+    "code": "KE",
     "en": "Kenya",
-    "cy": "Kenya",
-    "code": "KE"
+    "cy": "Kenya"
   },
   {
-    "en": "Kyrgyz Republic",
-    "cy": "Gweriniaeth Kyrgyz",
-    "code": "KG"
+    "code": "KG",
+    "en": "Kyrgyz Republic (often referred to as Kyrgyzstan)",
+    "cy": "Gweriniaeth Kyrgyzstan (y cyfeirir ati’n aml fel Kyrgyzstan)"
   },
   {
+    "code": "KH",
     "en": "Cambodia",
-    "cy": "Cambodia",
-    "code": "KH"
+    "cy": "Cambodia"
   },
   {
+    "code": "KI",
     "en": "Kiribati",
-    "cy": "Kiribati",
-    "code": "KI"
+    "cy": "Kiribati"
   },
   {
-    "en": "Comoros (the), Anjouan, Grande Comore and Moheli",
-    "cy": "Comoros, Anjouan, Grande Comore a Moheli",
-    "code": "KM"
+    "code": "KM",
+    "en": "Comoros, The: Anjouan, Grande Comore and Moheli",
+    "cy": "Comoros, Anjouan, Grande Comore a Moheli"
   },
   {
+    "code": "KN",
     "en": "Saint Kitts and Nevis",
-    "cy": "St Kitts a Nevis",
-    "code": "KN"
+    "cy": "St Kitts a Nevis"
   },
   {
-    "en": "Korea (the Democratic People\u2019s Republic of), Often referred to as North Korea",
-    "cy": "Korea (Gweriniaeth Ddemocrataidd Pobl), a elwir yn aml yn \u2018Gogledd Korea\u2019",
-    "code": "KP"
+    "code": "KP",
+    "en": "Korea, The Democratic People’s Republic of (often referred to as North Korea)",
+    "cy": "Korea (Gweriniaeth Ddemocrataidd Pobl), a elwir yn aml yn ‘Gogledd Korea’"
   },
   {
-    "en": "Korea (the Republic of), Often referred to as South Korea",
-    "cy": "Korea (Gweriniaeth), a elwir yn aml yn \u2018De Korea\u2019",
-    "code": "KR"
+    "code": "KR",
+    "en": "Korea, The Republic of (often referred to as South Korea)",
+    "cy": "Korea (Gweriniaeth), a elwir yn aml yn ‘De Korea’"
   },
   {
+    "code": "KW",
     "en": "Kuwait",
-    "cy": "Kuwait",
-    "code": "KW"
+    "cy": "Kuwait"
   },
   {
-    "en": "Cayman Islands (the)",
-    "cy": "Ynysoedd Cayman",
-    "code": "KY"
+    "code": "KY",
+    "en": "Cayman Islands, The",
+    "cy": "Ynysoedd Cayman"
   },
   {
+    "code": "KZ",
     "en": "Kazakhstan",
-    "cy": "Kazakhstan",
-    "code": "KZ"
+    "cy": "Kazakhstan"
   },
   {
-    "en": "Lao People\u2019s Democratic Republic (the), Often referred to as Laos",
-    "cy": "Gweriniaeth Ddemocrataidd Pobl Lao, a elwir yn aml yn Laos",
-    "code": "LA"
+    "code": "LA",
+    "en": "Laos (Lao People's Democratic Republic)",
+    "cy": "Laos (Gweriniaeth Ddemocrataidd y Bobl Lao)"
   },
   {
+    "code": "LB",
     "en": "Lebanon",
-    "cy": "Libanus",
-    "code": "LB"
+    "cy": "Libanus"
   },
   {
+    "code": "LC",
     "en": "Saint Lucia",
-    "cy": "St Lucia",
-    "code": "LC"
+    "cy": "St Lucia"
   },
   {
+    "code": "LI",
     "en": "Liechtenstein",
-    "cy": "Liechtenstein",
-    "code": "LI"
+    "cy": "Liechtenstein"
   },
   {
+    "code": "LK",
     "en": "Sri Lanka",
-    "cy": "Sri Lanka",
-    "code": "LK"
+    "cy": "Sri Lanka"
   },
   {
+    "code": "LR",
     "en": "Liberia",
-    "cy": "Liberia",
-    "code": "LR"
+    "cy": "Liberia"
   },
   {
+    "code": "LS",
     "en": "Lesotho",
-    "cy": "Lesotho",
-    "code": "LS"
+    "cy": "Lesotho"
   },
   {
+    "code": "LT",
     "en": "Lithuania",
-    "cy": "Lithwania",
-    "code": "LT"
+    "cy": "Lithwania"
   },
   {
+    "code": "LU",
     "en": "Luxembourg",
-    "cy": "Lwcsembwrg",
-    "code": "LU"
+    "cy": "Lwcsembwrg"
   },
   {
+    "code": "LV",
     "en": "Latvia",
-    "cy": "Latfia",
-    "code": "LV"
+    "cy": "Latfia"
   },
   {
+    "code": "LY",
     "en": "Libya",
-    "cy": "Libya",
-    "code": "LY"
+    "cy": "Libya"
   },
   {
+    "code": "MA",
     "en": "Morocco",
-    "cy": "Morocco",
-    "code": "MA"
+    "cy": "Morocco"
   },
   {
-    "en": "Moldova (the Republic of)",
-    "cy": "Moldofa (Gweriniaeth)",
-    "code": "MD"
+    "code": "MD",
+    "en": "Moldova, The Republic of",
+    "cy": "Moldofa (Gweriniaeth)"
   },
   {
+    "code": "ME",
     "en": "Montenegro",
-    "cy": "Montenegro",
-    "code": "ME"
+    "cy": "Montenegro"
   },
   {
+    "code": "MG",
     "en": "Madagascar",
-    "cy": "Madagascar",
-    "code": "MG"
+    "cy": "Madagascar"
   },
   {
-    "en": "Marshall Islands (the)",
-    "cy": "Ynysoedd Marshall",
-    "code": "MH"
+    "code": "MH",
+    "en": "Marshall Islands, The",
+    "cy": "Ynysoedd Marshall"
   },
   {
-    "en": "Macedonia (the former Yugoslav Republic of)",
-    "cy": "Cyn-weriniaeth Iwgoslafaidd Macedonia",
-    "code": "MK"
+    "code": "MK",
+    "en": "North Macedonia",
+    "cy": "Gogledd Macedonia"
   },
   {
+    "code": "ML",
     "en": "Mali",
-    "cy": "Mali",
-    "code": "ML"
+    "cy": "Mali"
   },
   {
-    "en": "Myanmar, Often referred to as Burma",
-    "cy": "Myanmar, a elwir yn aml yn Burma",
-    "code": "MM"
+    "code": "MM",
+    "en": "Myanmar (also referred to as Burma)",
+    "cy": "Myanmar (y cyfeirir ati hefyd fel Burma)"
   },
   {
+    "code": "MN",
     "en": "Mongolia",
-    "cy": "Mongolia",
-    "code": "MN"
+    "cy": "Mongolia"
   },
   {
-    "en": "Macao, Special Administrative Region of the People\u2019s Republic of China",
-    "cy": "Macao, Rhanbarth Gweinyddol Arbennig Gweriniaeth Pobl Tsieina",
-    "code": "MO"
+    "code": "MO",
+    "en": "Macao (Special Administrative Region of the People’s Republic of China)",
+    "cy": "Macao, Rhanbarth Gweinyddol Arbennig Gweriniaeth Pobl Tsieina"
   },
   {
-    "en": "Northern Mariana Islands (the)",
-    "cy": "Ynysoedd Gogledd Mariana",
-    "code": "MP"
+    "code": "MP",
+    "en": "Northern Mariana Islands, The",
+    "cy": "Ynysoedd Gogledd Mariana"
   },
   {
+    "code": "MR",
     "en": "Mauritania",
-    "cy": "Mauritania",
-    "code": "MR"
+    "cy": "Mauritania"
   },
   {
+    "code": "MS",
     "en": "Montserrat",
-    "cy": "Montserrat",
-    "code": "MS"
+    "cy": "Montserrat"
   },
   {
-    "en": "Malta, Including Gozo and Comino",
-    "cy": "Malta, gan gynnwys Gozo a Comino",
-    "code": "MT"
+    "code": "MT",
+    "en": "Malta: including Gozo and Comino",
+    "cy": "Malta, gan gynnwys Gozo a Comino"
   },
   {
-    "en": "Mauritius - Mauritius, Rodrigues Island, Agalega Islands and Cargados Carajos Shoals (St Brandon Islands)",
-    "cy": "Mauritius - Mauritius, Ynys Rodrigues, Ynysoedd Agalega a Cargados Carajos Shoals (Ynysoedd Sant Brandon)",
-    "code": "MU"
+    "code": "MU",
+    "en": "Mauritius: Mauritius, Rodrigues Island, Agalega Islands and Cargados Carajos Shoals (St Brandon Islands)",
+    "cy": "Mauritius - Mauritius, Ynys Rodrigues, Ynysoedd Agalega a Cargados Carajos Shoals (Ynysoedd Sant Brandon)"
   },
   {
+    "code": "MV",
     "en": "Maldives",
-    "cy": "Maldives",
-    "code": "MV"
+    "cy": "Maldives"
   },
   {
+    "code": "MW",
     "en": "Malawi",
-    "cy": "Malawi",
-    "code": "MW"
+    "cy": "Malawi"
   },
   {
+    "code": "MX",
     "en": "Mexico",
-    "cy": "Mecsico",
-    "code": "MX"
+    "cy": "Mecsico"
   },
   {
-    "en": "Malaysia - Peninsular Malaysia and Eastern Malaysia (Labuan, Sabah and Sarawak)",
-    "cy": "Malaysia - Peninsular Malaysia a Dwyrain Malaysia (Labuan, Sabah a Sarawak)",
-    "code": "MY"
+    "code": "MY",
+    "en": "Malaysia: Peninsular Malaysia and Eastern Malaysia (Labuan, Sabah and Sarawak)",
+    "cy": "Malaysia - Peninsular Malaysia a Dwyrain Malaysia (Labuan, Sabah a Sarawak)"
   },
   {
+    "code": "MZ",
     "en": "Mozambique",
-    "cy": "Mozambique",
-    "code": "MZ"
+    "cy": "Mozambique"
   },
   {
+    "code": "NA",
     "en": "Namibia",
-    "cy": "Namibia",
-    "code": "NA"
+    "cy": "Namibia"
   },
   {
-    "en": "New Caledonia, Including Loyalty Islands (Lifou, Mare and Ouvea)",
-    "cy": "Caledonia Newydd, gan gynnwys Ynysoedd Loyalty (Lifou, Mare ac Ouvea)",
-    "code": "NC"
+    "code": "NC",
+    "en": "New Caledonia: including Loyalty Islands (Lifou, Mare and Ouvea)",
+    "cy": "Caledonia Newydd, gan gynnwys Ynysoedd Loyalty (Lifou, Mare ac Ouvea)"
   },
   {
-    "en": "Niger (the)",
-    "cy": "Niger",
-    "code": "NE"
+    "code": "NE",
+    "en": "Niger, Republic of the",
+    "cy": "Gweriniaeth Niger"
   },
   {
+    "code": "NF",
     "en": "Norfolk Island",
-    "cy": "Ynys Norfolk",
-    "code": "NF"
+    "cy": "Ynys Norfolk"
   },
   {
+    "code": "NG",
     "en": "Nigeria",
-    "cy": "Nigeria",
-    "code": "NG"
+    "cy": "Nigeria"
   },
   {
-    "en": "Nicaragua, Including Corn Islands",
-    "cy": "Nicaragua, gan gynnwys Ynysoedd Corn",
-    "code": "NI"
+    "code": "NI",
+    "en": "Nicaragua: including Corn Islands",
+    "cy": "Nicaragua, gan gynnwys Ynysoedd Corn"
   },
   {
-    "en": "Netherlands (the)",
-    "cy": "Yr Iseldiroedd",
-    "code": "NL"
+    "code": "NL",
+    "en": "Netherlands, The",
+    "cy": "Yr Iseldiroedd"
   },
   {
-    "en": "Norway, Including Svalbard Archipelago and Jan Mayen Island",
-    "cy": "Norwy, gan gynnwys Svalbard Archipelago ac Ynys Jan Mayen",
-    "code": "NO"
+    "code": "NO",
+    "en": "Norway: including Svalbard Archipelago and Jan Mayen Island",
+    "cy": "Norwy, gan gynnwys Svalbard Archipelago ac Ynys Jan Mayen"
   },
   {
+    "code": "NP",
     "en": "Nepal",
-    "cy": "Nepal",
-    "code": "NP"
+    "cy": "Nepal"
   },
   {
+    "code": "NR",
     "en": "Nauru",
-    "cy": "Nauru",
-    "code": "NR"
+    "cy": "Nauru"
   },
   {
+    "code": "NU",
     "en": "Niue",
-    "cy": "Niue",
-    "code": "NU"
+    "cy": "Niue"
   },
   {
-    "en": "New Zealand, Excluding Ross Dependency (Antarctica)",
-    "cy": "Seland Newydd, ac eithrio Ross Dependency (Antarctica)",
-    "code": "NZ"
+    "code": "NZ",
+    "en": "New Zealand: excluding Ross Dependency (Antarctica)",
+    "cy": "Seland Newydd, ac eithrio Ross Dependency (Antarctica)"
   },
   {
+    "code": "OM",
     "en": "Oman",
-    "cy": "Oman",
-    "code": "OM"
+    "cy": "Oman"
   },
   {
-    "en": "Panama, Including former Canal Zone",
-    "cy": "Panama, gan gynnwys cyn Canal Zone",
-    "code": "PA"
+    "code": "PA",
+    "en": "Panama: including former Canal Zone",
+    "cy": "Panama, gan gynnwys cyn Canal Zone"
   },
   {
+    "code": "PE",
     "en": "Peru",
-    "cy": "Periw",
-    "code": "PE"
+    "cy": "Periw"
   },
   {
-    "en": "French Polynesia - Marquesas Islands, Society Islands (including Tahiti), Tuamotu Islands, Gambier Islands and Austral Islands",
-    "cy": "Polynesia Ffrengig - Ynysoedd Marquesas, Ynysoedd Society (gan gynnwys Tahiti), Ynysoedd Tuamotu, Ynysoedd Gambier ac Ynysoedd Austral",
-    "code": "PF"
+    "code": "PF",
+    "en": "French Polynesia: Marquesas Islands, Society Islands (including Tahiti), Tuamotu Islands, Gambier Islands and Austral Islands",
+    "cy": "Polynesia Ffrengig - Ynysoedd Marquesas, Ynysoedd Society (gan gynnwys Tahiti), Ynysoedd Tuamotu, Ynysoedd Gambier ac Ynysoedd Austral"
   },
   {
-    "en": "Papua New Guinea - Eastern part of New Guinea; Bismarck Archipelago (including New Britain, New Ireland, Lavongai (New Hanover) and Admiralty Islands); Northern Solomon Islands (Bougainville and Buka); Trobriand Islands, Woodlark Island; d\u2019Entrecasteaux Islands and Louisiade Archipelago",
-    "cy": "Papua Guinea Newydd - rhan ddwyreiniol Guinea Newydd; Bismarck Archipelago (gan gynnwys Prydain Newydd, Iwerddon Newydd, Lavongai (Hanover Newydd) ac Ynysoedd Admiralty); Ynysoedd Gogledd Solomon (Bougainville a Buka); Ynysoedd Trobriand, Ynys Woodlark; Ynysoedd D\u2019Entrecasteaux a Louisiade Archipelago",
-    "code": "PG"
+    "code": "PG",
+    "en": "Papua New Guinea: Eastern part of New Guinea; Bismarck Archipelago (including New Britain, New Ireland, Lavongai (New Hanover) and Admiralty Islands); Northern Solomon Islands (Bougainville and Buka); Trobriand Islands, Woodlark Island; d’Entrecasteaux Islands and Louisiade Archipelago",
+    "cy": "Papua Guinea Newydd - rhan ddwyreiniol Guinea Newydd; Bismarck Archipelago (gan gynnwys Prydain Newydd, Iwerddon Newydd, Lavongai (Hanover Newydd) ac Ynysoedd Admiralty); Ynysoedd Gogledd Solomon (Bougainville a Buka); Ynysoedd Trobriand, Ynys Woodlark; Ynysoedd D’Entrecasteaux a Louisiade Archipelago"
   },
   {
-    "en": "Philippines (the)",
-    "cy": "Ynysoedd Philippines",
-    "code": "PH"
+    "code": "PH",
+    "en": "Philippines, The",
+    "cy": "Ynysoedd Philippines"
   },
   {
+    "code": "PK",
     "en": "Pakistan",
-    "cy": "Pacistan",
-    "code": "PK"
+    "cy": "Pacistan"
   },
   {
+    "code": "PL",
     "en": "Poland",
-    "cy": "Gwlad Pwyl",
-    "code": "PL"
+    "cy": "Gwlad Pwyl"
   },
   {
+    "code": "PM",
     "en": "Saint Pierre and Miquelon",
-    "cy": "St Pierre a Miquelon",
-    "code": "PM"
+    "cy": "St Pierre a Miquelon"
   },
   {
-    "en": "Pitcairn, Including the Ducie, Henderson and Oeno Islands",
-    "cy": "Pitcairn, gan gynnwys y Ducie, Ynysoedd Henderson ac Oeno",
-    "code": "PN"
+    "code": "PN",
+    "en": "Pitcairn: including the Ducie, Henderson and Oeno Islands",
+    "cy": "Pitcairn, gan gynnwys y Ducie, Ynysoedd Henderson ac Oeno"
   },
   {
-    "en": "Occupied Palestinian Territory - West Bank (including East Jerusalem) and Gaza Strip",
-    "cy": "Tiriogaeth Palesteina wedi\u2019i meddiannu - Glan Orllewinol (gan gynnwys Dwyrain Jerwsalem) a Gaza Strip",
-    "code": "PS"
+    "code": "PR",
+    "en": "Puerto Rico (Only permitted on GB declarations when using a licence issued specifically for country code PR. Country code US should be declared in all other instances. Not allowed on NI declarartions)",
+    "cy": "Puerto Rico (Dim ond ar ddatganiadau Prydain Fawr y caniateir hyn wrth ddefnyddio trwydded a roddwyd yn benodol ar gyfer cod gwlad PR. Dylid datgan cod gwlad US ym mhob achos arall. Ni chaniateir hyn ar ddatganiadau Gogledd Iwerddon)"
   },
   {
-    "en": "Portugal, Including Azores and Madeira",
-    "cy": "Portiwgal, gan gynnwys Azores a Madeira",
-    "code": "PT"
+    "code": "PS",
+    "en": "Palestine/Occupied Palestinian Territory: West Bank (including East Jerusalem) and Gaza Strip",
+    "cy": "Palesteina/Tiriogaethau Palesteina wedi’u meddiannu: y Lan Orllewinol (gan gynnwys Dwyrain Jerwsalem) a Llain Gaza "
   },
   {
+    "code": "PT",
+    "en": "Portugal: including Azores and Madeira",
+    "cy": "Portiwgal, gan gynnwys Azores a Madeira"
+  },
+  {
+    "code": "PW",
     "en": "Palau",
-    "cy": "Palau",
-    "code": "PW"
+    "cy": "Palau"
   },
   {
+    "code": "PY",
     "en": "Paraguay",
-    "cy": "Paraguay",
-    "code": "PY"
+    "cy": "Paraguay"
   },
   {
+    "code": "QA",
     "en": "Qatar",
-    "cy": "Qatar",
-    "code": "QA"
+    "cy": "Qatar"
   },
   {
+    "code": "RO",
     "en": "Romania",
-    "cy": "Rwmania",
-    "code": "RO"
+    "cy": "Rwmania"
   },
   {
-    "en": "Russian Federation (the), Often referred to as Russia",
-    "cy": "Ffederasiwn Rwsia (y), a elwir yn aml yn Rwsia",
-    "code": "RU"
+    "code": "RU",
+    "en": "Russian Federation, The (often referred to as Russia)",
+    "cy": "Ffederasiwn Rwsia (y), a elwir yn aml yn Rwsia"
   },
   {
+    "code": "RW",
     "en": "Rwanda",
-    "cy": "Rwanda",
-    "code": "RW"
+    "cy": "Rwanda"
   },
   {
+    "code": "SA",
     "en": "Saudi Arabia",
-    "cy": "Saudi Arabia",
-    "code": "SA"
+    "cy": "Saudi Arabia"
   },
   {
+    "code": "SB",
     "en": "Solomon Islands",
-    "cy": "Ynysoedd Solomon",
-    "code": "SB"
+    "cy": "Ynysoedd Solomon"
   },
   {
-    "en": "Seychelles - Mahe Island, Praslin Island, La Digue, Fregate and Silhouette; Amirante Islands (including Desroches, Alphonse, Platte and Coetivy); Farquhar Islands (including Providence); Aldabra Islands and Cosmoledo Islands",
-    "cy": "Seychelles - Ynys Mahe, Ynys Praslin, La Digue, Fregate a Silhouette; Ynysoedd Amirante (gan gynnwys Desroches, Alphonse, Platte a Coetivy); Ynysoedd Farquhar (gan gynnwys Providence); Ynysoedd Aldabra ac Ynysoedd Cosmoledo",
-    "code": "SC"
+    "code": "SC",
+    "en": "Seychelles: Mahe Island, Praslin Island, La Digue, Fregate and Silhouette; Amirante Islands (including Desroches, Alphonse, Platte and Coetivy); Farquhar Islands (including Providence); Aldabra Islands and Cosmoledo Islands",
+    "cy": "Seychelles - Ynys Mahe, Ynys Praslin, La Digue, Fregate a Silhouette; Ynysoedd Amirante (gan gynnwys Desroches, Alphonse, Platte a Coetivy); Ynysoedd Farquhar (gan gynnwys Providence); Ynysoedd Aldabra ac Ynysoedd Cosmoledo"
   },
   {
-    "en": "Sudan (the)",
-    "cy": "Sudan",
-    "code": "SD"
+    "code": "SD",
+    "en": "Sudan, Republic of the",
+    "cy": "Gweriniaeth Sudan"
   },
   {
+    "code": "SE",
     "en": "Sweden",
-    "cy": "Sweden",
-    "code": "SE"
+    "cy": "Sweden"
   },
   {
+    "code": "SG",
     "en": "Singapore",
-    "cy": "Singapore",
-    "code": "SG"
+    "cy": "Singapore"
   },
   {
+    "code": "SH",
     "en": "Saint Helena, Ascension and Tristan da Cunha",
-    "cy": "St Helena, Ascension a Tristan da Cunha",
-    "code": "SH"
+    "cy": "St Helena, Ascension a Tristan da Cunha"
   },
   {
+    "code": "SI",
     "en": "Slovenia",
-    "cy": "Slofenia",
-    "code": "SI"
+    "cy": "Slofenia"
   },
   {
+    "code": "SK",
     "en": "Slovakia",
-    "cy": "Slofacia",
-    "code": "SK"
+    "cy": "Slofacia"
   },
   {
+    "code": "SL",
     "en": "Sierra Leone",
-    "cy": "Sierra Leone",
-    "code": "SL"
+    "cy": "Sierra Leone"
   },
   {
-    "en": "San Marino",
-    "cy": "San Marino",
-    "code": "SM"
+    "code": "SM",
+    "en": "San Marino - Country with which the EU has a Customs Union",
+    "cy": "San Marino - Gwlad y mae gan yr UE Undeb Tollau â hi"
   },
   {
+    "code": "SN",
     "en": "Senegal",
-    "cy": "Senegal",
-    "code": "SN"
+    "cy": "Senegal"
   },
   {
+    "code": "SO",
     "en": "Somalia",
-    "cy": "Somalia",
-    "code": "SO"
+    "cy": "Somalia"
   },
   {
+    "code": "SR",
     "en": "Suriname",
-    "cy": "Suriname",
-    "code": "SR"
+    "cy": "Suriname"
   },
   {
+    "code": "SS",
     "en": "South Sudan",
-    "cy": "De Sudan",
-    "code": "SS"
+    "cy": "De Sudan"
   },
   {
+    "code": "ST",
     "en": "Sao Tome and Principe",
-    "cy": "S\u00e3o Tom\u00e9 a Pr\u00edncipe",
-    "code": "ST"
+    "cy": "São Tomé a Príncipe"
   },
   {
+    "code": "SV",
     "en": "El Salvador",
-    "cy": "El Salvador",
-    "code": "SV"
+    "cy": "El Salvador"
   },
   {
-    "en": "Sint Maarten (Dutch part) - The island of Saint Martin is divided into the French northern part and the Dutch southern part",
-    "cy": "Sint Maarten (y rhan Iseldiraidd) - Rhennir ynys Saint Martin yn rhan ogleddol Ffrainc a rhan ddeheuol yr Iseldiroedd",
-    "code": "SX"
+    "code": "SX",
+    "en": "Sint Maarten: The Dutch southern part of Saint Martin island",
+    "cy": "Sint Maarten: rhan ddeheuol Iseldiraidd Ynys Saint Martin"
   },
   {
-    "en": "Syrian Arab Republic, Often referred to as Syria",
-    "cy": "Gweriniaeth Arabaidd Syria, a elwir yn aml yn Syria",
-    "code": "SY"
+    "code": "SY",
+    "en": "Syrian Arab Republic (often referred to as Syria)",
+    "cy": "Gweriniaeth Arabaidd Syria, a elwir yn aml yn Syria"
   },
   {
-    "en": "Swaziland",
-    "cy": "Gwlad Swazi",
-    "code": "SZ"
+    "code": "SZ",
+    "en": "Eswatini (formerly known as Swaziland)",
+    "cy": "Eswatini (a elwid gynt yn Swaziland)"
   },
   {
-    "en": "Turks and Caicos Islands (the)",
-    "cy": "Ynysoedd Turks a Caicos",
-    "code": "TC"
+    "code": "TC",
+    "en": "Turks and Caicos Islands, The",
+    "cy": "Ynysoedd Turks a Caicos"
   },
   {
+    "code": "TD",
     "en": "Chad",
-    "cy": "Chad",
-    "code": "TD"
+    "cy": "Chad"
   },
   {
-    "en": "French Southern Territories (the) - Including Kerguelen Islands, Amsterdam Island, Saint-Paul Island, Crozet Archipelago and French scattered Indian Ocean Islands formed by Bassas da India, Europa Island, Glorioso Islands, Juan de Nova Island and Tromelin Island",
-    "cy": "(Y) Tiriogaethau Deheuol Ffrainc - Gan gynnwys Ynysoedd Kerguelen, Ynys Amsterdam, Ynys Saint-Paul, Crozet Archipelago ac Ynysoedd Ffrengig gwasgaredig Cefnfor India a ffurfiwyd gan Bassas da India, Ynys Europa, Ynysoedd Glorioso, Ynys Juan de Nova ac Ynys Tromelin",
-    "code": "TF"
+    "code": "TF",
+    "en": "French Southern Territories, The: including Kerguelen Islands, Amsterdam Island, Saint-Paul Island, Crozet Archipelago and French scattered Indian Ocean Islands formed by Bassas da India, Europa Island, Glorioso Islands, Juan de Nova Island and Tromelin Island",
+    "cy": "(Y) Tiriogaethau Deheuol Ffrainc - Gan gynnwys Ynysoedd Kerguelen, Ynys Amsterdam, Ynys Saint-Paul, Crozet Archipelago ac Ynysoedd Ffrengig gwasgaredig Cefnfor India a ffurfiwyd gan Bassas da India, Ynys Europa, Ynysoedd Glorioso, Ynys Juan de Nova ac Ynys Tromelin"
   },
   {
+    "code": "TG",
     "en": "Togo",
-    "cy": "Togo",
-    "code": "TG"
+    "cy": "Togo"
   },
   {
+    "code": "TH",
     "en": "Thailand",
-    "cy": "Gwlad Thai",
-    "code": "TH"
+    "cy": "Gwlad Thai"
   },
   {
+    "code": "TJ",
     "en": "Tajikistan",
-    "cy": "Tajikistan",
-    "code": "TJ"
+    "cy": "Tajikistan"
   },
   {
+    "code": "TK",
     "en": "Tokelau",
-    "cy": "Tokelau",
-    "code": "TK"
+    "cy": "Tokelau"
   },
   {
-    "en": "Timor-Leste",
-    "cy": "Dwyrain Timor",
-    "code": "TL"
+    "code": "TL",
+    "en": "Timor-Leste (often referred to as East Timor)",
+    "cy": "Timor-Leste (y cyfeirir ati’n aml fel Dwyrain Timor)"
   },
   {
+    "code": "TM",
     "en": "Turkmenistan",
-    "cy": "Turkmenistan",
-    "code": "TM"
+    "cy": "Turkmenistan"
   },
   {
+    "code": "TN",
     "en": "Tunisia",
-    "cy": "Tunisia",
-    "code": "TN"
+    "cy": "Tunisia"
   },
   {
+    "code": "TO",
     "en": "Tonga",
-    "cy": "Tonga",
-    "code": "TO"
+    "cy": "Tonga"
   },
   {
-    "en": "Turkey",
-    "cy": "Twrci",
-    "code": "TR"
+    "code": "TR",
+    "en": "Turkey (often referred to as Turkiye) - Country with which the EU has a Customs Union",
+    "cy": "Twrci (y cyfeirir ati’n aml fel Türkiye) - Gwlad y mae gan yr UE Undeb Tollau â hi"
   },
   {
+    "code": "TT",
     "en": "Trinidad and Tobago",
-    "cy": "Trinidad a Tobago",
-    "code": "TT"
+    "cy": "Trinidad a Tobago"
   },
   {
+    "code": "TV",
     "en": "Tuvalu",
-    "cy": "Tuvalu",
-    "code": "TV"
+    "cy": "Tuvalu"
   },
   {
-    "en": "Taiwan - Separate customs territory of Taiwan, Penghu, Kinmen and Matsu",
-    "cy": "Taiwan - Tiriogaeth dollau ar wah\u00e2n Taiwan, Penghu, Kinmen a Matsu",
-    "code": "TW"
+    "code": "TW",
+    "en": "Taiwan (Separate customs territory of Taiwan, Penghu, Kinmen and Matsu)",
+    "cy": "Taiwan - Tiriogaeth dollau ar wahân Taiwan, Penghu, Kinmen a Matsu"
   },
   {
-    "en": "Tanzania, United Republic of - Pemba, Zanzibar Island and Tanganyika",
-    "cy": "Tanzania, Gweriniaeth Unedig - Pemba, Ynys Zanzibar a Tanganyika",
-    "code": "TZ"
+    "code": "TZ",
+    "en": "Tanzania, United Republic of: Pemba, Zanzibar Island and Tanganyika",
+    "cy": "Tanzania, Gweriniaeth Unedig - Pemba, Ynys Zanzibar a Tanganyika"
   },
   {
+    "code": "UA",
     "en": "Ukraine",
-    "cy": "Wcr\u00e1in",
-    "code": "UA"
+    "cy": "Wcráin"
   },
   {
+    "code": "UG",
     "en": "Uganda",
-    "cy": "Uganda",
-    "code": "UG"
+    "cy": "Uganda"
   },
   {
-    "en": "United States Minor Outlying Islands (the), Including Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Islands, Navassa Island, Palmyra Atoll and Wake Island",
-    "cy": "M\u00e2n-Ynysoedd Pellennig yr Unol Daleithiau, gan gynnwys Ynys Baker, Ynys Howland, Ynys Jarvis, Johnston Atoll, Kingman Reef, Ynysoedd Midway, Ynys Navassa, Palmyra Atoll ac Ynys Wake",
-    "code": "UM"
+    "code": "UM",
+    "en": "United States Minor Outlying Islands, The: including Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Islands, Navassa Island, Palmyra Atoll and Wake Island",
+    "cy": "Mân-Ynysoedd Pellennig yr Unol Daleithiau, gan gynnwys Ynys Baker, Ynys Howland, Ynys Jarvis, Johnston Atoll, Kingman Reef, Ynysoedd Midway, Ynys Navassa, Palmyra Atoll ac Ynys Wake"
   },
   {
-    "en": "United States of America (the), Including Puerto Rico",
-    "cy": "(Yr) Unol Daleithiau America, gan gynnwys Puerto Rico",
-    "code": "US"
+    "code": "US",
+    "en": "United States of America, The: including Puerto Rico",
+    "cy": "(Yr) Unol Daleithiau America, gan gynnwys Puerto Rico"
   },
   {
+    "code": "UY",
     "en": "Uruguay",
-    "cy": "Uruguay",
-    "code": "UY"
+    "cy": "Uruguay"
   },
   {
+    "code": "UZ",
     "en": "Uzbekistan",
-    "cy": "Uzbekistan",
-    "code": "UZ"
+    "cy": "Uzbekistan"
   },
   {
+    "code": "VA",
     "en": "Holy See (Vatican City State)",
-    "cy": "Y Babaeth (Gwladwriaeth Dinas y Fatican)",
-    "code": "VA"
+    "cy": "Y Babaeth (Gwladwriaeth Dinas y Fatican)"
   },
   {
+    "code": "VC",
     "en": "Saint Vincent and the Grenadines",
-    "cy": "St Vincent a\u2019r Grenadines",
-    "code": "VC"
+    "cy": "St Vincent a’r Grenadines"
   },
   {
-    "en": "Venezuela (Bolivarian Republic of), Often referred to as Venezuela",
-    "cy": "Venezuela (Gweriniaeth Folifaraidd), a elwir yn aml yn Venezuela",
-    "code": "VE"
+    "code": "VE",
+    "en": "Venezuela, Bolivarian Republic of",
+    "cy": "Gweriniaeth Bolifaraidd Venezuela"
   },
   {
-    "en": "Virgin Islands (British)",
-    "cy": "Ynysoedd (Prydeinig) y Wyryf",
-    "code": "VG"
+    "code": "VG",
+    "en": "Virgin Islands, British",
+    "cy": "Ynysoedd (Prydeinig) y Wyryf"
   },
   {
-    "en": "Virgin Islands (U.S.)",
-    "cy": "Ynysoedd (Americanaidd) y Wyryf",
-    "code": "VI"
+    "code": "VI",
+    "en": "Virgin Islands, US",
+    "cy": "Ynysoedd Wyryf yr Unol Daleithiau"
   },
   {
+    "code": "VN",
     "en": "Vietnam",
-    "cy": "Fietnam",
-    "code": "VN"
+    "cy": "Fietnam"
   },
   {
+    "code": "VU",
     "en": "Vanuatu",
-    "cy": "Vanuatu",
-    "code": "VU"
+    "cy": "Vanuatu"
   },
   {
-    "en": "Wallis and Futuna, Including Alofi Island",
-    "cy": "Wallis a Futuna, gan gynnwys Ynys Alofi",
-    "code": "WF"
+    "code": "WF",
+    "en": "Wallis and Futuna: including Alofi Island",
+    "cy": "Wallis a Futuna, gan gynnwys Ynys Alofi"
   },
   {
-    "en": "Samoa, Formerly known as Western Samoa",
-    "cy": "Samoa, a elwid gynt yn Western Samoa",
-    "code": "WS"
+    "code": "WS",
+    "en": "Samoa",
+    "cy": "Samoa"
   },
   {
+    "code": "XC",
     "en": "Ceuta",
-    "cy": "Ceuta",
-    "code": "XC"
+    "cy": "Ceuta"
   },
   {
+    "code": "XK",
     "en": "Kosovo - As defined by United Nations Security Council Resolution 1244 of 10 June 1999",
-    "cy": "Kosovo - Fel y\u2019i diffinnir gan Benderfyniad Cyngor Diogelwch y Cenhedloedd Unedig 1244, 10 Mehefin 1999",
-    "code": "XK"
+    "cy": "Kosovo - Fel y’i diffinnir gan Benderfyniad Cyngor Diogelwch y Cenhedloedd Unedig 1244, 10 Mehefin 1999"
   },
   {
-    "en": "Melilla, Including Penon de Velez de la Gomera,Penon de Alhucemas and Chafarinas Islands",
-    "cy": "Melilla, Gan gynnwys Penon de Velez de la Gomera, Penon de Alhucemas ac Ynysoedd Chafarinas",
-    "code": "XL"
+    "code": "XL",
+    "en": "Melilla: including Penon de Velez de la Gomera, Penon de Alhucemas and Chafarinas Islands",
+    "cy": "Melilla, Gan gynnwys Penon de Velez de la Gomera, Penon de Alhucemas ac Ynysoedd Chafarinas"
   },
   {
+    "code": "XS",
     "en": "Serbia",
-    "cy": "Serbia",
-    "code": "XS"
+    "cy": "Serbia"
   },
   {
-    "en": "Yemen, Formerly North Yemen and South Yemen",
-    "cy": "Yemen, a elwid gynt yn \u2018Gogledd Yemen a De Yemen\u2019",
-    "code": "YE"
+    "code": "YE",
+    "en": "Yemen, Republic of",
+    "cy": "Gweriniaeth Yemen"
   },
   {
-    "en": "Mayotte - Grande-Terre and Pamandzi",
-    "cy": "Mayotte - Grande-Terre and Pamandzi",
-    "code": "YT"
+    "code": "YT",
+    "en": "Mayotte: Grande-Terre and Pamandzi - Special Fiscal Territory of the EU",
+    "cy": "Mayotte: Grande-Terre a Pamandzi - Tiriogaeth Gyllidol Arbennig yr UE"
   },
   {
+    "code": "ZA",
     "en": "South Africa",
-    "cy": "De Affrica",
-    "code": "ZA"
+    "cy": "De Affrica"
   },
   {
-    "en": "Continental Shelf (NW European) - Belgian Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Gwlad Belg",
-    "code": "ZB"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Greece Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Gwlad Groeg",
-    "code": "ZC"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Danish Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Denmarc",
-    "code": "ZD"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Irish Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Iwerddon",
-    "code": "ZE"
-  },
-  {
-    "en": "Continental Shelf (NW European) - French Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Ffrainc",
-    "code": "ZF"
-  },
-  {
-    "en": "Continental Shelf (NW European) - German Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Yr Almaen",
-    "code": "ZG"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Netherlands Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Yr Iseldiroedd",
-    "code": "ZH"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Cyprus Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Cyprus",
-    "code": "ZJ"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Finland Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Y Ffindir",
-    "code": "ZK"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Italy Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Yr Eidal",
-    "code": "ZL"
-  },
-  {
+    "code": "ZM",
     "en": "Zambia",
-    "cy": "Zambia",
-    "code": "ZM"
+    "cy": "Zambia"
   },
   {
-    "en": "Continental Shelf (NW European) - Norwegian Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Norwy",
-    "code": "ZN"
-  },
-  {
-    "en": "Continental Shelf (NW European) - Sweden Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Sweden",
-    "code": "ZS"
-  },
-  {
-    "en": "Continental Shelf (NW European) - United Kingdom Sector",
-    "cy": "Sgafell Gyfandirol (Gogledd Ddwyrain Ewrop) - Sector Y Deyrnas Unedig",
-    "code": "ZU"
-  },
-  {
+    "code": "ZW",
     "en": "Zimbabwe",
-    "cy": "Zimbabwe",
-    "code": "ZW"
+    "cy": "Zimbabwe"
   }
 ]
