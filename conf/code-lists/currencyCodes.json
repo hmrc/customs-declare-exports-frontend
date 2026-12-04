@@ -176,8 +176,8 @@
   },
   {
     "code": "DKK",
-    "en": "Danish Krone",
-    "cy": "Krone Denmarc"
+    "en": "Danish Krona",
+    "cy": "Krone Danaidd"
   },
   {
     "code": "DOP",
@@ -270,11 +270,6 @@
     "cy": "Lempira Honduras"
   },
   {
-    "code": "HRK",
-    "en": "Kuna",
-    "cy": "Kuna Croatia"
-  },
-  {
     "code": "HTG",
     "en": "Gourde",
     "cy": "Gourde Haiti"
@@ -291,7 +286,7 @@
   },
   {
     "code": "ILS",
-    "en": "New Israeli Sheqel",
+    "en": "New Israeli Shekel",
     "cy": "Sicl Newydd Israel"
   },
   {
@@ -361,7 +356,7 @@
   },
   {
     "code": "KWD",
-    "en": "Kuwaiti Dinar",
+    "en": "Kuwaiti Dina",
     "cy": "Dinar Kuwait"
   },
   {
@@ -600,7 +595,7 @@
     "cy": "Punt Saint Helena"
   },
   {
-    "code": "SLL",
+    "code": "SLE",
     "en": "Leone",
     "cy": "Leone Sierra Leone"
   },
@@ -611,8 +606,8 @@
   },
   {
     "code": "SRD",
-    "en": "Surinam Dolla",
-    "cy": "Doler Suriname"
+    "en": "Surinam Dollar",
+    "cy": "Doler Surinam"
   },
   {
     "code": "SSP",
@@ -710,8 +705,8 @@
     "cy": "Som Uzbekistan"
   },
   {
-    "code": "VEF",
-    "en": "Bolívar",
+    "code": "VES",
+    "en": "Bolivar",
     "cy": "Bolifar Venezuela"
   },
   {
@@ -755,11 +750,6 @@
     "cy": "Rial Yemen"
   },
   {
-    "code": "YUM",
-    "en": "Yugoslavian Dinar",
-    "cy": "Dinar Iwgoslafia"
-  },
-  {
     "code": "ZAR",
     "en": "Rand",
     "cy": "Rand De Affrica"
@@ -770,8 +760,8 @@
     "cy": "Kwacha Zambia"
   },
   {
-    "code": "ZIG",
-    "en": "Zimbabwe Dollar",
-    "cy": "Doler Zimbabwe"
+    "code": "ZWG",
+    "en": "Zimbabwe Gold",
+    "cy": "Aur Zimbabwe"
   }
 ]
