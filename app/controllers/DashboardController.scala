@@ -16,36 +16,43 @@
 
 package controllers
 
-import config.PaginationConfig
+import config.{AppConfig, PaginationConfig}
 import connectors.CustomsDeclareExportsConnector
 import controllers.actions.{AuthAction, VerifiedEmailAction}
-import models.declaration.submissions.StatusGroup.statusGroups
+import models.declaration.submissions.StatusGroup.{dashboardStatusGroups, SeizedOrDestroyedStatuses}
 import play.api.i18n.I18nSupport
 import play.api.mvc._
 import uk.gov.hmrc.play.bootstrap.frontend.controller.FrontendController
-import views.dashboard.DashboardHelper.{Groups, Limit}
+import views.dashboard.DashboardHelper.{toDashboard, Groups, Limit}
 import views.html.dashboard.dashboard
 
 import javax.inject.Inject
-import scala.concurrent.ExecutionContext
+import scala.concurrent.{ExecutionContext, Future}
 
 class DashboardController @Inject() (
   authenticate: AuthAction,
   verifyEmail: VerifiedEmailAction,
   customsDeclareExportsConnector: CustomsDeclareExportsConnector,
   paginationConfig: PaginationConfig,
+  appConfig: AppConfig,
   mcc: MessagesControllerComponents,
   dashboard: dashboard
 )(implicit ec: ExecutionContext)
     extends FrontendController(mcc) with I18nSupport {
 
   val displayPage: Action[AnyContent] = (authenticate andThen verifyEmail).async { implicit request =>
-    customsDeclareExportsConnector
-      .fetchSubmissionPage(queryString)
-      .map(pageOfSubmissions => Ok(dashboard(pageOfSubmissions)))
+    if (isSeizedOrDestroyedGroupRequestedWhileDisabled) Future.successful(Redirect(toDashboard))
+    else
+      customsDeclareExportsConnector
+        .fetchSubmissionPage(queryString)
+        .map(pageOfSubmissions => Ok(dashboard(pageOfSubmissions)))
   }
 
-  lazy val groups = statusGroups.mkString(",")
+  def groups: String = dashboardStatusGroups(appConfig.isSeizedAndDestroyedEnabled).mkString(",")
+
+  private def isSeizedOrDestroyedGroupRequestedWhileDisabled(implicit request: Request[_]): Boolean =
+    !appConfig.isSeizedAndDestroyedEnabled &&
+      request.getQueryString(Groups).exists(_.split(",").contains(SeizedOrDestroyedStatuses.toString))
 
   private def queryString(implicit request: Request[_]) = {
     val queryString = request.getQueryString(Groups).fold(s"${request.target.queryString}&$Groups=$groups") { _ =>

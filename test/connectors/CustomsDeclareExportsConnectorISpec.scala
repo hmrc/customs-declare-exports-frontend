@@ -25,9 +25,9 @@ import models.CancellationStatus.CancellationResult
 import models._
 import models.declaration.DeclarationStatus.DRAFT
 import models.declaration.notifications.Notification
-import models.declaration.submissions.EnhancedStatus.GOODS_ARRIVED
+import models.declaration.submissions.EnhancedStatus.{GOODS_ARRIVED, GOODS_DESTROYED, GOODS_SEIZED}
 import models.declaration.submissions.RequestType.SubmissionRequest
-import models.declaration.submissions.StatusGroup.ActionRequiredStatuses
+import models.declaration.submissions.StatusGroup.{ActionRequiredStatuses, SeizedOrDestroyedStatuses}
 import models.declaration.submissions.{Action, Submission, SubmissionStatus}
 import org.mockito.ArgumentMatchers.any
 import org.mockito.Mockito
@@ -239,6 +239,37 @@ class CustomsDeclareExportsConnectorISpec extends ConnectorISpec with ExportsDec
       response mustBe pageOfSubmissions
       WireMock.verify(getRequestedFor(urlEqualTo(s"/paginated-submissions?$queryString")))
     }
+
+    "return the 'seized' status group with seized and destroyed submissions" in {
+      val seizedQueryString = s"${Groups}=seized&${Page}=1"
+      val body =
+        s"""{
+           |  "statusGroup": "seized",
+           |  "totalSubmissionsInGroup": 2,
+           |  "submissions": [
+           |    ${backendSubmissionJson("seized-id", "GOODS_SEIZED")},
+           |    ${backendSubmissionJson("destroyed-id", "GOODS_DESTROYED")}
+           |  ],
+           |  "reverse": false
+           |}""".stripMargin
+
+      stubForExports(
+        get(s"/paginated-submissions?$seizedQueryString")
+          .willReturn(
+            aResponse()
+              .withStatus(Status.OK)
+              .withBody(body)
+          )
+      )
+
+      val response = await(connector.fetchSubmissionPage(seizedQueryString))
+
+      response.statusGroup mustBe SeizedOrDestroyedStatuses
+      response.totalSubmissionsInGroup mustBe 2
+      response.submissions.map(_.uuid) mustBe List("seized-id", "destroyed-id")
+      response.submissions.map(_.latestEnhancedStatus) mustBe List(Some(GOODS_SEIZED), Some(GOODS_DESTROYED))
+      WireMock.verify(getRequestedFor(urlEqualTo(s"/paginated-submissions?$seizedQueryString")))
+    }
   }
 
   "FindDraftByParent method" should {
@@ -391,6 +422,25 @@ class CustomsDeclareExportsConnectorISpec extends ConnectorISpec with ExportsDec
       response mustBe Some(submission)
       WireMock.verify(getRequestedFor(urlEqualTo(s"/submission/${submission.uuid}")))
     }
+
+    "return a destroyed submission" in {
+      val destroyedId = "destroyed-id"
+      stubForExports(
+        get(s"/submission/$destroyedId")
+          .willReturn(
+            aResponse()
+              .withStatus(Status.OK)
+              .withBody(backendSubmissionJson(destroyedId, "GOODS_DESTROYED"))
+          )
+      )
+
+      val response = await(connector.findSubmission(destroyedId))
+
+      response.map(_.uuid) mustBe Some(destroyedId)
+      response.flatMap(_.latestEnhancedStatus) mustBe Some(GOODS_DESTROYED)
+      response.flatMap(_.latestDecId) mustBe Some(destroyedId)
+      WireMock.verify(getRequestedFor(urlEqualTo(s"/submission/$destroyedId")))
+    }
   }
 
   "Find if Lrn already used" should {
@@ -457,5 +507,27 @@ class CustomsDeclareExportsConnectorISpec extends ConnectorISpec with ExportsDec
   }
 
   private def json[T](t: T)(implicit wts: Writes[T]): String = Json.toJson(t).toString()
+
+  private def backendSubmissionJson(uuid: String, latestEnhancedStatus: String): String =
+    s"""{
+       |  "uuid": "$uuid",
+       |  "eori": "$eori",
+       |  "lrn": "lrn-$uuid",
+       |  "mrn": "mrn-$uuid",
+       |  "ducr": "ducr-$uuid",
+       |  "latestEnhancedStatus": "$latestEnhancedStatus",
+       |  "enhancedStatusLastUpdated": "2026-12-14T10:30:00Z",
+       |  "actions": [
+       |    {
+       |      "id": "action-$uuid",
+       |      "requestType": "SubmissionRequest",
+       |      "requestTimestamp": "2026-12-14T10:00:00Z",
+       |      "decId": "$uuid",
+       |      "versionNo": 1
+       |    }
+       |  ],
+       |  "latestDecId": "$uuid",
+       |  "latestVersionNo": 1
+       |}""".stripMargin
 
 }

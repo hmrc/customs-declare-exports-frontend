@@ -716,6 +716,8 @@ submission.enhancedStatus.PENDING = Ar y gweill
 submission.enhancedStatus.REQUESTED_CANCELLATION = Cais i ganslo wedi’i gyflwyno
 submission.enhancedStatus.DETAINED = Datganiad wedi'i gadw
 submission.enhancedStatus.UNKNOWN = Anhysbys
+submission.enhancedStatus.GOODS_SEIZED = Goods seized
+submission.enhancedStatus.GOODS_DESTROYED = Goods destroyed
 submission.enhancedStatus.AMENDMENT_REQUESTED = Cais am ddiwygiad wedi’i wneud
 submission.enhancedStatus.DETAINED = Datganiad wedi’i gadw’n ôl
 
@@ -730,6 +732,8 @@ submission.enhancedStatus.timeline.title.amendment.rejected = Diwygiad wedi’i 
 submission.enhancedStatus.timeline.title.amendment.requested = Cais am ddiwygiad wedi’i wneud
 submission.enhancedStatus.timeline.title.cancel.amendment.accepted = Diwygiad wedi’i ganslo
 submission.enhancedStatus.timeline.title.CUSTOMS_POSITION_DENIED = Cais i ganslo wedi’i wrthod
+submission.enhancedStatus.timeline.title.GOODS_SEIZED = Declaration seized
+submission.enhancedStatus.timeline.title.GOODS_DESTROYED = Declaration destroyed
 
 submission.enhancedStatus.timeline.content.external.amendment = Mae trydydd parti awdurdodedig, er enghraifft Llwythwr, wedi gwneud diwygiad i’r datganiad hwn. Ni fydd y newid hwn yn ymddangos yn fanylion y datganiad.
 submission.enhancedStatus.timeline.content.CANCELLED = Gwnaethoch ganslo’r datganiad hwn
@@ -756,11 +760,13 @@ dashboard.header.mrn = Rhif Cyfeirnod Symud (MRN)
 dashboard.header.updated.on = Diweddarwyd ar
 dashboard.header.status = Statws
 dashboard.check.status.hint = Gallwch hefyd fwrw golwg dros ddatganiadau gyda statws gwahanol drwy ddewis un o’r botymau isod.
+dashboard.check.status.hint.tabs = You can also view declarations with other statuses by selecting the tabs below.
 dashboard.mrn.pending = MRN ar y gweill
 dashboard.action.button.text = Angen gweithredu
 dashboard.action.heading = Datganiadau sydd angen gweithredu
 dashboard.action.content.hint = Dewiswch MRN i weld pa gamau sydd eu hangen. Er enghraifft, mae’n bosibl y bydd angen i chi uwchlwytho dogfen ategol.
 dashboard.cancelled.button.text = Wedi’i ganslo ac wedi dod i ben
+dashboard.cancelled.button.text.or = Cancelled or expired
 dashboard.cancelled.heading = Datganiadau sydd wedi’u canslo
 dashboard.cancelled.content.hint = Dewiswch MRN i fwrw golwg dros y datganiad sydd wedi’i ganslo.  Mae datganiadau yn cael eu canslo neu eu terfynu pan na fydd nwyddau’n cyrraedd neu’n gadael o fewn yr amserlen sydd wedi’i dderbyn.
 dashboard.rejected.button.text = Wedi gwrthod
@@ -769,6 +775,13 @@ dashboard.rejected.content.hint = Dewiswch MRN i fwrw golwg dros ddatganiad a wr
 dashboard.submitted.button.text = Wedi cyflwyno
 dashboard.submitted.heading = Datganiadau sydd wedi’u cyflwyno
 dashboard.submitted.content.hint = Dewiswch MRN i fwrw golwg dros fanylion ac opsiynau datganiad llawn i argraffu, diwygio neu gopïo ac ailddefnyddio’r datganiad.
+
+dashboard.title.seized = Your seized or destroyed declarations
+dashboard.notification.180.days.seized = Select an MRN to view seized or destroyed declaration details.
+dashboard.seized.button.text = Seized or destroyed
+dashboard.seized.heading = Seized or destroyed
+dashboard.seized.content.hint = Select an MRN to view seized or destroyed declaration details.
+
 dashboard.pagination.singular = datganiad
 dashboard.pagination.plural = datganiadau
 dashboard.status.group.empty = Dim datganiadau
@@ -798,6 +811,8 @@ pagination.next = Nesaf
 pagination.previous = Flaenorol
 
 declaration.details.title = Statws datganiad: {0}
+declaration.details.status.GOODS_SEIZED = Seized
+declaration.details.status.GOODS_DESTROYED = Destroyed
 declaration.details.references = Cyfeirnodau’r datganiad
 declaration.details.ducr = DUCR
 declaration.details.lrn = Cyfeirnod Lleol (LRN)
@@ -858,6 +873,14 @@ declaration.details.readMoreAboutDecStatus.goodsExamined.paragraph.4 = Gallwch u
 declaration.details.readMoreAboutDecStatus.detained.header = Statws y ‘Datganiad wedi’i gadw’n ôl’
 declaration.details.readMoreAboutDecStatus.detained.paragraph.1 = Mae’r datganiad wedi caei ei gadw’n ôl o dan adran 139 y Ddeddf Rheoli Tollau Tramor a Chartref 1979, ac yn disgwyl ymholiadau pellach. Bydd eich datganiad i’w weld yn y tab ‘Wedi’i gyflwyno’ ac yn dangos ‘Datganiad wedi’i gadw’n ôl’.
 declaration.details.readMoreAboutDecStatus.detained.paragraph.2 = Byddwch hefyd yn cael eich hysbysu ynghylch unrhyw beth gaiff ei gadw’n ôl ar eich e-bost CDS: {0}.
+
+declaration.details.readMoreAboutDecStatus.seized.header = Status of ‘Seized’
+declaration.details.readMoreAboutDecStatus.seized.paragraph.1 = Declaration has been recorded as seized under section 139 Customs and Excise Management Act 1979. Your declaration will appear in the ‘Seized or destroyed’ tab showing ‘Goods seized’.
+declaration.details.readMoreAboutDecStatus.seized.paragraph.2 = You’ll also be notified of any declarations recorded as seized on your CDS email: {0}.
+
+declaration.details.readMoreAboutDecStatus.destroyed.header = Status of ‘Destroyed’
+declaration.details.readMoreAboutDecStatus.destroyed.paragraph.1 = Declaration has been recorded as destroyed under section 139 Customs and Excise Management Act 1979. Your declaration will appear in the ‘Seized or destroyed’ tab showing ‘Goods destroyed’.
+declaration.details.readMoreAboutDecStatus.destroyed.paragraph.2 = You’ll also be notified of any declarations recorded as destroyed on your CDS email: {0}.
 
 declaration.details.uploadDocuments.header = Wrthi’n uwchlwytho dogfennau
 declaration.details.uploadDocuments.details = Beth i uwchlwytho, a phryd

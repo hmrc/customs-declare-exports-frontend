@@ -32,13 +32,15 @@ object EnhancedStatus extends Enumeration {
   val ADDITIONAL_DOCUMENTS_REQUIRED, AMENDED, AWAITING_EXIT_RESULTS, CANCELLED, CLEARED, CUSTOMS_POSITION_DENIED, CUSTOMS_POSITION_GRANTED,
     DECLARATION_HANDLED_EXTERNALLY, ERRORS, EXPIRED_NO_ARRIVAL, EXPIRED_NO_DEPARTURE, GOODS_ARRIVED, GOODS_ARRIVED_MESSAGE, GOODS_HAVE_EXITED,
     QUERY_NOTIFICATION_MESSAGE, RECEIVED, RELEASED, UNDERGOING_PHYSICAL_CHECK, WITHDRAWN, PENDING, REQUESTED_CANCELLATION, ON_HOLD, DETAINED,
-    UNKNOWN = Value
+    GOODS_SEIZED, GOODS_DESTROYED, UNKNOWN = Value
 
   lazy val actionRequiredStatuses = Set(ADDITIONAL_DOCUMENTS_REQUIRED, QUERY_NOTIFICATION_MESSAGE, ON_HOLD)
 
   lazy val cancelledStatuses = Set(CANCELLED, EXPIRED_NO_ARRIVAL, WITHDRAWN, EXPIRED_NO_DEPARTURE)
 
   lazy val rejectedStatuses = Set(ERRORS)
+
+  lazy val seizedOrDestroyedStatuses: Set[Value] = Set(GOODS_SEIZED, GOODS_DESTROYED)
 
   lazy val amendmentBlockingStatuses = Set(ERRORS, GOODS_HAVE_EXITED, EXPIRED_NO_ARRIVAL, EXPIRED_NO_DEPARTURE, CANCELLED, WITHDRAWN)
 
@@ -55,6 +57,7 @@ object EnhancedStatus extends Enumeration {
     if (actionRequiredStatuses.contains(status)) ActionRequiredStatuses
     else if (cancelledStatuses.contains(status)) CancelledStatuses
     else if (rejectedStatuses.contains(status)) RejectedStatuses
+    else if (seizedOrDestroyedStatuses.contains(status)) SeizedOrDestroyedStatuses
     else SubmittedStatuses
 }
 
@@ -66,6 +69,10 @@ object StatusGroup extends Enumeration {
   val CancelledStatuses = Value("cancelled")
   val RejectedStatuses = Value("rejected")
   val SubmittedStatuses = Value("submitted")
+  val SeizedOrDestroyedStatuses = Value("seized")
 
   lazy val statusGroups = List(SubmittedStatuses, ActionRequiredStatuses, RejectedStatuses, CancelledStatuses)
+
+  def dashboardStatusGroups(seizedAndDestroyedEnabled: Boolean): List[StatusGroup] =
+    if (seizedAndDestroyedEnabled) statusGroups :+ SeizedOrDestroyedStatuses else statusGroups
 }
