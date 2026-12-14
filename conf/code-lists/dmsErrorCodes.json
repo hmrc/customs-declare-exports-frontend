@@ -1,73 +1,73 @@
 [
   {
     "code": "CDS10001",
-    "en": "Obligation Error: Mandatory Data Element has not been provided",
-    "cy": "Gwall Ymrwymiad: Nid yw Elfen Ddata Orfodol wedi\u2019i rhoi"
+    "en": "Obligation error: Mandatory Data Element has not been provided",
+    "cy": "Gwall Ymrwymiad: Nid yw Elfen Ddata Orfodol wedi’i rhoi"
   },
   {
     "code": "CDS10002",
-    "en": "Obligation Error: Data Element is not allowed",
+    "en": "Obligation error: Data Element is not allowed",
     "cy": "Gwall Ymrwymiad: Ni chaniateir yr Elfen Ddata"
   },
   {
     "code": "CDS10003",
-    "en": "Obligation Error: Number of Occurrences exceeds what is allowed for the Data Element",
-    "cy": "Gwall Ymrwymiad: Mae nifer yr achosion yn fwy na\u2019r hyn a ganiateir ar gyfer yr Elfen Ddata"
+    "en": "Obligation error: Number of Occurrences exceeds what is allowed for the Data Element",
+    "cy": "Gwall Ymrwymiad: Mae nifer yr achosion yn fwy na’r hyn a ganiateir ar gyfer yr Elfen Ddata"
   },
   {
     "code": "CDS10004",
-    "en": "Commodity code Error: Mandatory data element not provided or format error or number of occurrences exceeds what is allowed for the data element",
-    "cy": "Gwall cod nwyddau: Elfen ddata orfodol heb ei rhoi neu wall i\u2019r fformat neu fod nifer yr achosion yn fwy na\u2019r hyn a ganiateir ar gyfer yr elfen ddata"
+    "en": "Commodity code Error: Mandatory data element not provided and/or format error and/or number of occurrences exceeds what is allowed for the data element",
+    "cy": "Gwall Cod Nwyddau: Nid yw’r elfen ddata orfodol wedi’i darparu a/neu mae gwall fformat a/neu mae nifer yr achosion yn fwy na’r hyn a ganiateir ar gyfer yr elfen ddata"
   },
   {
     "code": "CDS10010",
-    "en": "Format Error: Invalid format",
-    "cy": "Gwall i\u2019r fformat: Fformat annilys"
+    "en": "Format error: data element has invalid format",
+    "cy": "Gwall Fformat: mae fformat yr elfen ddata yn annilys"
   },
   {
     "code": "CDS10020",
-    "en": "Data Error: Data Element contains invalid value",
-    "cy": "Gwall i\u2019r Data: Mae\u2019r Elfen Ddata yn cynnwys gwerth annilys"
+    "en": "Domain error: data element contains invalid value",
+    "cy": "Gwall i’r Data: Mae’r Elfen Ddata yn cynnwys gwerth annilys"
   },
   {
     "code": "CDS10021",
     "en": "Data Error: Value must be positive",
-    "cy": "Gwall i\u2019r Data: Mae\u2019n rhaid i\u2019r gwerth fod yn bositif"
+    "cy": "Gwall i’r Data: Mae’n rhaid i’r gwerth fod yn bositif"
   },
   {
     "code": "CDS10045",
-    "en": "Calculated item Customs value is negative. Check Declaration valuation data",
-    "cy": "Mae gwerth tollau\u2019r eitem wedi\u2019i chyfrifo\u2019n negyddol. Gwirio data prisio\u2019r Datganiad"
+    "en": "Calculated item Customs value is negative. Check declaration valuation data.",
+    "cy": "Mae gwerth tollau’r eitem wedi’i chyfrifo’n negyddol. Gwirio data prisio’r Datganiad"
   },
   {
     "code": "CDS11003",
-    "en": "Relation Error: The value declared in Total Number of Items (D.E. 1/9) does not correspond with the number of Goods Items on the Declaration",
-    "cy": "Gwall Perthynas: Nid yw\u2019r gwerth a ddatganwyd yn \u2018Cyfanswm yr Eitemau\u2019 (D.E. 1/9) yn cyfateb \u00e2 nifer yr Eitemau o Nwyddau ar y Datganiad"
+    "en": "Relation error: The value declared in Total Number of Items (D.E. 1/9) does not correspond with the number of goods items on the declaration",
+    "cy": "Gwall Perthynas: Nid yw’r gwerth a ddatganwyd yn ‘Cyfanswm yr Eitemau’ (D.E. 1/9) yn cyfateb â nifer yr Eitemau o Nwyddau ar y Datganiad"
   },
   {
     "code": "CDS11004",
-    "en": "Relation error: The combination of Trade Movement Type, Declaration Type followed by requested procedure and /or previous procedure code is invalid",
-    "cy": "Gwall Perthynas: Mae\u2019r cyfuniad o \u2018Math o Symudiadau Masnachol\u2019, \u2018Math o Ddatganiad\u2019 wedi\u2019u dilyn gan weithdrefn y gofynnir amdani a / neu god gweithdrefn flaenorol yn annilys"
+    "en": "Relation error: The combination of Trade Movement Type, Declaration Type followed by requested procedure and /or previous procedure code is invalid.",
+    "cy": "Gwall Perthynas: Mae’r cyfuniad o ‘Math o Symudiadau Masnachol’, ‘Math o Ddatganiad’ wedi’u dilyn gan weithdrefn y gofynnir amdani a / neu god gweithdrefn flaenorol yn annilys"
   },
   {
     "code": "CDS11005",
-    "en": "Relation Error: The Requested Procedure (D.E. 1/10) for each Goods Item must derive the same Declaration Category (e.g. H1) or acceptance date is not valid. No further validation has been carried out",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i\u2019r Weithdrefn y gofynnir amdani (D.E. 1/10) ar gyfer pob Eitem o Nwyddau ddeillio o\u2019r un Categori Datganiad (e.e. H1) neu nid yw\u2019r dyddiad derbyn yn ddilys. Does dim dilysiad pellach wedi\u2019i wneud"
+    "en": "Relation Error: The Requested Procedure (D.E. 1/10) for each Goods Item must derive the same Declaration Category (e.g. H1) or acceptance date is not valid. No further validation has been carried out.",
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r Weithdrefn y gofynnir amdani (D.E. 1/10) ar gyfer pob Eitem o Nwyddau ddeillio o’r un Categori Datganiad (e.e. H1) neu nid yw’r dyddiad derbyn yn ddilys. Does dim dilysiad pellach wedi’i wneud"
   },
   {
     "code": "CDS11006",
     "en": "Relation Error: Net Mass must be lower than Gross Mass",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i\u2019r M\u00e0s Net fod yn is na\u2019r M\u00e0s Gros"
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r Màs Net fod yn is na’r Màs Gros"
   },
   {
     "code": "CDS11007",
-    "en": "Relation Error: The submitter of the Additional Message differs from the original Declaration",
-    "cy": "Gwall Perthynas: Mae cyflwynydd y Neges Ychwanegol yn wahanol i\u2019r Datganiad gwreiddiol"
+    "en": "Relation Error: The submitter of the Additional Message differs from the original declaration.",
+    "cy": "Gwall Perthynas: Mae cyflwynydd y Neges Ychwanegol yn wahanol i’r Datganiad gwreiddiol"
   },
   {
     "code": "CDS11012",
-    "en": "Element is not allowed to be amended on this Declaration Type",
-    "cy": "Ni chaniateir diwygio\u2019r elfen ar y Math o Ddatganiad hwn"
+    "en": "Element is not allowed to be amended on this declaration type",
+    "cy": "Ni chaniateir diwygio’r elfen ar y Math o Ddatganiad hwn"
   },
   {
     "code": "CDS12003",
@@ -76,288 +76,303 @@
   },
   {
     "code": "CDS12005",
-    "en": "Authorisation Error: Invalid Party ID",
-    "cy": "Gwall Awdurdodi: Dynodydd y Parti\u2019n Annilys"
+    "en": "Authorisation Error: Party ID unknown or invalid",
+    "cy": "Gwall Awdurdodi: Mae ID y parti yn anhysbys neu’n annilys"
   },
   {
     "code": "CDS12006",
     "en": "License Error: License has expired; or License ID cannot be recognised; or License ID does not belong to the party on the declaration; or License declared has insufficient balance remaining; or License does not apply to the goods or country declared",
-    "cy": "Gwall i\u2019r Drwydded: Mae\u2019r drwydded wedi dod i ben; neu ni ellir adnabod Dynodydd y drwydded; neu nid yw Dynodydd y drwydded yn perthyn i\u2019r parti ar y datganiad; neu nad oes gan y drwydded sydd wedi\u2019i datgan ddigon o falans yn weddill; neu nid yw\u2019r drwydded yn berthnasol i\u2019r nwyddau neu\u2019r wlad sydd wedi\u2019u datgan"
+    "cy": "Gwall i’r Drwydded: Mae’r drwydded wedi dod i ben; neu ni ellir adnabod Dynodydd y drwydded; neu nid yw Dynodydd y drwydded yn perthyn i’r parti ar y datganiad; neu nad oes gan y drwydded sydd wedi’i datgan ddigon o falans yn weddill; neu nid yw’r drwydded yn berthnasol i’r nwyddau neu’r wlad sydd wedi’u datgan"
   },
   {
     "code": "CDS12007",
     "en": "Authorisation Error: Authorisation has expired or Authorisation reference number provided is not recognised",
-    "cy": "Gwall Awdurdodi: Mae awdurdodiad wedi dod i ben neu ni adwaenir y cyfeirnod awdurdodi sydd wedi\u2019i roi"
+    "cy": "Gwall Awdurdodi: Mae awdurdodiad wedi dod i ben neu ni adwaenir y cyfeirnod awdurdodi sydd wedi’i roi"
   },
   {
     "code": "CDS12013",
-    "en": "Authorisation Error: Invalid VAT number",
-    "cy": "Gwall Awdurdodi: Rhif TAW annilys"
+    "en": "Authorisation Error: provided VAT number is not a valid destination for VAT transfer",
+    "cy": "Gwall Awdurdodi: nid yw’r rhif TAW a ddarparwyd yn ddilys ar gyfer trosglwyddo TAW"
   },
   {
     "code": "CDS12014",
-    "en": "Sequence Error: A Goods Arrival Notification must follow a pre-lodged Declaration",
-    "cy": "Gwall Dilyniant: Mae\u2019n rhaid i Hysbysiad o Nwyddau sy\u2019n cyrraedd ddilyn datganiad a gyflwynwyd ymlaen llaw"
+    "en": "Sequence Error: A Goods Arrival Notification must follow a pre-lodged declaration.",
+    "cy": "Gwall Dilyniant: Mae’n rhaid i Hysbysiad o Nwyddau sy’n cyrraedd ddilyn datganiad a gyflwynwyd ymlaen llaw"
   },
   {
     "code": "CDS12015",
-    "en": "Sequence Error: AdditionalMessage.declarationReference does not refer to an existing declaration or the existing declaration is not in a permissable state to process the request",
-    "cy": "Gwall Dilyniant: Nid yw AdditionalMessage.declarationReferenceyn cyfeirio at ddatganiad presennol neu nid yw\u2019r datganiad perthnasol mewn cyflwr caniataol i brosesu\u2019r cais"
+    "en": "Sequence Error: AdditionalMessage.declarationReference does not refer to an existing declaration or the existing declaration is not in a permissible state to process the request",
+    "cy": "Gwall Dilyniant: Nid yw AdditionalMessage.declarationReferenceyn cyfeirio at ddatganiad presennol neu nid yw’r datganiad perthnasol mewn cyflwr caniataol i brosesu’r cais"
   },
   {
     "code": "CDS12016",
-    "en": "Date Error: The acceptance date must not be in the future and must not be more than 180 days in the past",
-    "cy": "Gwall i\u2019r Dyddiad: Ni all y dyddiad derbyn fod yn y dyfodol ac mae\u2019n rhaid peidio \u00e2 bod yn fwy na 180 diwrnod yn y gorffennol"
+    "en": "Date Error: The acceptance date must not be in the future and must not be more than 180 days in the past.",
+    "cy": "Gwall i’r Dyddiad: Ni all y dyddiad derbyn fod yn y dyfodol ac mae’n rhaid peidio â bod yn fwy na 180 diwrnod yn y gorffennol"
   },
   {
     "code": "CDS12022",
-    "en": "Relation Error: The Goods Item Number (D.E. 1/6) is larger than the total number of Goods Items on the Declaration",
+    "en": "Relation Error: The Good Item Number (D.E. 1/6) is larger than the total number of goods items on the declaration",
     "cy": "Gwall Perthynas: Mae Rhif yr Eitem o Nwyddau (D.E. 1/6) yn fwy na chyfanswm yr Eitemau o Nwyddau ar y Datganiad"
   },
   {
     "code": "CDS12024",
     "en": "Uniqueness Error: The value declared should be unique",
-    "cy": "Gwall Unigryw: Dylai\u2019r gwerth a ddatgenir fod yn unigryw"
+    "cy": "Gwall Unigryw: Dylai’r gwerth a ddatgenir fod yn unigryw"
   },
   {
     "code": "CDS12026",
-    "en": "Uniqueness Error: The same Data Element cannot be amended more than once in the same request",
-    "cy": "Gwall Unigryw: Ni ellir diwygio\u2019r un Elfen Ddata fwy nag unwaith yn yr un cais"
+    "en": "Uniqueness Error: The same data element cannot be amended more than once in the same request.",
+    "cy": "Gwall Unigryw: Ni ellir diwygio’r un Elfen Ddata fwy nag unwaith yn yr un cais"
   },
   {
     "code": "CDS12031",
-    "en": "Sequence Error: Goods Arrival Notification must be submitted within 30 days",
-    "cy": "Gwall Dilyniant: Mae\u2019n rhaid cyflwyno Hysbysiad o Nwyddau sy\u2019n cyrraedd cyn pen 30 diwrnod"
+    "en": "Sequence Error: Goods Arrival Notification must be submitted within 30 days.",
+    "cy": "Gwall Dilyniant: Mae’n rhaid cyflwyno Hysbysiad o Nwyddau sy’n cyrraedd cyn pen 30 diwrnod"
   },
   {
     "code": "CDS12034",
-    "en": "Relation Error: Submission channel of the amendment must be the same as the original Declaration",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i sianel gyflwyno\u2019r diwygiad fod yr un fath \u00e2\u2019r Datganiad gwreiddiol"
+    "en": "Relation Error: Submission channel of amendment must be the same as the original declaration.",
+    "cy": "Gwall Perthynas: Mae’n rhaid i sianel gyflwyno’r diwygiad fod yr un fath â’r Datganiad gwreiddiol"
   },
   {
     "code": "CDS12036",
-    "en": "Sequence Error: A new request cannot be submitted until a response is received to your previous request",
-    "cy": "Gwall Dilyniant: Ni ellir cyflwyno cais newydd hyd nes y ceir ymateb i\u2019ch cais blaenorol"
+    "en": "Sequence Error: A new request cannot be submitted until a response is received to your previous request.",
+    "cy": "Gwall Dilyniant: Ni ellir cyflwyno cais newydd hyd nes y ceir ymateb i’ch cais blaenorol"
   },
   {
     "code": "CDS12042",
-    "en": "Relation Error: Elements must be identical within the GoodsItem",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i elfennau fod yn union yr un fath o fewn GoodsItem"
+    "en": "Relation error: elements must be identical within the Goods Item",
+    "cy": "Gwall Perthynas: Mae’n rhaid i elfennau fod yn union yr un fath o fewn GoodsItem"
   },
   {
     "code": "CDS12044",
-    "en": "MUCR exists and has previously been shut",
-    "cy": "Mae\u2019r MUCR yn bodoli ac wedi ei gau yn flaenorol"
+    "en": "External Validation MUCR result: validation errors encountered",
+    "cy": "Canlyniad Dilysu Allanol MUCR: gwallau o ran dilysu wedi codi"
   },
   {
     "code": "CDS12046",
-    "en": "Process Error: Goods Arrival Notification was not received within 30 days of the pre-lodged Declaration",
-    "cy": "Gwall i\u2019r broses: Ni ddaeth Hysbysiad o Nwyddau sy\u2019n Cyrraedd i law cyn pen 30 diwrnod i\u2019r datganiad a gyflwynwyd ymlaen llaw"
+    "en": "Process Error: Goods Arrival Notification was not received within 30 days of the pre-lodged declaration.",
+    "cy": "Gwall i’r broses: Ni ddaeth Hysbysiad o Nwyddau sy’n Cyrraedd i law cyn pen 30 diwrnod i’r datganiad a gyflwynwyd ymlaen llaw"
   },
   {
     "code": "CDS12050",
-    "en": "A valid Requested Procedure (D.E. 1/10) has not been provided or acceptance date is not valid. No further validation has been carried out",
-    "cy": "Nid yw gweithdrefn y gofynnir amdani ddilys (D.E. 1/10) wedi\u2019i rhoi neu nid yw\u2019r dyddiad derbyn yn ddilys. Does dim dilysiad pellach wedi\u2019i wneud"
+    "en": "A valid Requested Procedure (D.E. 1/10) has not been provided or acceptance date is not valid. No further validation has been carried out.",
+    "cy": "Nid yw gweithdrefn y gofynnir amdani ddilys (D.E. 1/10) wedi’i rhoi neu nid yw’r dyddiad derbyn yn ddilys. Does dim dilysiad pellach wedi’i wneud"
   },
   {
     "code": "CDS12052",
     "en": "A valid Declaration Type (D.E. 1/2) has not been provided or acceptance date is not valid. No further validation has been carried out",
-    "cy": "Nid yw Math o Ddatganiad dilys (D.E. 1/2) wedi\u2019i roi neu nid yw\u2019r dyddiad derbyn yn ddilys. Does dim dilysiad pellach wedi\u2019i wneud"
+    "cy": "Nid yw Math o Ddatganiad dilys (D.E. 1/2) wedi’i roi neu nid yw’r dyddiad derbyn yn ddilys. Does dim dilysiad pellach wedi’i wneud"
   },
   {
     "code": "CDS12056",
-    "en": "Relation Error: The combination of elements is not allowed",
+    "en": "Relation error: the combination of elements is not allowed",
     "cy": "Gwall Perthynas: Ni chaniateir cyfuniad o elfennau"
   },
   {
     "code": "CDS12057",
-    "en": "Relation Error: The invoice currency must be the same for every Goods Item on the Declaration",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i arian cyfred yr anfoneb fod yr un fath ar gyfer pob Eitem o Nwyddau ar y Datganiad"
+    "en": "Relation Error: The invoice currency must be the same for every goods item on the declaration.",
+    "cy": "Gwall Perthynas: Mae’n rhaid i arian cyfred yr anfoneb fod yr un fath ar gyfer pob Eitem o Nwyddau ar y Datganiad"
   },
   {
     "code": "CDS12058",
-    "en": "Relation Error: At least one packaging quantity must be greater than zero",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i o leiaf un swm o ddeunydd pacio fod yn fwy na sero"
+    "en": "Relation Error: When the packaging quantity is zero, then there must be another goods item with the same marks and numbers having a quantity greater than zero",
+    "cy": "Gwall Perthynas: Pan fo nifer y pecynnau yn sero, mae’n rhaid bod eitem arall o nwyddau sydd â’r un marciau a rhifau, ac sydd â swm sy’n fwy na sero"
   },
   {
     "code": "CDS12062",
-    "en": "DUCR previously used within the last 12 months",
-    "cy": "DUCR a ddefnyddiwyd yn flaenorol yn y 12 mis diwethaf"
+    "en": "External Validation DUCR result: validation errors encountered",
+    "cy": "Canlyniad Dilysu Allanol DUCR: gwallau o ran dilysu wedi codi"
+  },
+  {
+    "code": "CDS12066",
+    "en": "This element or value is not allowed in combination with the declared element(s) or value(s).",
+    "cy": "Ni chaniateir yr elfen neu’r gwerth hwn ar y cyd â’r elfennau neu’r gwerthoedd datganedig"
+  },
+  {
+    "code": "CDS12067",
+    "en": "These elements or values are not allowed in combination with the declared element(s) or value(s).",
+    "cy": "Ni chaniateir yr elfennau na’r gwerthoedd hyn ar y cyd â’r elfennau neu’r gwerthoedd datganedig"
   },
   {
     "code": "CDS12068",
     "en": "This combination of elements mandates the declaration of a Document Identifier",
-    "cy": "Mae\u2019r cyfuniad hwn o elfennau yn ei gwneud hi\u2019n orfodol i ddatgan Dynodydd Dogfen"
+    "cy": "Mae’r cyfuniad hwn o elfennau yn ei gwneud hi’n orfodol i ddatgan Dynodydd Dogfen"
+  },
+  {
+    "code": "CDS12069",
+    "en": "Declaration invalidation is already being processed at the Office of Exit. Please wait for further update.",
+    "cy": "Mae annilysu datganiad eisoes yn cael ei brosesu yn y Swyddfa lle mae’r nwyddau’n Gadael. Arhoswch am ddiweddariad pellach"
   },
   {
     "code": "CDS12070",
-    "en": "Relation Error: The value supplied in Data Element 1 mandates the completion of Data Element 2",
-    "cy": "Gwall Perthynas: Mae\u2019r gwerth a roddwyd yn Elfen Ddata 1 yn mynnu bod Elfen Ddata 2 yn cael ei chwblhau"
+    "en": "Relation error: The value supplied in Data Element 1 mandates the completion of Data Element 2",
+    "cy": "Gwall Perthynas: Mae’r gwerth a roddwyd yn Elfen Ddata 1 yn mynnu bod Elfen Ddata 2 yn cael ei chwblhau"
   },
   {
     "code": "CDS12071",
-    "en": "Relation Error: Data Element must be supplied at either header or item level and cannot be declared at both levels",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi\u2019r Elfen Ddata ar naill ai lefel y pennyn neu lefel yr eitem ac ni ellir ei datgan ar y ddwy lefel"
+    "en": "Relation error: Data Element must be supplied at either header or item level and cannot be declared at both levels",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi’r Elfen Ddata ar naill ai lefel y pennyn neu lefel yr eitem ac ni ellir ei datgan ar y ddwy lefel"
   },
   {
     "code": "CDS12072",
-    "en": "Relation Error: Either Data Element 1 or Data Element 2 must be supplied, but not both",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi naill ai Elfen Ddata 1 neu Elfen Ddata 2, ond nid y ddau ohonynt"
+    "en": "Relation error: Either Data Element 1 or Data Element 2 must be supplied, but not both",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi naill ai Elfen Ddata 1 neu Elfen Ddata 2, ond nid y ddau ohonynt"
   },
   {
     "code": "CDS12073",
-    "en": "Relation Error: Data Element must be supplied at header or item level",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi\u2019r Elfen Ddata ar lefel y pennyn neu lefel yr eitem"
+    "en": "Relation error: Data Element must be supplied at header or item level",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi’r Elfen Ddata ar lefel y pennyn neu lefel yr eitem"
   },
   {
     "code": "CDS12074",
-    "en": "Relation Error: Because Data Element 1 is not supplied, Data Element 2 is mandatory",
+    "en": "Relation error: Because Data Element 1 is not supplied, Data Element 2 is mandatory",
     "cy": "Gwall Perthynas: Gan nad yw Elfen Ddata 1 yn cael ei rhoi, mae Elfen Ddata 2 yn orfodol"
   },
   {
     "code": "CDS12075",
-    "en": "Relation Error: Data Element 2 must not be supplied with this value in Data Element 1",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid peidio \u00e2 rhoi Elfen Ddata 2 gyda\u2019r gwerth hwn yn Elfen Ddata 1"
+    "en": "Relation error: Data Element 2 must not be supplied with this value in Data Element 1",
+    "cy": "Gwall Perthynas: Mae’n rhaid peidio â rhoi Elfen Ddata 2 gyda’r gwerth hwn yn Elfen Ddata 1"
   },
   {
     "code": "CDS12077",
     "en": "Relation Error: A valid value must be supplied in Data Element 2 as Data Element 1 is present",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi gwerth dilys yn Elfen Ddata 2 gan fod Elfen Ddata 1 yn bresennol"
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi gwerth dilys yn Elfen Ddata 2 gan fod Elfen Ddata 1 yn bresennol"
   },
   {
     "code": "CDS12078",
     "en": "Relation Error: As no Deferment Account Number is provided in D.E. 2/6, an immediate Method of Payment must be offered in D.E. 4/8",
-    "cy": "Gwall Perthynas: Gan nad oes Rhif y Cyfrif Gohirio wedi’i ddarparu yn D.E. 2/6 mae’n rhaid cynnig Dull o Dalu ar unwaith yn D.E. 4/8"
+    "cy": "Gwall Perthynas: Gan nad oes Rhif Cyfrif Gohirio wedi'i ddarparu yn D.E. 2/6, rhaid cynnig Dull Talu ar unwaith yn D.E. 4/8"
   },
   {
     "code": "CDS12079",
     "en": "Relation Error: Data Element 2 must not be supplied with Data Element 1",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid peidio \u00e2 rhoi Elfen Ddata 2 gydag Elfen Ddata 1"
+    "cy": "Gwall Perthynas: Mae’n rhaid peidio â rhoi Elfen Ddata 2 gydag Elfen Ddata 1"
   },
   {
     "code": "CDS12080",
-    "en": "Relation Error: Combination of Addition / Deduction codes (D.E. 4/9) is not allowed",
+    "en": "Relation error: Combination of Addition / Deduction codes (DE 4/9) is not allowed",
     "cy": "Gwall Perthynas: Ni chaniateir cyfuniad o godau ychwanegu / didynnu (D.E. 4/9)"
   },
   {
     "code": "CDS12081",
     "en": "Relation Error: Importer (D.E. 3/16) & Exporter (D.E. 3/2) must not be the same party",
-    "cy": "Gwall Perthynas: Ni all y Mewnforiwr (D.E. 3/16) a\u2019r Allforiwr (D.E. 3/2) fod yr un parti"
+    "cy": "Gwall Perthynas: Ni all y Mewnforiwr (D.E. 3/16) a’r Allforiwr (D.E. 3/2) fod yr un parti"
   },
   {
     "code": "CDS12082",
-    "en": "Relation Error: The currency declared in D.E. 4/11 must be the same as the currency declared in D.E. 4/14",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i\u2019r arian a ddatganwyd yn D.E. 4/11 fod yr un fath \u00e2\u2019r arian a ddatganwyd yn D.E. 4/14"
+    "en": "Relation error: The currency declared in DE 4/11 must be the same as the currency declared in DE 4/14",
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r arian a ddatganwyd yn D.E. 4/11 fod yr un fath â’r arian a ddatganwyd yn D.E. 4/14"
   },
   {
     "code": "CDS12083",
-    "en": "Relation Error: For Country of Preferential Origin D.E. 5/16 where mandated, only provide one country or country group, not both",
-    "cy": "Gwall Perthynas: Ar gyfer Gwlad o Darddiad Ffafriol D.E. 5/16, dim ond un gr\u0175p gwlad neu un wlad sydd angen ei rhoi, nid y ddau, lle bo hynny\u2019n orfodol"
+    "en": "Relation Error: For Country of Preferential Origin DE 5/16 where mandated, only provide one country or country group, not both",
+    "cy": "Gwall Perthynas: Ar gyfer Gwlad o Darddiad Ffafriol D.E. 5/16, dim ond un grŵp gwlad neu un wlad sydd angen ei rhoi, nid y ddau, lle bo hynny’n orfodol"
   },
   {
     "code": "CDS12084",
-    "en": "Relation Error: Either Consignee Name (D.E. 3/9) or Consignee Identification Number (D.E. 3/10) must be supplied, but not both",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi naill ai Enw\u2019r Derbynnydd (D.E. 3/9) neu Rif Adnabod y Derbynnydd (D.E. 3/10), ond nid y ddau"
+    "en": "Relation error: Either Consignee Name (DE 3/9) or Consignee Identification Number (DE 3/10) must be supplied, but not both",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi naill ai Enw’r Derbynnydd (D.E. 3/9) neu Rif Adnabod y Derbynnydd (D.E. 3/10), ond nid y ddau"
   },
   {
     "code": "CDS12086",
-    "en": "Relation Error: Either Carrier Name (D.E. 3/31) or Carrier Identification Number (D.E. 3/32) must be supplied, but not both",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi naill ai Enw\u2019r Cludwr (D.E.3/31) neu Rif Adnabod y Cludwr (D.E. 3/32), ond nid y ddau"
+    "en": "Relation error: Either Carrier Name (DE 3/31) or Carrier Identification Number (DE 3/32) must be supplied, but not both",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi naill ai Enw’r Cludwr (D.E.3/31) neu Rif Adnabod y Cludwr (D.E. 3/32), ond nid y ddau"
   },
   {
     "code": "CDS12087",
-    "en": "Relation Error: VAT Declaring Party Identification (D.E. 3/40), where mandated, must be supplied at either header or item",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi Dynodydd y Parti sy\u2019n Datgan TAW (D.E. 3/40), lle bo hynny\u2019n orfodol, naill ai yn y pennyn neu yn yr eitem"
+    "en": "Relation error: VAT Declaring Party Identification (DE 3/40), where mandated, must be supplied at either header or item",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi Dynodydd y Parti sy’n Datgan TAW (D.E. 3/40), lle bo hynny’n orfodol, naill ai yn y pennyn neu yn yr eitem"
   },
   {
     "code": "CDS12088",
-    "en": "Relation Error: Either Agent Name (D.E. 3/19) or Agent Identification Number (D.E. 3/20) must be supplied",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi naill ai Enw\u2019r Asiant (D.E. 3/19) neu Rif Adnabod yr Asiant (D.E. 3/20)"
+    "en": "Relation error: Either Agent Name (DE 3/19) or Agent Identification Number (DE 3/20) must be supplied",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi naill ai Enw’r Asiant (D.E. 3/19) neu Rif Adnabod yr Asiant (D.E. 3/20)"
   },
   {
     "code": "CDS12089",
-    "en": "Relation Error: Consignee Party Name (D.E.3/9) must be supplied at either header or item level",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi Enw Parti\u2019r Derbynnydd (D.E.3/9) ar naill ai lefel y pennyn neu lefel yr eitem"
+    "en": "Relation error: Consignee Party Name (DE3/9) must be supplied at either header  or item level",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi Enw Parti’r Derbynnydd (D.E.3/9) ar naill ai lefel y pennyn neu lefel yr eitem"
   },
   {
     "code": "CDS12090",
-    "en": "Relation Error: Carrier Name (D.E. 3/31) or Carrier Identification Number (D.E. 3/32) must be supplied for the 17X Additional Procedure Code at either header or item level",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi Enw\u2019r Cludwr (D.E. 3/31) neu Rif Adnabod y Cludwr (D.E. 3/32) ar gyfer y Cod Gweithdrefn Ychwanegol 17X ar naill ai lefel y pennyn neu lefel yr eitem"
+    "en": "Relation error: Carrier Name (DE 3/31) or Carrier Identification Number (DE 3/32)  must be supplied for the 17X Additional Procedure  Code at either header or item level",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi Enw’r Cludwr (D.E. 3/31) neu Rif Adnabod y Cludwr (D.E. 3/32) ar gyfer y Cod Gweithdrefn Ychwanegol 17X ar naill ai lefel y pennyn neu lefel yr eitem"
   },
   {
     "code": "CDS12091",
-    "en": "Relation Error: Consignee (D.E. 3/10) & Exporter (D.E. 3/1) must not be the same Party",
-    "cy": "Gwall Perthynas: Ni all y Derbynnydd (D.E. 3/10) a\u2019r Allforiwr (D.E. fod yr un Parti"
+    "en": "Relation error: Consignee (D.E. 3/10) & Exporter (D.E. 3/1) must not be the same Party",
+    "cy": "Gwall Perthynas: Ni all y Derbynnydd (D.E. 3/10) a’r Allforiwr (D.E. 3/1) fod yr un Parti"
   },
   {
     "code": "CDS12092",
-    "en": "Relation Error: Seller (D.E. 3/25) & Exporter (D.E. 3/1) must not be the same Party",
-    "cy": "Gwall Perthynas: Ni all y Gwerthwr (D.E. 3/25) a\u2019r Allforiwr (D.E. fod yr un Parti"
+    "en": "Relation error: Seller (DE 3/25) & Exporter (DE 3/1) must not be the same Party",
+    "cy": "Gwall Perthynas: Ni all y Gwerthwr (D.E. 3/25) a’r Allforiwr (D.E. 3/1) fod yr un Parti"
   },
   {
     "code": "CDS12095",
-    "en": "Relation Error: Additional Procedure Combination (D.E. 1/11) can only be used when Country of Dispatch/Export (D.E. 5/14) Exportation Country is a Third Country",
+    "en": "Relation error: Additional Procedure Combination (DE 1/11) can only be used when Country of Dispatch/Export (DE 5/14) Exportation Country is a Third Country",
     "cy": "Gwall Perthynas: Dim ond pan fydd y Wlad Anfon/Allforio (D.E. 5/14), y Wlad Allforio yn Drydedd Wlad, y gellir defnyddio Cyfuniad Gweithdrefn Ychwanegol (D.E. 1/11)"
   },
   {
     "code": "CDS12096",
-    "en": "Relation Error: Provided Authorisation Type (D.E. 3/39) requires specific document in Additional Documents",
-    "cy": "Gwall Perthynas: Mae\u2019r Math o Awdurdodiad a roddir (D.E. 3/39) yn gofyn am ddogfen benodol yn \u2018Dogfennau Ychwanegol\u2019"
+    "en": "Relation error: Provided Authorisation Type (D.E. 3/39) requires specific document in Additional Documents",
+    "cy": "Gwall Perthynas: Mae’r Math o Awdurdodiad a roddir (D.E. 3/39) yn gofyn am ddogfen benodol yn ‘Dogfennau Ychwanegol’"
   },
   {
     "code": "CDS12097",
-    "en": "Relation Error: Combination Additional Procedure Code (D.E. 1/11) and Country of Destination in D.E. 5/8 is not allowed",
-    "cy": "Gwall Perthynas: Ni chaniateir cyfuno Cod Gweithdrefn Ychwanegol (D.E. 1/11) \u00e2 Gwlad Pen y Daith yn D.E. 5/8"
+    "en": "Relation error: Combination Additional Procedure Code (D.E. 1/11) and Country of Destination in DE 5/8 is not allowed",
+    "cy": "Gwall Perthynas: Ni chaniateir cyfuno Cod Gweithdrefn Ychwanegol (D.E. 1/11) â Gwlad Pen y Daith yn D.E. 5/8"
   },
   {
     "code": "CDS12098",
-    "en": "Relation Error: Combination of Means of Transport (D.E. 7/14) and Delivery Terms in D.E. 4/1 is not allowed",
-    "cy": "Gwall Perthynas: Ni chaniateir cyfuno Dulliau Cludo (D.E. 7/14) \u00e2 Thelerau Danfon yn D.E. 4/1"
+    "en": "Relation Error: Combination of Means of Transport (DE 7/14) and Delivery Terms in DE 4/1 is not allowed",
+    "cy": "Gwall Perthynas: Ni chaniateir cyfuno Dulliau Cludo (D.E. 7/14) â Thelerau Danfon yn D.E. 4/1"
   },
   {
     "code": "CDS12099",
-    "en": "Relation Error: Combination of elements that make up the Goods Location Code (D.E. 5/23) is invalid",
-    "cy": "Gwall Perthynas: Mae cyfuniad yr elfennau sy\u2019n ffurfio\u2019r Cod Lleoliad y Nwyddau (D.E. 5/23) yn annilys"
+    "en": "Relation error: Combination of elements that make up the Goods Location code (D.E. 5/23) is invalid",
+    "cy": "Gwall Perthynas: Mae cyfuniad yr elfennau sy’n ffurfio’r Cod Lleoliad y Nwyddau (D.E. 5/23) yn annilys"
   },
   {
     "code": "CDS12100",
-    "en": "Relation Error: Combination of Delivery terms (D.E. 4/1) and Addition/Deduction code (D.E. 4/9) is not allowed",
-    "cy": "Gwall Perthynas: Ni chaniateir cyfuno telerau Danfon (D.E. 4/1) \u00e2 chod Ychwanegu/Didynnu (D.E. 4/9)"
+    "en": "Relation Error: Combination of Delivery terms (DE 4/1) and Addition/Deduction code (DE 4/9) is not allowed",
+    "cy": "Gwall Perthynas: Ni chaniateir cyfuno telerau Danfon (D.E. 4/1) â chod Ychwanegu/Didynnu (D E 4/9)"
   },
   {
     "code": "CDS12101",
-    "en": "Relation Error: Declared Tax Type (D.E. 4/3) is not allowed in combination with the Additional Procedure",
-    "cy": "Gwall Perthynas: Ni chaniateir cyfuno\u2019r Math o Dreth Datganedig (D.E. 4/3) \u00e2\u2019r Weithdrefn Ychwanegol"
+    "en": "Relation error: Declared Tax Type (DE 4/3) is not allowed in combination with the Additional Procedure",
+    "cy": "Gwall Perthynas: Ni chaniateir cyfuno’r Math o Dreth Datganedig (D.E. 4/3) â’r Weithdrefn Ychwanegol"
   },
   {
     "code": "CDS12102",
-    "en": "Relation Error: Deferred Payment Method in D.E. 4/8 is Required with the duty deferment account number provided in D.E. 2/6",
+    "en": "Relation error: Deferred Payment Method in D.E. 4/8 is Required with the duty deferment account number provided in D.E. 2/6",
     "cy": "Gwall Perthynas: Mae angen Dull Talu Gohiriedig yn D.E. 4/8 gyda rhif y cyfrif gohirio tollau a roddwyd yn D.E. 2/6"
   },
   {
     "code": "CDS12103",
-    "en": "Relation Error: Valid delivery destination is required in D.E. 5/8 for a CO declaration",
+    "en": "Relation error: Valid delivery destination is required in D.E.5/8 for a CO declaration",
     "cy": "Gwall Perthynas: Mae angen cyrchfan cyflenwi ddilys yn D.E. 5/8 ar gyfer datganiad CO"
   },
   {
     "code": "CDS12104",
-    "en": "Relation Error: Valid Import Procedure code (D.E. 1/10) is required",
+    "en": "Relation error: Valid Import Procedure code (D.E. 1/10) is required",
     "cy": "Gwall Perthynas: Mae angen cod Gweithdrefn Mewnforio dilys (D.E. 1/10)"
   },
   {
     "code": "CDS12105",
-    "en": "Relation Error: Addition/Deduction code (D.E. 4/9) not allowed with the declared Additional Procedure Code (D.E.1/11)",
-    "cy": "Gwall Perthynas: Ni chaniateir y cod Ychwanegu/Didynnu (D.E. 4/9) \u00e2\u2019r Cod Gweithdrefn Ychwanegol a ddatganwyd (D.E.1/11)"
+    "en": "Relation error: Addition/Deduction code (D.E. 4/9) not allowed with the declared Additional Procedure Code (D.E. 1/11)",
+    "cy": "Gwall Perthynas: Ni chaniateir y cod Ychwanegu/Didynnu (D.E. 4/9) â’r Cod Gweithdrefn Ychwanegol a ddatganwyd (D.E.1/11)"
   },
   {
     "code": "CDS12106",
-    "en": "Relation Error: Appropriate Additional Information Code must be provided in D.E. 2/2 with Additional Procedure Code 1CL",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi Cod Gwybodaeth Ychwanegol priodol yn D.E. 2/2 gyda Chod Gweithdrefn Ychwanegol 1CL"
+    "en": "Relation error: Appropriate Additional Information Code must be provided in D.E. 2/2 with Additional Procedure Code 1CL",
+    "cy": "Gwall Perthynas: Mae angen y Cod Gwybodaeth Ychwanegol Priodol i'w rhoi yn D.E. 2/2 gyda'r Cod Gweithdrefn Ychwanegol 1CL"
   },
   {
     "code": "CDS12107",
-    "en": "Relation Error: Conditions not met for the requested simplification. Please see CDS Trade Tariff Vol.3 Appendix 4",
-    "cy": "Gwall Perthynas: Nid oedd yr amodau wedi\u2019u bodloni ar gyfer y gwaith symleiddio y gofynnwyd amdano. Gweler Tariff Masnach CDS Cyfrol 3 Atodiad 4"
+    "en": "Relation error: Conditions not met for the requested simplification. Please see CDS Trade Tariff Vol.3 Appendix 4",
+    "cy": "Gwall Perthynas: Nid oedd yr amodau wedi’u bodloni ar gyfer y gwaith symleiddio y gofynnwyd amdano. Gweler Tariff Masnach CDS Cyfrol 3 Atodiad 4"
   },
   {
     "code": "CDS12108",
@@ -367,57 +382,57 @@
   {
     "code": "CDS12109",
     "en": "Obligation Error: When providing fixed rate of exchange rate in D.E. 4/15, a currency code of GBP must be supplied",
-    "cy": "Gwall Ymrwymiad: Wrth ddarparu cyfradd sefydlog o gyfradd gyfnewid yn D.E. 4/15, mae\u2019n rhaid cyflenwi cod arian cyfred o GBP"
+    "cy": "Gwall Ymrwymiad: Wrth ddarparu cyfradd sefydlog o gyfradd gyfnewid yn D.E. 4/15, mae’n rhaid cyflenwi cod arian cyfred o GBP"
   },
   {
     "code": "CDS12110",
-    "en": "Relation Error: A Quota Order number (D.E. 8/1) cannot be provided in combination with this Preference Code (D.E. 4/17)",
-    "cy": "Gwall Perthynas: Ni ellir rhoi rhif Archeb y Cwota (D.E. 8/1) ar y cyd \u00e2\u2019r Cod Ffafriaeth hwn (D.E. 4/17)"
+    "en": "Relation error: A Quota Order number (D.E.8/1) cannot be provided in combination with this Preference Code (D.E. 4/17)",
+    "cy": "Gwall Perthynas: Ni ellir rhoi rhif Archeb y Cwota (D.E. 8/1) ar y cyd â’r Cod Ffafriaeth hwn (D.E. 4/17)"
   },
   {
     "code": "CDS12111",
-    "en": "Relation Error: The provided tax amount (D.E. 4/6 or D.E. 4/7) must always be declared with currency code GBP",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i\u2019r swm o dreth a roddir (D.E. 4/6 neu D.E. 4/7) cael ei ddatgan gyda chod arian cyfred GBP bob tro"
+    "en": "Relation error: The provided tax amount (D.E. 4/6 or D.E. 4/7) must  always be declared with currency code GBP",
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r swm o dreth a roddir (D.E. 4/6 neu D.E. 4/7) cael ei ddatgan gyda chod arian cyfred GBP bob tro"
   },
   {
     "code": "CDS12112",
-    "en": "Relation Error: Airfreight related additions/deduction code must be provided in DE 4/9 when an airport place of loading is provided in DE 5/21",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi cod ychwanegiadau/didyniadau sy\u2019n gysylltiedig ag awyrgludiant yn D.E. 4/9 pan roddir maes awyr fel man llwytho yn D.E. 5/21"
+    "en": "Relation error: Airfreight related additions/deduction code must be provided in DE 4/9 when an airport place of loading is provided in DE 5/21",
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi cod ychwanegiadau/didyniadau sy’n gysylltiedig ag awyrgludiant yn D.E. 4/9 pan roddir maes awyr fel man llwytho yn D.E. 5/21"
   },
   {
     "code": "CDS12113",
-    "en": "Relation Error: Authorisation holder CGU requires a guarantee type of 0 or 1 to be provided in D.E.8/2",
-    "cy": "Gwall Perthynas: Mae deiliad yr awdurdod CGU yn gofyn bod y math o warant sy\u2019n cael ei roi yn 0 neu 1 yn D.E. 8/2"
+    "en": "Relation error: Authorisation holder CGU requires a guarantee type of 0 or 1 to be provided in D.E.8/2",
+    "cy": "Gwall Perthynas: Mae deiliad yr awdurdod CGU yn gofyn bod y math o warant sy’n cael ei roi yn 0 neu 1 yn D.E. 8/2"
   },
   {
     "code": "CDS12114",
-    "en": "Relation Error: Value declared must be less than 100 as D.E. 4/9 Additions/Deductions code is a percentage",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid i\u2019r gwerth a ddatganwyd fod yn llai na 100 gan fod cod D.E. 4/9 Ychwanegiadau/Didyniadau yn ganran"
+    "en": "Relation error: Value declared must be less than 100 as D.E. 4/9 Additions/Deductions code is a percentage",
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r gwerth a ddatganwyd fod yn llai na 100 gan fod cod D.E. 4/9 Ychwanegiadau/Didyniadau yn ganran"
   },
   {
     "code": "CDS12115",
-    "en": "Relation Error: Declared Procedure Code (D.E. 1/10 and / or 1/11) mandates the use of Additional Document (D.E. 2/3) 185C",
-    "cy": "Gwall Perthynas: Mae\u2019r Cod Gweithdrefn Datganedig (D.E. 1/10 a / neu 1/11) yn mynnu bod Dogfen Ychwanegol (D.E. 2/3) 185C yn cael ei defnyddio"
+    "en": "Relation error: Declared Procedure Code (D.E. 1/10 and / or 1/11) mandates the use of Additional Document (D.E. 2/3) 185C",
+    "cy": "Gwall Perthynas: Mae’r Cod Gweithdrefn a ddatganwyd (D.E. 1/10 a/neu 1/11) yn gofyn am ddefnyddio'r Dogfen Ychwanegol (D.E. 2/3) 185C"
   },
   {
     "code": "CDS12117",
-    "en": "Relation Error: Importer (D.E. 3/16) & Buyer (D.E. 3/27) must not be the same party",
-    "cy": "Gwall Perthynas: Ni all y Mewnforiwr (D.E. 3/16) a\u2019r Prynwr (D.E 3/27) fod yr un parti"
+    "en": "Relation error: Importer (D.E. 3/16) & Buyer (D.E. 3/27) must not be the same party",
+    "cy": "Gwall Perthynas: Ni chaniateir i'r Menter (D.E. 3/16) a'r Pwerthwr (D.E. 3/27) fod yn yr un partî"
   },
   {
     "code": "CDS12118",
-    "en": "Relation Error: Consignor (D.E.3/1) information must be supplied for the 17X Additional Procedure Code at either header or item level and cannot be declared at both levels",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi gwybodaeth gan yr anfonydd (D.E.3/1) ar gyfer y Cod Gweithdrefn Ychwanegol 17X ar naill ai lefel y pennyn neu lefel yr eitem, ac ni ellir ei datgan ar y ddwy lefel"
+    "en": "Relation error: Consignor (D.E.3/1) information must be supplied for the 17X Additional Procedure Code at either header or item level and cannot be declared at both levels",
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r gwybodaeth am y Consignor (D.E.3/1) gael ei ddarparu ar gyfer y Cod Gweithdrefn Ychwanegol 17X ar naill ai lefel y pennyn neu lefel yr eitem ac ni ellir ei ddatgan ar ddwy lefel"
   },
   {
     "code": "CDS12119",
-    "en": "Relation Error: Declared Additional Document (D.E. 2/3) is not allowed with this Procedure Code (D.E. 1/10 or D.E. 1/11)",
-    "cy": "Gwall Perthynas: Ni chaniateir Dogfen Ychwanegol Ddatganedig (D.E. 2/3) gyda\u2019r Cod Gweithdrefn hwn (D.E. 1/10 neu D.E. 1/11)"
+    "en": "Relation error: Declared Additional Document (D.E. 2/3) is not allowed with  this Procedure Code (D.E. 1/10 or D.E. 1/11)",
+    "cy": "Gwall Perthynas: Ni chaniateir Dogfen Ychwanegol Ddatganedig (D.E. 2/3) gyda’r Cod Gweithdrefn hwn (D.E. 1/10 neu D.E. 1/11)"
   },
   {
     "code": "CDS12120",
     "en": "Relation Error: The appropriate authorisation has not been declared for this Declaration Type (D.E. 1/2)",
-    "cy": "Gwall Perthynas: Nid yw\u2019r awdurdodiad priodol wedi\u2019i ddatgan ar gyfer y Math o Ddatganiad hwn (D.E. 1/2)"
+    "cy": "Gwall Perthynas: Nid yw’r awdurdodiad priodol wedi’i ddatgan ar gyfer y Math o Ddatganiad hwn (D.E. 1/2)"
   },
   {
     "code": "CDS12121",
@@ -427,12 +442,12 @@
   {
     "code": "CDS12123",
     "en": "Data Error: Value must be greater than 0",
-    "cy": "Gwall i\u2019r Data: Mae\u2019n rhaid i\u2019r gwerth fod yn fwy na 0"
+    "cy": "Gwall i’r Data: Mae’n rhaid i’r gwerth fod yn fwy na 0"
   },
   {
     "code": "CDS12125",
     "en": "DAN Error: Account number is not recognised; or Account is suspended or revoked; or Parties declared on the declaration do not have authority to use account number provided",
-    "cy": "Gwall DAN: Nid yw rhif y cyfrif yn cael ei adnabod; neu Mae\u2019r cyfrif wedi\u2019i atal neu wedi\u2019i ddirymu; neu Nid oes gan y part\u00efon a ddatganwyd ar y datganiad awdurdod i ddefnyddio rhif y cyfrif a roddwyd"
+    "cy": "Gwall DAN: Nid yw rhif y cyfrif yn cael ei adnabod; neu Mae’r cyfrif wedi’i atal neu wedi’i ddirymu; neu Nid oes gan y partïon a ddatganwyd ar y datganiad awdurdod i ddefnyddio rhif y cyfrif a roddwyd"
   },
   {
     "code": "CDS12132",
@@ -447,17 +462,17 @@
   {
     "code": "CDS12134",
     "en": "DUCR and MUCR formats not valid",
-    "cy": "Nid yw fformatau\u2019r DUCR a\u2019r MUCR yn ddilys"
+    "cy": "Nid yw fformatau’r DUCR a’r MUCR yn ddilys"
   },
   {
     "code": "CDS12135",
     "en": "Relation Error: Country of Export (DE 5/14) must be supplied at either header or item level",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi\u2019r Wlad Allforio (DE 5/14) ar naill ai lefel y pennyn neu lefel yr eitem"
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi’r Wlad Allforio (DE 5/14) ar naill ai lefel y pennyn neu lefel yr eitem"
   },
   {
     "code": "CDS12136",
     "en": "Relation Error: Provided Additional Procedure Code (D.E. 1/11) necessitates indirect representation (D.E. 3/21) for the following declaration types: C F Y J K Z",
-    "cy": "Gwall Perthynas: Mae\u2019r Cod Gweithdrefn Ychwanegol sydd wedi\u2019i roi (D.E. 1/11) yn golygu bod angen cynrychiolaeth anuniongyrchol (D.E. 3/21) ar gyfer y mathau o ddatganiadau canlynol: C F Y J K Z"
+    "cy": "Gwall Perthynas: Mae’r Cod Gweithdrefn Ychwanegol sydd wedi’i roi (D.E. 1/11) yn golygu bod angen cynrychiolaeth anuniongyrchol (D.E. 3/21) ar gyfer y mathau o ddatganiadau canlynol: C F Y J K Z"
   },
   {
     "code": "CDS12137",
@@ -472,32 +487,32 @@
   {
     "code": "CDS12139",
     "en": "Relation Error: Additional Information Code OVR01 must be provided in D.E. 2/2 when entering a manual tax amount in D.E. 4/6 or D.E. 4/7",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid rhoi Cod Gwybodaeth Ychwanegol OVR01 yn D.E. 2/2 wrth nodi swm y dreth law yn D.E. 4/6 neu D.E. 4/7"
+    "cy": "Gwall Perthynas: Mae’n rhaid rhoi Cod Gwybodaeth Ychwanegol OVR01 yn D.E. 2/2 wrth nodi swm y dreth law yn D.E. 4/6 neu D.E. 4/7"
   },
   {
     "code": "CDS12141",
-    "en": "Relation Error: Incompatible goods movements declared. Additional Information codes 'NIDOM' and 'NIIMP' must not be entered together on the same declaration",
-    "cy": "Gwall Perthynas: Symudiadau nwyddau anghydnaws wedi\u2019u datgan. Mae\u2019n rhaid peidio \u00e2 nodi codau AI \u2018NIDOM\u2019 a \u2018NIIMP\u2019 gyda\u2019i gilydd ar yr un datganiad"
+    "en": "Relation Error: Incompatible goods movements declared. AI codes 'NIDOM' and 'NIIMP' must not be entered together on the same declaration.",
+    "cy": "Gwall Perthynas: Symudiadau nwyddau anghydnaws wedi’u datgan. Mae’n rhaid peidio â nodi codau AI ‘NIDOM’ a ‘NIIMP’ gyda’i gilydd ar yr un datganiad"
   },
   {
     "code": "CDS12143",
-    "en": "Incompatible goods movements declared. Additional Information codes 'NIREM' and 'NIAID' must not be entered together on the same goods item on a declaration",
-    "cy": "Symudiadau nwyddau anghydnaws wedi\u2019u datgan. Mae\u2019n rhaid peidio \u00e2 nodi codau AI \u2018NIREM\u2019 a \u2018NIAID\u2019 gyda\u2019i gilydd ar yr un eitem o nwyddau ar ddatganiad"
+    "en": "Incompatible goods movements declared. AI codes 'NIREM' and 'NIAID' must not be entered together on the same goods item on a declaration.",
+    "cy": "Symudiadau nwyddau anghydnaws wedi’u datgan. Mae’n rhaid peidio â nodi codau AI ‘NIREM’ a ‘NIAID’ gyda’i gilydd ar yr un eitem o nwyddau ar ddatganiad"
   },
   {
     "code": "CDS12144",
     "en": "Relation Error: EU Quota order number beginning '09' must not be entered in D.E. 8/1 for any imports into the UK",
-    "cy": "Gwall Perthynas: Mae\u2019n rhaid peidio \u00e2 nodi rhif archeb Cwota\u2019r UE sy\u2019n dechrau \u201809\u2019 yn D.E. 8/1 ar gyfer unrhyw fewnforion i\u2019r DU"
+    "cy": "Gwall Perthynas: Mae’n rhaid peidio â nodi rhif archeb Cwota’r UE sy’n dechrau ‘09’ yn D.E. 8/1 ar gyfer unrhyw fewnforion i’r DU"
   },
   {
     "code": "CDS12145",
-    "en": "Relation Error: When declaring the Requested Procedure code 42 in D.E. 1/10, the Additional Information code NIIMP must be declared in D.E. 2/2",
-    "cy": "Gwall Perthynas: Wrth ddatgan cod 42 y Weithdrefn y gofynnwyd amdani yn D.E. 1/10, mae\u2019n rhaid datgan y cod Gwybodaeth Ychwanegol NIIMP yn D.E. 2/2"
+    "en": "Relation Error: When declaring the Requested Procedure code 42 in D.E. 1/10, the Additional Information code NIIMP must be declared in D.E. 2/3",
+    "cy": "Gwall Perthynas: Wrth ddatgan cod 42 y Weithdrefn y gofynnwyd amdani yn D.E. 1/10, mae’n rhaid datgan y cod Gwybodaeth Ychwanegol NIIMP yn D.E. 2/3"
   },
   {
     "code": "CDS12146",
     "en": "The Requested Procedure code 42 (D.E. 1/10) and Additional Information code OSR42 (D.E. 2/2) must be entered together on the same goods item",
-    "cy": "Mae\u2019n rhaid nodi\u2019r cod Gweithdrefn y gofynnwyd amdani 42 (D.E. 1/10) a chod Gwybodaeth Ychwanegol OSR42 (D.E. 2/2) gyda\u2019i gilydd ar yr un eitem o nwyddau"
+    "cy": "Mae’n rhaid nodi’r cod Gweithdrefn y gofynnwyd amdani 42 (D.E. 1/10) a chod Gwybodaeth Ychwanegol OSR42 (D.E. 2/2) gyda’i gilydd ar yr un eitem o nwyddau"
   },
   {
     "code": "CDS12147",
@@ -517,17 +532,82 @@
   {
     "code": "CDS12150",
     "en": "Authorisation Error: Authorisation reference number does not belong to the party on the declaration",
-    "cy": "Gwall Awdurdodi: Nid yw\u2019r cyfeirnod awdurdodi yn perthyn i\u2019r parti ar y datganiad"
+    "cy": "Gwall Awdurdodi: Nid yw’r cyfeirnod awdurdodi yn perthyn i’r parti ar y datganiad"
   },
   {
     "code": "CDS12151",
     "en": "Relation Error: When a licence is declared, ID must be unique from all other additional documents (DE 2/3) in the same goods item",
-    "cy": "Gwall Perthynas: Pan fydd trwydded yn cael ei ddatgan, mae’n rhaid i’r ID fod yn unigryw i gymharu â’r holl ddogfennau ychwanegol eraill (DE 2/3) yn yr un eitem nwyddau"
+    "cy": "Gwall Perthynas: Pan fydd trwydded yn cael ei datgan, mae'n rhaid i'r ID fod yn unigryw ac yn wahanol i'r holl ddogfennau ychwanegol eraill (DE 2/3) yn yr un eitem nwyddau"
+  },
+  {
+    "code": "CDS12152",
+    "en": "Additional Procedure Code (DE 1/11) 1H7 can only be used when submitting an SRDS declaration and is required to be declared on all goods items.",
+    "cy": "Gall Cod Gweithdrefn ychwanegol (DE 1/11) 1H7 ond cael ei ddefnyddio wrth gyflwyno datganiad SRDS ac mae angen iddo gael ei ddatgan ar yr holl eitemau nwyddau."
+  },
+  {
+    "code": "CDS12153",
+    "en": "Relation Error: EORIs with this country code are not supported",
+    "cy": "Gwall Perthynas: Ni chefnogir rhifau EORI gyda’r cod gwlad hwn"
+  },
+  {
+    "code": "CDS12154",
+    "en": "Incompatible goods movements declared. When AI code 'NIIMP', 'NIDOM' or 'NIEXP' is entered at item level in D.E. 2/2, Document Code – 999L cannot be entered in D.E.2/3",
+    "cy": "Symudiadau nwyddau anghydnaws wedi’u datgan. Pan gaiff cod AI ‘NIIMP’, ‘NIDOM’ neu ‘NIEXP’ ei nodi ar lefel eitem yn D.E. 2/2, Cod y Ddogfen – ni ellir nodi 999L yn D.E.2/3"
+  },
+  {
+    "code": "CDS12155",
+    "en": "Uniqueness Error: Only one instance of 999L may be declared in D.E. 2/3 per goods item",
+    "cy": "Gwall Unigrywiaeth: Dim ond un enghraifft o 999L y gellir ei datgan yn D.E. 2/3 fesul eitem nwyddau"
+  },
+  {
+    "code": "CDS12156",
+    "en": "Obligation Error: Mandatory Data Element has not been provided or the ID for previous document CLE must match the AcceptanceDate in the format yyyymmdd",
+    "cy": "Gwall Rhwymedigaeth: Nid yw’r Elfen Ddata Orfodol wedi’i darparu neu mae’n rhaid i’r ID ar gyfer CLE y ddogfen flaenorol gyd-fynd â’r DyddiadDerbyn yn y fformat bbbbmmdd"
+  },
+  {
+    "code": "CDS12157",
+    "en": "Invalid EORI - This Party must have a permanent business establishment in Northern Ireland or the European Union",
+    "cy": "EORI Annilys - Mae’n rhaid bod gan y Parti hwn sefydliad busnes parhaol yng Ngogledd Iwerddon neu’r Undeb Ewropeaidd"
+  },
+  {
+    "code": "CDS12158",
+    "en": "Missing Element - A non-GB EORI requires entry of NI Movement AI Codes in DE 2/2",
+    "cy": "Elfen Ar Goll -Mae rhif EORI nad yw’n dechrau â GB yn gofyn am gofnodi Codau Gwybodaeth Ychwanegol ar gyfer Symudiadau Gogledd Iwerddon yn Elfen Ddata 2/2"
+  },
+  {
+    "code": "CDS12170",
+    "en": "Authorisation Error: Invalid VAT number. Please note, if you are attempting to claim Onward Supply Relief (OSR), you must be identified as trading under the terms of the Northern Ireland Protocol (now Windsor Framework) for VAT.",
+    "cy": "Gwall Awdurdodi: Rhif TAW annilys. Sylwer, os ydych yn ceisio hawlio Rhyddhad Anfon Cyflenwad Ymlaen (OSR), mae’n rhaid i chi gael eich nodi fel rhywun sy’n masnachu o dan delerau Protocol Gogledd Iwerddon (Fframwaith Windsor bellach) ar gyfer TAW"
+  },
+  {
+    "code": "CDS12171",
+    "en": "Relation Error: The values supplied in Data Element 1 and Data Element 2 require a valid value to be provided in Data Element 3.",
+    "cy": "Gwall Perthynas: Mae'n rhaid darparu gwerth dilys yn Elfen Ddata 3 o ystyried y gwerthoedd a ddarperir yn Elfen Ddata 1 ac Elfen Ddata 2."
+  },
+  {
+    "code": "CDS12172",
+    "en": "Relation Error: The value(s) supplied in Data Element 1 and/or Data Element 2 require a valid value to be provided in Data Element 3 and/or Data Element 4.",
+    "cy": "Gwall Perthynas: Mae’n rhaid i’r gwerthoedd a darparwyd yn Elfen Ddata 1 a/neu Elfen Ddata 2 fod yn ddilys er mwyn cael eu rhoi yn Elfen Ddata 3 a/neu Elfen Ddata 4."
+  },
+  {
+    "code": "CDS12174",
+    "en": "Relation Error: The value declared in Total amount invoiced (D.E. 4/11) does not correspond with the total of all item price amounts (D.E. 4/14) on the declaration",
+    "cy": "Gwall Perthynas: Nid yw’r gwerth a ddatganwyd yng nghyfanswm yr anfoneb (D.E. 4/11) yn cyfateb i gyfanswm prisiau’r holl eitemau (D.E. 4/14) ar y datganiad"
+  },
+  {
+    "code": "CDS12500",
+    "en": "Validation error: value limit exceeded",
+    "cy": "Gwall Dilysu: mae’r gwerth yn uwch na’r terfyn a ganiateir"
   },
   {
     "code": "CDS13000",
     "en": "Credibility check: incredible value found",
-    "cy": "Gwiriad hygrededd: wedi dod o hyd i werth sy\u2019n anodd i\u2019w gredu"
+    "cy": "Gwiriad hygrededd: wedi dod o hyd i werth sy’n anodd i’w gredu"
+  },
+  {
+    "code": "CDS14000",
+    "en": "Credibility check: incredible quota value found",
+    "cy": "Gwiriad Hygrededd: nid yw’r gwerth cwota yn gredadwy"
   },
   {
     "code": "CDS19999",
@@ -542,12 +622,12 @@
   {
     "code": "CDS20002",
     "en": "Related movement does not match declaration",
-    "cy": "Nid yw\u2019r symudiad cysylltiedig yn cyfateb i\u2019r datganiad"
+    "cy": "Nid yw’r symudiad cysylltiedig yn cyfateb i’r datganiad"
   },
   {
     "code": "CDS20003",
     "en": "Related movement not found",
-    "cy": "Heb ddod o hyd i\u2019r symudiad cysylltiedig"
+    "cy": "Heb ddod o hyd i’r symudiad cysylltiedig"
   },
   {
     "code": "CDS40007",
@@ -557,7 +637,7 @@
   {
     "code": "CDS40010",
     "en": "Data element value does not apply",
-    "cy": "Nid yw\u2019r gwerth elfen ddata\u2019n berthnasol"
+    "cy": "Nid yw’r gwerth elfen ddata’n berthnasol"
   },
   {
     "code": "CDS40011",
@@ -565,14 +645,19 @@
     "cy": "Gwerth elfen ddata ar goll"
   },
   {
+    "code": "CDS40012",
+    "en": "At least one of the commodity codes you have declared requires additional information that cannot be provided on this dataset. Please use the standard full export declaration dataset (B1) instead.",
+    "cy": "Mae o leiaf un o’r codau nwyddau rydych wedi’u datgan yn gofyn am wybodaeth ychwanegol na ellir ei darparu ar y set ddata hon. Defnyddiwch y set ddata datganiad allforio llawn safonol (B1) yn lle hynny."
+  },
+  {
     "code": "CDS40013",
     "en": "Data element contains invalid value",
-    "cy": "Mae\u2019r elfen ddata\u2019n cynnwys gwerth annilys"
+    "cy": "Mae’r elfen ddata’n cynnwys gwerth annilys"
   },
   {
     "code": "CDS40044",
-    "en": "Unused Document",
-    "cy": "Dogfen heb ei defnyddio"
+    "en": "Disallowed Document",
+    "cy": "Dogfen na chaniateir"
   },
   {
     "code": "CDS40045",
@@ -587,12 +672,12 @@
   {
     "code": "CDS40049",
     "en": "Quota exhausted",
-    "cy": "Cwota wedi\u2019i lenwi"
+    "cy": "Cwota wedi’i lenwi"
   },
   {
     "code": "CDS40053",
     "en": "Quota suspended",
-    "cy": "Cwota wedi\u2019i atal"
+    "cy": "Cwota wedi’i atal"
   },
   {
     "code": "CDS40059",
@@ -607,47 +692,47 @@
   {
     "code": "CDS40068",
     "en": "Additional Excise code is missing",
-    "cy": "Cod Ecs\u00e9is ychwanegol ar goll"
+    "cy": "Cod Ecséis ychwanegol ar goll"
   },
   {
     "code": "CDS40069",
-    "en": "Quota closed",
-    "cy": "Cwota wedi\u2019i gau"
+    "en": "Quota Closed",
+    "cy": "Cwota wedi’i gau"
   },
   {
     "code": "CDS40070",
-    "en": "When Additional Information code 'NIIMP' is entered at item level in D.E. 2/2, it must be declared on all goods items in the declaration",
-    "cy": "Pan fydd cod AI \u2018NIIMP\u2019 yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae\u2019n rhaid ei ddatgan ar yr holl eitemau o nwyddau yn y datganiad"
+    "en": "When AI code 'NIIMP' is entered at item level in D.E. 2/2, it must be declared on all goods items in the declaration.",
+    "cy": "Pan fydd cod AI ‘NIIMP’ yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae’n rhaid ei ddatgan ar yr holl eitemau o nwyddau yn y datganiad"
   },
   {
     "code": "CDS40071",
-    "en": "When Additional Information code 'NIDOM' is entered at item level in D.E. 2/2, it must be declared on all goods items in the declaration",
-    "cy": "Pan fydd cod AI \u2018NIDOM\u2019 yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae\u2019n rhaid ei ddatgan ar yr holl eitemau o nwyddau yn y datganiad"
+    "en": "When AI code 'NIDOM' is entered at item level in D.E. 2/2, it must be declared on all goods items in the declaration",
+    "cy": "Pan fydd cod AI ‘NIDOM’ yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae’n rhaid ei ddatgan ar yr holl eitemau o nwyddau yn y datganiad"
   },
   {
     "code": "CDS40072",
-    "en": "When Additional Information code 'NIEXP' is entered at item level in D.E. 2/2, it must be declared on all goods items in the declaration",
-    "cy": "Pan fydd cod AI \u2018NIEXP\u2019 yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae\u2019n rhaid ei ddatgan ar yr holl eitemau o nwyddau yn y datganiad"
+    "en": "When AI code 'NIEXP' is entered at item level in D.E. 2/2, it must be declared on all goods items in the declaration",
+    "cy": "Pan gaiff cod AI ‘NIEXP’ ei nodi ar lefel eitem yn D.E. 2/2, mae’n rhaid ei ddatgan ar gyfer pob eitem o nwyddau yn y datganiad"
   },
   {
     "code": "CDS40073",
-    "en": "When de-risking Additional Information code 'NIREM' is entered at item level in D.E. 2/2, either 'NIIMP' or 'NIDOM' Additional Information codes must also be entered at item level on the same goods item",
-    "cy": "Pan fydd cod AI \u2018NIREM\u2019 dad-risgio\u2019n cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae\u2019n rhaid hefyd nodi naill ai cod AI \u2018NIIMP\u2019 neu \u2018NIDOM\u2019 ar lefel yr eitem ar yr un eitem o nwyddau"
+    "en": "When de-risking AI code 'NIREM' is entered at item level in D.E. 2/2, either 'NIIMP' or 'NIDOM' AI codes must also be entered at item level on the same goods item",
+    "cy": "Pan fydd cod AI ‘NIREM’ dad-risgio’n cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae’n rhaid hefyd nodi naill ai cod AI ‘NIIMP’ neu ‘NIDOM’ ar lefel yr eitem ar yr un eitem o nwyddau"
   },
   {
     "code": "CDS40074",
-    "en": "When subsidy Additional Information code 'NIAID' is entered at item level in D.E. 2/2, either 'NIIMP' or 'NIDOM' Additional Information codes must also be entered at item level on the same goods item",
-    "cy": "Pan fydd cod cymhorthdal AI \u2018NIAID\u2019 yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae\u2019n rhaid hefyd nodi naill ai cod AI \u2018NIIMP\u2019 neu \u2018NIDOM\u2019 ar lefel yr eitem ar yr un eitem o nwyddau"
+    "en": "When subsidy AI code 'NIAID' is entered at item level in D.E. 2/2, either 'NIIMP' or 'NIDOM' AI codes must also be entered at item level on the same goods item",
+    "cy": "Pan fydd cod cymhorthdal AI ‘NIAID’ yn cael ei nodi ar lefel yr eitem yn D.E. 2/2, mae’n rhaid hefyd nodi naill ai cod AI ‘NIIMP’ neu ‘NIDOM’ ar lefel yr eitem ar yr un eitem o nwyddau"
   },
   {
     "code": "CDS49999",
-    "en": "Unknown error result",
-    "cy": "Canlyniad gwall anhysbys"
+    "en": "Other errors",
+    "cy": "Gwallau eraill"
   },
   {
     "code": "CDS50000",
     "en": "Response from ALVS is not release",
-    "cy": "Nid yw ymateb gan ALVS wedi\u2019i ryddhau"
+    "cy": "Nid yw ymateb gan ALVS wedi’i ryddhau"
   },
   {
     "code": "CDS50001",
@@ -657,17 +742,22 @@
   {
     "code": "CDS50003",
     "en": "UCR is not at the top of its' consolidation",
-    "cy": "Nid yw\u2019r UCR ar frig ei lwyth cyfunol"
+    "cy": "Nid yw’r UCR ar frig ei lwyth cyfunol"
   },
   {
     "code": "CDS50008",
     "en": "UCR Type does not match UCR Format",
-    "cy": "Nid yw\u2019r math o UCR yn cyd-fynd \u00e2 fformat yr UCR"
+    "cy": "Nid yw’r math o UCR yn cyd-fynd â fformat yr UCR"
   },
   {
     "code": "CDS50015",
     "en": "Declaration is cancelled/terminated/invalidated/handled externally/rejected (upon arrival)",
     "cy": "Mae datganiad yn cael ei ganslo/terfynu/annilysu/trin yn allanol/gwrthod (wrth gyrraedd)"
+  },
+  {
+    "code": "CDS50018",
+    "en": "Goods Arrival Date/Time is invalid or not included",
+    "cy": "Mae Dyddiad/Amser Cyrraedd y Nwyddau yn annilys neu heb ei gynnwys"
   },
   {
     "code": "CDS50027",
@@ -677,12 +767,12 @@
   {
     "code": "CDS50028",
     "en": "Goods Location is invalid",
-    "cy": "Mae lleoliad y nwyddau\u2019n annilys"
+    "cy": "Mae lleoliad y nwyddau’n annilys"
   },
   {
     "code": "CDS50031",
     "en": "Request has been received after a successful RET",
-    "cy": "Mae cais wedi dod i law ar \u00f4l RET llwyddiannus"
+    "cy": "Mae cais wedi dod i law ar ôl RET llwyddiannus"
   },
   {
     "code": "CDS70711",
@@ -692,12 +782,12 @@
   {
     "code": "CDS70719",
     "en": "Licence Error: Electronic licence quoted although Document Status Code indicated paper licence",
-    "cy": "Gwall trwydded: Trwydded electronig wedi\u2019i nodi er bod Cod Statws y Ddogfen yn nodi trwydded bapur"
+    "cy": "Gwall trwydded: Trwydded electronig wedi’i nodi er bod Cod Statws y Ddogfen yn nodi trwydded bapur"
   },
   {
     "code": "CDS70724",
     "en": "Licence Error: Licence is not valid",
-    "cy": "Gwall trwydded: Nid yw\u2019r drwydded yn ddilys"
+    "cy": "Gwall trwydded: Nid yw’r drwydded yn ddilys"
   },
   {
     "code": "CDS70739",
@@ -712,17 +802,17 @@
   {
     "code": "CDS70758",
     "en": "Licence is not valid for declared Country of Destination",
-    "cy": "Nid yw\u2019r drwydded yn ddilys ar gyfer y Wlad Pen y Daith ddatganedig"
+    "cy": "Nid yw’r drwydded yn ddilys ar gyfer y Wlad Pen y Daith ddatganedig"
   },
   {
     "code": "CDS70760",
     "en": "Licence Error: Licence is not valid for the declared goods item",
-    "cy": "Gwall trwydded: Nid yw\u2019r drwydded yn ddilys ar gyfer yr eitem o nwyddau a ddatganwyd"
+    "cy": "Gwall trwydded: Nid yw’r drwydded yn ddilys ar gyfer yr eitem o nwyddau a ddatganwyd"
   },
   {
     "code": "CDS70761",
     "en": "Licence has insufficient quantity remaining to meet claim",
-    "cy": "Nid oes gan y drwydded ddigon ar \u00f4l i fodloni\u2019r hawliad"
+    "cy": "Nid oes gan y drwydded ddigon ar ôl i fodloni’r hawliad"
   },
   {
     "code": "CDS70791",
@@ -752,7 +842,7 @@
   {
     "code": "CDS71204",
     "en": "Licence is already surrendered",
-    "cy": "Trwydded eisoes wedi\u2019i hildio"
+    "cy": "Trwydded eisoes wedi’i hildio"
   },
   {
     "code": "CDS71206",
@@ -762,12 +852,12 @@
   {
     "code": "CDS71216",
     "en": "Transaction not permitted; Licence is inactive and is no longer available for use",
-    "cy": "Ni chaniateir y trafodyn; Mae\u2019r drwydded yn anweithredol ac nid yw bellach ar gael i\u2019w defnyddio"
+    "cy": "Ni chaniateir y trafodyn; Mae’r drwydded yn anweithredol ac nid yw bellach ar gael i’w defnyddio"
   },
   {
     "code": "CDS71236",
     "en": "Licence not valid for declared Country of Origin",
-    "cy": "Nid yw\u2019r drwydded yn ddilys ar gyfer y Wlad Tarddiad sydd wedi\u2019i datgan"
+    "cy": "Nid yw’r drwydded yn ddilys ar gyfer y Wlad Tarddiad sydd wedi’i datgan"
   },
   {
     "code": "CDS71252",
@@ -776,33 +866,33 @@
   },
   {
     "code": "CDS71262",
-    "en": "Licence Error: Document Status Code \"EA\" can only be declared on Type Y declarations",
-    "cy": "Licence Error: Document Status Code \"EA\" can only be declared on Type Y declarations"
+    "en": "Licence Error: Document Status Code \"EA\" can only be declared on Type Y declaration",
+    "cy": "Gwall Trwydded: Gall Cod Statws Dogfen “EA” dim ond cael ei ddatgan ar ddatganiad Type Y"
   },
   {
     "code": "CDS73329",
     "en": "Licence Error: Licence cannot be declared on declaration category/declaration type combination",
-    "cy": "Gwall trwydded: Ni ellir datgan trwydded ar gyfuniad o gategori\u2019r datganiad/math o ddatganiad"
+    "cy": "Gwall trwydded: Ni ellir datgan trwydded ar gyfuniad o gategori’r datganiad/math o ddatganiad"
   },
   {
     "code": "CDS77000",
     "en": "Obligation Error: ID must be provided for declared Document Code",
-    "cy": "Gwall Ymrwymiad: Mae\u2019n rhaid rhoi Dynodydd ar gyfer Cod y Ddogfen sydd wedi\u2019i ddatgan"
+    "cy": "Gwall Ymrwymiad: Mae’n rhaid rhoi Dynodydd ar gyfer Cod y Ddogfen sydd wedi’i ddatgan"
   },
   {
     "code": "CDS77001",
     "en": "Quantity must be provided for Document Category",
-    "cy": "Mae\u2019n rhaid rhoi swm ar gyfer Categori\u2019r Ddogfen"
+    "cy": "Mae’n rhaid rhoi swm ar gyfer Categori’r Ddogfen"
   },
   {
     "code": "CDS77002",
     "en": "Obligation Error: Document Status Code must be provided for declared Document Code",
-    "cy": "Gwall Ymrwymiad: Mae\u2019n rhaid rhoi Cod Statws y Ddogfen ar gyfer Cod y Dogfen sydd wedi\u2019i ddatgan"
+    "cy": "Gwall Ymrwymiad: Mae’n rhaid rhoi Cod Statws y Ddogfen ar gyfer Cod y Dogfen sydd wedi’i ddatgan"
   },
   {
     "code": "CDS77003",
     "en": "Licence Error: DUCR must be provided for an Import declaration with a Licence",
-    "cy": "Gwall trwydded: Mae\u2019n rhaid i DUCR gael ei roi ar gyfer datganiad Mewnforio gyda Thrwydded"
+    "cy": "Gwall trwydded: Mae’n rhaid i DUCR gael ei roi ar gyfer datganiad Mewnforio gyda Thrwydded"
   },
   {
     "code": "CDS77004",
@@ -812,92 +902,6 @@
   {
     "code": "CDS77005",
     "en": "Reason for waiver must be declared for Document Category",
-    "cy": "Mae\u2019n rhaid datgan rheswm dros yr ildiad ar gyfer Categori\u2019r Ddogfen"
-  },
-  {
-    "code": "CDS12153",
-    "en": "Relation Error: EORIs with this country code are not supported",
-    "cy": "Gwall Perthynas: Ni chefnogir rhifau EORI gyda’r cod gwlad hwn"
-  },
-  {
-    "code": "CDS12154",
-    "en": "Incompatible goods movements declared. When AI code 'NIIMP', 'NIDOM' or 'NIEXP' is entered at item level in D.E. 2/2, Document Code – 999L cannot be entered in D.E.2/3",
-    "cy": "Symudiadau nwyddau anghydnaws wedi’u datgan. Pan gaiff cod AI ‘NIIMP’, ‘NIDOM’ neu ‘NIEXP’ ei nodi ar lefel eitem yn D.E. 2/2, Cod y Ddogfen – ni ellir nodi 999L yn D.E.2/3"
-  },
-  {
-    "code": "CDS12155",
-    "en": "Uniqueness Error: Only one instance of 999L may be declared in D.E. 2/3 per goods item",
-    "cy": "Gwall Unigrywiaeth: Dim ond un enghraifft o 999L y gellir ei datgan yn D.E. 2/3 fesul eitem nwyddau"
-  },
-  {
-    "code": "CDS12156",
-    "en": "Obligation Error: Mandatory Data Element has not been provided or the ID for previous document CLE must match the AcceptanceDate in the format yyyymmdd",
-    "cy": "Gwall Rhwymedigaeth: Nid yw’r Elfen Ddata Orfodol wedi’i darparu neu mae’n rhaid i’r ID ar gyfer CLE y ddogfen flaenorol gyd-fynd â’r DyddiadDerbyn yn y fformat bbbbmmdd"
-  },
-  {
-    "code": "CDS12157",
-    "en": "Invalid EORI - This Party must have a permanent business establishment in Northern Ireland",
-    "cy": "EORI Annilys - Mae’n rhaid i’r Parti hwn fod â sefydliad busnes parhaol yng Ngogledd Iwerddon"
-  },
-  {
-    "code": "CDS12158",
-    "en": "Missing Element - A non-GB EORI requires entry of NI Movement AI Codes in DE 2/2",
-    "cy": "Elfen Ar Goll -Mae rhif EORI nad yw’n dechrau â GB yn gofyn am gofnodi Codau Gwybodaeth Ychwanegol ar gyfer Symudiadau Gogledd Iwerddon yn Elfen Ddata 2/2"
-  },
-  {
-    "code": "CDS12066",
-    "en": "This element or value is not allowed in combination with the declared element(s) or value(s)",
-    "cy": "Ni chaniateir yr elfen neu’r gwerth hwn ar y cyd â’r elfennau neu’r gwerthoedd datganedig"
-  },
-  {
-    "code": "CDS12067",
-    "en": "These elements or values are not allowed in combination with the declared element(s) or value(s)",
-    "cy": "Ni chaniateir yr elfennau na’r gwerthoedd hyn ar y cyd â’r elfennau neu’r gwerthoedd datganedig"
-  },
-  {
-    "code": "CDS12069",
-    "en": "Declaration invalidation is already being processed at the Office of Exit. Please wait for further update",
-    "cy": "Mae annilysu datganiad eisoes yn cael ei brosesu yn y Swyddfa lle mae’r nwyddau’n Gadael. Arhoswch am ddiweddariad pellach"
-  },
-  {
-    "code": "CDS12170",
-    "en": "Authorisation Error: Invalid VAT number. Please note, if you are attempting to claim Onward Supply Relief (OSR), you must be identified as trading under the terms of the Northern Ireland Protocol (now Windsor Framework) for VAT",
-    "cy": "Gwall Awdurdodi: Rhif TAW annilys. Sylwer, os ydych yn ceisio hawlio Rhyddhad Anfon Cyflenwad Ymlaen (OSR), mae’n rhaid i chi gael eich nodi fel rhywun sy’n masnachu o dan delerau Protocol Gogledd Iwerddon (Fframwaith Windsor bellach) ar gyfer TAW"
-  },
-  {
-    "code": "CDS12078",
-    "en": "Relation Error: As no Deferment Account Number is provided in D.E. 2/6, an immediate Method of Payment must be offered in D.E. 4/8",
-    "cy": "Gwall Perthynas: Gan nad oes Rhif Cyfrif Gohirio wedi'i ddarparu yn D.E. 2/6, rhaid cynnig Dull Talu ar unwaith yn D.E. 4/8"
-  },
-  {
-    "code": "CDS12151",
-    "en": "Relation Error: When a licence is declared, ID must be unique from all other additional documents (DE 2/3) in the same goods item",
-    "cy": "Gwall Perthynas: Pan ddatganir trwydded, rhaid i'r ID fod yn unigryw o'r holl ddogfennau ychwanegol eraill (DE 2/3) yn yr un eitem nwyddau"
-  },
-  {
-    "code": "CDS12152",
-    "en": "Additional Procedure Code (DE 1/11) 1H7 can only be used when submitting an SRDS declaration and is required to be declared on all goods items.",
-    "cy": "Gall Cod Gweithdrefn ychwanegol (DE 1/11) 1H7 ond cael ei ddefnyddio wrth gyflwyno datganiad SRDS ac mae angen iddo gael ei ddatgan ar yr holl eitemau nwyddau."
-  },
-  {
-    "code": "CDS12171",
-    "en": "Relation Error: The values supplied in Data Element 1 and Data Element 2 require a valid value to be provided in Data Element 3.",
-    "cy": "Gwall Perthynas: Mae'n rhaid darparu gwerth dilys yn Elfen Ddata 3 o ystyried y gwerthoedd a ddarperir yn Elfen Ddata 1 ac Elfen Ddata 2."
-  },
-  {
-    "code": "CDS12172",
-    "en": "Relation Error: The values supplied in Data Element 1 and Data Element 2 require a valid value to be provided in Data Element 3 and/or Data Element 4.",
-    "cy": "Gwall Perthynas: Mae'n rhaid darparu gwerth dilys yn Elfen Ddata 3 ac/neu Elfen Ddata 4 o ystyried y gwerthoedd a ddarperir yn Elfen Ddata 1 ac Elfen Ddata 2."
-  },
-  {
-    "code": "CDS40012",
-    "en": "At least one of the commodity codes you have declared requires additional information that cannot be provided on this dataset. Please use the standard full export declaration dataset (B1) instead.",
-    "cy": "Mae o leiaf un o’r codau nwyddau rydych wedi’u datgan yn gofyn am wybodaeth ychwanegol na ellir ei darparu ar y set ddata hon. Defnyddiwch y set ddata datganiad allforio llawn safonol (B1) yn lle hynny."
-  },
-  {
-    "code": "CDS50018",
-    "en": "Goods Arrival Date/Time is invalid or not included",
-    "cy": "Mae Dyddiad/Amser Cyrraedd y Nwyddau yn annilys neu heb ei gynnwys"
+    "cy": "Mae’n rhaid datgan rheswm dros yr ildiad ar gyfer Categori’r Ddogfen"
   }
-
 ]
