@@ -16,7 +16,6 @@
 
 package views.dashboard
 
-import base.OverridableInjector
 import com.codahale.metrics.SharedMetricRegistries
 import config.PaginationConfig
 import controllers.routes.{ChoiceController, DashboardController}
@@ -51,8 +50,6 @@ class DashboardViewSpec extends UnitViewSpec with BeforeAndAfterEach with Export
 
   private val mockPaginationConfig = mock[PaginationConfig]
 
-  private val injector = new OverridableInjector(bind[PaginationConfig].toInstance(mockPaginationConfig))
-
   private val itemsPerPage = 4
 
   override def beforeEach(): Unit = {
@@ -83,17 +80,18 @@ class DashboardViewSpec extends UnitViewSpec with BeforeAndAfterEach with Export
   def listOfSubmissions(status: EnhancedStatus = RECEIVED, size: Int = 1): Seq[Submission] =
     (1 to size).map(seconds => submission(dateTime.minusSeconds(seconds), status)).toList
 
-  private val page = injector.instanceOf[dashboard]
-
-  // with the 'seizedAndDestroyed' feature enabled
-  private val pageWithSeizedAndDestroyed: dashboard = {
+  private def dashboardPage(seizedAndDestroyedEnabled: Boolean): dashboard = {
     SharedMetricRegistries.clear()
     GuiceApplicationBuilder()
-      .configure("features.seizedAndDestroyed" -> true)
+      .configure("features.seizedAndDestroyed" -> seizedAndDestroyedEnabled)
       .overrides(bind[PaginationConfig].toInstance(mockPaginationConfig))
       .injector()
       .instanceOf[dashboard]
   }
+
+  private val page = dashboardPage(seizedAndDestroyedEnabled = false)
+
+  private val pageWithSeizedAndDestroyed = dashboardPage(seizedAndDestroyedEnabled = true)
 
   private def request(statusGroup: StatusGroup, currentPage: Int): FakeRequest[AnyContentAsEmpty.type] =
     FakeRequest("GET", s"/dashboard?$Groups=$statusGroup&$Page=$currentPage")

@@ -20,7 +20,7 @@ import models.declaration.submissions.EnhancedStatus._
 import models.declaration.submissions.RequestType.{AmendmentCancellationRequest, AmendmentRequest, SubmissionRequest}
 import models.declaration.submissions.{NotificationSummary, RequestType, Submission}
 import play.api.libs.json.Json
-import views.helpers.EnhancedStatusHelper.{asDetailsPageHeading, asText, asTimelineEvent}
+import views.helpers.EnhancedStatusHelper.{asText, asTimelineEvent}
 import views.helpers.EnhancedStatusHelperSpec.{submission, submissionWithDMSQRY}
 import views.common.UnitViewSpec
 
@@ -67,18 +67,9 @@ class EnhancedStatusHelperSpec extends UnitViewSpec {
       asTimelineEvent(event(AmendmentCancellationRequest, CUSTOMS_POSITION_GRANTED)) mustBe "Amendment cancelled"
       asTimelineEvent(event(SubmissionRequest, CUSTOMS_POSITION_DENIED)) mustBe "Cancellation request denied"
       asTimelineEvent(event(SubmissionRequest, CUSTOMS_POSITION_GRANTED)) mustBe "Customs position granted"
-      asTimelineEvent(event(SubmissionRequest, GOODS_SEIZED)) mustBe "Declaration seized"
-      asTimelineEvent(event(SubmissionRequest, GOODS_DESTROYED)) mustBe "Declaration destroyed"
+      asTimelineEvent(event(SubmissionRequest, GOODS_SEIZED)) mustBe "Goods seized"
+      asTimelineEvent(event(SubmissionRequest, GOODS_DESTROYED)) mustBe "Goods destroyed"
       asTimelineEvent(event(SubmissionRequest, DETAINED)) mustBe "Declaration detained"
-    }
-
-    "return the status label for the heading of the 'Declaration details' page" in {
-      val withStatus = (status: EnhancedStatus) => submission.copy(latestEnhancedStatus = Some(status))
-
-      asDetailsPageHeading(withStatus(GOODS_SEIZED)) mustBe "Seized"
-      asDetailsPageHeading(withStatus(GOODS_DESTROYED)) mustBe "Destroyed"
-      asDetailsPageHeading(withStatus(GOODS_ARRIVED)) mustBe "Arrived and accepted"
-      asDetailsPageHeading(withStatus(DETAINED)) mustBe "Declaration detained"
     }
 
     "confirm NO DMSQRY notification has been received for a Submission" in {

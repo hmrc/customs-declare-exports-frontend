@@ -732,8 +732,6 @@ submission.enhancedStatus.timeline.title.amendment.rejected = Diwygiad wedi’i 
 submission.enhancedStatus.timeline.title.amendment.requested = Cais am ddiwygiad wedi’i wneud
 submission.enhancedStatus.timeline.title.cancel.amendment.accepted = Diwygiad wedi’i ganslo
 submission.enhancedStatus.timeline.title.CUSTOMS_POSITION_DENIED = Cais i ganslo wedi’i wrthod
-submission.enhancedStatus.timeline.title.GOODS_SEIZED = Declaration seized
-submission.enhancedStatus.timeline.title.GOODS_DESTROYED = Declaration destroyed
 
 submission.enhancedStatus.timeline.content.external.amendment = Mae trydydd parti awdurdodedig, er enghraifft Llwythwr, wedi gwneud diwygiad i’r datganiad hwn. Ni fydd y newid hwn yn ymddangos yn fanylion y datganiad.
 submission.enhancedStatus.timeline.content.CANCELLED = Gwnaethoch ganslo’r datganiad hwn
@@ -811,8 +809,6 @@ pagination.next = Nesaf
 pagination.previous = Flaenorol
 
 declaration.details.title = Statws datganiad: {0}
-declaration.details.status.GOODS_SEIZED = Seized
-declaration.details.status.GOODS_DESTROYED = Destroyed
 declaration.details.references = Cyfeirnodau’r datganiad
 declaration.details.ducr = DUCR
 declaration.details.lrn = Cyfeirnod Lleol (LRN)
@@ -874,11 +870,11 @@ declaration.details.readMoreAboutDecStatus.detained.header = Statws y ‘Datgani
 declaration.details.readMoreAboutDecStatus.detained.paragraph.1 = Mae’r datganiad wedi caei ei gadw’n ôl o dan adran 139 y Ddeddf Rheoli Tollau Tramor a Chartref 1979, ac yn disgwyl ymholiadau pellach. Bydd eich datganiad i’w weld yn y tab ‘Wedi’i gyflwyno’ ac yn dangos ‘Datganiad wedi’i gadw’n ôl’.
 declaration.details.readMoreAboutDecStatus.detained.paragraph.2 = Byddwch hefyd yn cael eich hysbysu ynghylch unrhyw beth gaiff ei gadw’n ôl ar eich e-bost CDS: {0}.
 
-declaration.details.readMoreAboutDecStatus.seized.header = Status of ‘Seized’
+declaration.details.readMoreAboutDecStatus.seized.header = Status of ‘Goods seized’
 declaration.details.readMoreAboutDecStatus.seized.paragraph.1 = Declaration has been recorded as seized under section 139 Customs and Excise Management Act 1979. Your declaration will appear in the ‘Seized or destroyed’ tab showing ‘Goods seized’.
 declaration.details.readMoreAboutDecStatus.seized.paragraph.2 = You’ll also be notified of any declarations recorded as seized on your CDS email: {0}.
 
-declaration.details.readMoreAboutDecStatus.destroyed.header = Status of ‘Destroyed’
+declaration.details.readMoreAboutDecStatus.destroyed.header = Status of ‘Goods destroyed’
 declaration.details.readMoreAboutDecStatus.destroyed.paragraph.1 = Declaration has been recorded as destroyed under section 139 Customs and Excise Management Act 1979. Your declaration will appear in the ‘Seized or destroyed’ tab showing ‘Goods destroyed’.
 declaration.details.readMoreAboutDecStatus.destroyed.paragraph.2 = You’ll also be notified of any declarations recorded as destroyed on your CDS email: {0}.
 

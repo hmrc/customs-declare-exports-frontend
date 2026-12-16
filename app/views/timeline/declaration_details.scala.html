@@ -265,7 +265,7 @@
 }
 
 @govukLayout(
-    title = Title("declaration.details.title", headingArg = EnhancedStatusHelper.asDetailsPageHeading(submission)),
+    title = Title("declaration.details.title", headingArg = EnhancedStatusHelper.asText(submission)),
     backButton = Some(BackButton(messages("site.backToDeclarations"), toDashboard)),
     useCustomContentWidth = true,
     showDeclarationSummaryLink = false
@@ -274,7 +274,7 @@
 
     <div class="govuk-grid-column-two-thirds">
         @headingContent(
-            pageHeading = messages("declaration.details.title", EnhancedStatusHelper.asDetailsPageHeading(submission)),
+            pageHeading = messages("declaration.details.title", EnhancedStatusHelper.asText(submission)),
             sectionHeading = None,
             classes = "govuk-heading-l govuk-!-margin-bottom-2"
         )

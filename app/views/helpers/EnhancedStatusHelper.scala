@@ -29,12 +29,6 @@ object EnhancedStatusHelper {
   def asText(submission: Submission)(implicit messages: Messages): String =
     asText(submission.latestEnhancedStatus.fold(PENDING)(identity))
 
-  def asDetailsPageHeading(submission: Submission)(implicit messages: Messages): String = {
-    val status = submission.latestEnhancedStatus.fold(PENDING)(identity)
-    val key = s"declaration.details.status.$status"
-    if (messages.isDefinedAt(key)) messages(key) else asText(status)
-  }
-
   def asTimelineEvent(event: NotificationEvent)(implicit messages: Messages): String =
     event.requestType match {
       case AmendmentCancellationRequest if event.notificationSummary.enhancedStatus == CUSTOMS_POSITION_GRANTED =>
@@ -57,7 +51,7 @@ object EnhancedStatusHelper {
 
       case _ =>
         val status = event.notificationSummary.enhancedStatus
-        val timelineTitleKey = s"submission.enhancedStatus.timeline.title.$status"
-        if (messages.isDefinedAt(timelineTitleKey)) messages(timelineTitleKey) else asText(status)
+        if (status != CUSTOMS_POSITION_DENIED) asText(status)
+        else messages("submission.enhancedStatus.timeline.title.CUSTOMS_POSITION_DENIED")
     }
 }
