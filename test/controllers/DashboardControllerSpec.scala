@@ -17,17 +17,19 @@
 package controllers
 
 import base.ControllerWithoutFormSpec
-import config.PaginationConfig
+import config.{AppConfig, PaginationConfig}
 import models._
 import models.declaration.submissions.EnhancedStatus.GOODS_ARRIVED
 import models.declaration.submissions.RequestType.SubmissionRequest
-import models.declaration.submissions.StatusGroup.SubmittedStatuses
+import models.declaration.submissions.StatusGroup.{SeizedOrDestroyedStatuses, SubmittedStatuses}
 import models.declaration.submissions.{Action, Submission}
 import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers._
-import org.mockito.Mockito.{reset, verify, when}
+import org.mockito.Mockito.{never, reset, verify, when}
+import play.api.test.FakeRequest
 import play.api.test.Helpers._
 import play.twirl.api.HtmlFormat
+import views.dashboard.DashboardHelper.toDashboard
 import views.html.dashboard.dashboard
 
 import java.time.{ZoneOffset, ZonedDateTime}
@@ -50,9 +52,12 @@ class DashboardControllerSpec extends ControllerWithoutFormSpec {
 
   private val dashboard = mock[dashboard]
   private val paginationConfig = mock[PaginationConfig]
+  private val appConfig = mock[AppConfig]
 
   val controller =
-    new DashboardController(mockAuthAction, mockVerifiedEmailAction, mockCustomsDeclareExportsConnector, paginationConfig, mcc, dashboard)(ec)
+    new DashboardController(mockAuthAction, mockVerifiedEmailAction, mockCustomsDeclareExportsConnector, paginationConfig, appConfig, mcc, dashboard)(
+      ec
+    )
 
   override protected def beforeEach(): Unit = {
     super.beforeEach()
@@ -60,9 +65,18 @@ class DashboardControllerSpec extends ControllerWithoutFormSpec {
     authorizedUser()
     when(dashboard.apply(any())(any(), any())).thenReturn(HtmlFormat.empty)
     when(paginationConfig.itemsPerPage).thenReturn(Page.MAX_DOCUMENT_PER_PAGE)
+    when(appConfig.isSeizedAndDestroyedEnabled).thenReturn(false)
   }
 
-  override protected def afterEach(): Unit = reset(mockCustomsDeclareExportsConnector, dashboard, paginationConfig)
+  override protected def afterEach(): Unit = reset(mockCustomsDeclareExportsConnector, dashboard, paginationConfig, appConfig)
+
+  def queryStringCaptor: String = {
+    val captor = ArgumentCaptor.forClass(classOf[String])
+    verify(mockCustomsDeclareExportsConnector).fetchSubmissionPage(captor.capture())(any(), any())
+    captor.getValue
+  }
+
+  private def requestWithGroups(groups: String) = FakeRequest("GET", s"/customs-declare-exports/dashboard?groups=$groups&page=1")
 
   def pageOfSubmissionsCaptor: PageOfSubmissions = {
     val captor = ArgumentCaptor.forClass(classOf[PageOfSubmissions])
@@ -79,6 +93,51 @@ class DashboardControllerSpec extends ControllerWithoutFormSpec {
 
         status(result) mustBe OK
         pageOfSubmissionsCaptor mustBe pageOfSubmissions
+      }
+    }
+
+    "request the status groups of the 4 original tabs" when {
+      "the 'seizedAndDestroyed' feature is disabled" in {
+        when(mockCustomsDeclareExportsConnector.fetchSubmissionPage(any())(any(), any())).thenReturn(Future.successful(pageOfSubmissions))
+
+        status(controller.displayPage(getRequest())) mustBe OK
+
+        queryStringCaptor must include("groups=submitted,action,rejected,cancelled")
+        queryStringCaptor must not include s"$SeizedOrDestroyedStatuses"
+      }
+    }
+
+    "request the status groups including 'seized'" when {
+      "the 'seizedAndDestroyed' feature is enabled" in {
+        when(appConfig.isSeizedAndDestroyedEnabled).thenReturn(true)
+        when(mockCustomsDeclareExportsConnector.fetchSubmissionPage(any())(any(), any())).thenReturn(Future.successful(pageOfSubmissions))
+
+        status(controller.displayPage(getRequest())) mustBe OK
+
+        queryStringCaptor must include("groups=submitted,action,rejected,cancelled,seized")
+      }
+    }
+
+    "fetch the 'seized' status group when requested" when {
+      "the 'seizedAndDestroyed' feature is enabled" in {
+        when(appConfig.isSeizedAndDestroyedEnabled).thenReturn(true)
+        val page = pageOfSubmissions.copy(statusGroup = SeizedOrDestroyedStatuses)
+        when(mockCustomsDeclareExportsConnector.fetchSubmissionPage(any())(any(), any())).thenReturn(Future.successful(page))
+
+        status(controller.displayPage(requestWithGroups("seized"))) mustBe OK
+
+        queryStringCaptor must startWith("groups=seized&page=1")
+        pageOfSubmissionsCaptor mustBe page
+      }
+    }
+
+    "return 303 (SEE_OTHER) and redirect to the dashboard" when {
+      "the 'seized' status group is requested and the 'seizedAndDestroyed' feature is disabled" in {
+        val result = controller.displayPage(requestWithGroups("seized"))
+
+        status(result) mustBe SEE_OTHER
+        redirectLocation(result) mustBe Some(toDashboard.url)
+        verify(mockCustomsDeclareExportsConnector, never()).fetchSubmissionPage(any())(any(), any())
       }
     }
   }

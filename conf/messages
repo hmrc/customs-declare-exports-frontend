@@ -716,6 +716,8 @@ submission.enhancedStatus.PENDING                       = Pending
 submission.enhancedStatus.REQUESTED_CANCELLATION        = Cancellation request submitted
 submission.enhancedStatus.DETAINED                      = Declaration detained
 submission.enhancedStatus.UNKNOWN                       = Unknown
+submission.enhancedStatus.GOODS_SEIZED                  = Goods seized
+submission.enhancedStatus.GOODS_DESTROYED               = Goods destroyed
 submission.enhancedStatus.AMENDMENT_REQUESTED           = Amendment requested
 submission.enhancedStatus.DETAINED                      = Declaration detained
 
@@ -756,11 +758,13 @@ dashboard.header.mrn = Movement Reference Number (MRN)
 dashboard.header.updated.on = Updated on
 dashboard.header.status = Status
 dashboard.check.status.hint = You can also view declarations with other statuses by selecting one of the buttons below.
+dashboard.check.status.hint.tabs = You can also view declarations with other statuses by selecting the tabs below.
 dashboard.mrn.pending = MRN pending
 dashboard.action.button.text = Action needed
 dashboard.action.heading = Declarations that need action
 dashboard.action.content.hint = Select an MRN to see what action is needed. For example, you may need to upload a supporting document.
 dashboard.cancelled.button.text = Cancelled & expired
+dashboard.cancelled.button.text.or = Cancelled or expired
 dashboard.cancelled.heading = Cancelled declarations
 dashboard.cancelled.content.hint = Select an MRN to view the cancelled declaration. Declarations are cancelled or expired when goods have not arrived or departed within the accepted timeframe.
 dashboard.rejected.button.text = Rejected
@@ -769,6 +773,13 @@ dashboard.rejected.content.hint = Select an MRN to view a rejected declaration a
 dashboard.submitted.button.text = Submitted
 dashboard.submitted.heading = Submitted declarations
 dashboard.submitted.content.hint = Select an MRN to view full declaration details and options to print, amend, or copy and reuse the declaration.
+
+dashboard.title.seized = Your seized or destroyed declarations
+dashboard.notification.180.days.seized = Select an MRN to view seized or destroyed declaration details.
+dashboard.seized.button.text = Seized or destroyed
+dashboard.seized.heading = Seized or destroyed
+dashboard.seized.content.hint = Select an MRN to view seized or destroyed declaration details.
+
 dashboard.pagination.singular = declaration
 dashboard.pagination.plural = declarations
 dashboard.status.group.empty = No declarations
@@ -858,6 +869,14 @@ declaration.details.readMoreAboutDecStatus.goodsExamined.paragraph.4 = You can u
 declaration.details.readMoreAboutDecStatus.detained.header = Status of ‘Declaration detained’
 declaration.details.readMoreAboutDecStatus.detained.paragraph.1 = Declaration has been detained under section 139 Customs and Excise Management Act 1979 pending further enquiries. Your declaration will appear in the ‘Submitted’ tab showing ‘Declaration detained’.
 declaration.details.readMoreAboutDecStatus.detained.paragraph.2 = You’ll also be notified about any detentions on your CDS email: {0}.
+
+declaration.details.readMoreAboutDecStatus.seized.header = Status of ‘Goods seized’
+declaration.details.readMoreAboutDecStatus.seized.paragraph.1 = Declaration has been recorded as seized under section 139 Customs and Excise Management Act 1979. Your declaration will appear in the ‘Seized or destroyed’ tab showing ‘Goods seized’.
+declaration.details.readMoreAboutDecStatus.seized.paragraph.2 = You’ll also be notified of any declarations recorded as seized on your CDS email: {0}.
+
+declaration.details.readMoreAboutDecStatus.destroyed.header = Status of ‘Goods destroyed’
+declaration.details.readMoreAboutDecStatus.destroyed.paragraph.1 = Declaration has been recorded as destroyed under section 139 Customs and Excise Management Act 1979. Your declaration will appear in the ‘Seized or destroyed’ tab showing ‘Goods destroyed’.
+declaration.details.readMoreAboutDecStatus.destroyed.paragraph.2 = You’ll also be notified of any declarations recorded as destroyed on your CDS email: {0}.
 
 declaration.details.uploadDocuments.header = Uploading documents
 declaration.details.uploadDocuments.details = What to upload, and when

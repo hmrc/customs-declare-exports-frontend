@@ -55,6 +55,8 @@ class EnhancedStatusHelperSpec extends UnitViewSpec {
       asText(PENDING) mustBe "Pending"
       asText(REQUESTED_CANCELLATION) mustBe "Cancellation request submitted"
       asText(UNKNOWN) mustBe "Unknown"
+      asText(GOODS_SEIZED) mustBe "Goods seized"
+      asText(GOODS_DESTROYED) mustBe "Goods destroyed"
 
       val event = (requestType: RequestType, status: EnhancedStatus) =>
         NotificationEvent("someId", requestType, NotificationSummary(UUID.randomUUID(), ZonedDateTime.now(), status))
@@ -65,6 +67,9 @@ class EnhancedStatusHelperSpec extends UnitViewSpec {
       asTimelineEvent(event(AmendmentCancellationRequest, CUSTOMS_POSITION_GRANTED)) mustBe "Amendment cancelled"
       asTimelineEvent(event(SubmissionRequest, CUSTOMS_POSITION_DENIED)) mustBe "Cancellation request denied"
       asTimelineEvent(event(SubmissionRequest, CUSTOMS_POSITION_GRANTED)) mustBe "Customs position granted"
+      asTimelineEvent(event(SubmissionRequest, GOODS_SEIZED)) mustBe "Goods seized"
+      asTimelineEvent(event(SubmissionRequest, GOODS_DESTROYED)) mustBe "Goods destroyed"
+      asTimelineEvent(event(SubmissionRequest, DETAINED)) mustBe "Declaration detained"
     }
 
     "confirm NO DMSQRY notification has been received for a Submission" in {

@@ -18,6 +18,7 @@ package views.timeline
 
 import base.ExportsTestData.{eori, newUser}
 import base.{Injector, OverridableInjector, RequestBuilder}
+import com.codahale.metrics.SharedMetricRegistries
 import config.{ExternalServicesConfig, SfusConfig}
 import controllers.amendments.routes.AmendDeclarationController
 import controllers.routes.FileUploadController
@@ -33,6 +34,7 @@ import org.jsoup.select.Elements
 import org.mockito.Mockito.when
 import org.scalatest.{Assertion, GivenWhenThen}
 import play.api.inject.bind
+import play.api.inject.guice.GuiceApplicationBuilder
 import play.api.mvc.Call
 import play.twirl.api.HtmlFormat.Appendable
 import views.common.UnitViewSpec
@@ -122,6 +124,29 @@ class DeclarationDetailsViewSpec extends UnitViewSpec with GivenWhenThen with In
     val page = injector.instanceOf[declaration_details]
     page(submission, additionalDecType)(verifiedEmailRequest(), messages)
   }
+
+  private def declarationDetailsPage(seizedAndDestroyedEnabled: Boolean): declaration_details = {
+    SharedMetricRegistries.clear()
+    GuiceApplicationBuilder()
+      .configure("features.seizedAndDestroyed" -> seizedAndDestroyedEnabled)
+      .injector()
+      .instanceOf[declaration_details]
+  }
+
+  private lazy val pageWithSeizedAndDestroyed = declarationDetailsPage(seizedAndDestroyedEnabled = true)
+  private lazy val pageWithoutSeizedAndDestroyed = declarationDetailsPage(seizedAndDestroyedEnabled = false)
+
+  private def createViewWithSeizedAndDestroyed(submission: Submission): Appendable =
+    pageWithSeizedAndDestroyed(submission, STANDARD_PRE_LODGED)(verifiedEmailRequest(), messages)
+
+  private def createViewWithoutSeizedAndDestroyed(submission: Submission): Appendable =
+    pageWithoutSeizedAndDestroyed(submission, STANDARD_PRE_LODGED)(verifiedEmailRequest(), messages)
+
+  // Statuses in chronological order: the last one is the latest status
+  private def submissionWithStatuses(statuses: EnhancedStatus*): Submission =
+    submissionWithNotifications(statuses.zipWithIndex.map { case (status, index) =>
+      NotificationSummary(UUID.randomUUID, now.plusMinutes(index.toLong), status)
+    })
 
   "Declaration details page" should {
 
@@ -296,6 +321,16 @@ class DeclarationDetailsViewSpec extends UnitViewSpec with GivenWhenThen with In
         val view = createView(submissionWithAction(status))
         val expected = messages(s"$statusKey.$status")
         view.getElementsByTag("h1").first.text mustBe messages(s"$msgKey.title", expected)
+      }
+    }
+
+    "not display the 'Seized' and 'Destroyed' status expanders" when {
+      "the 'seizedAndDestroyed' feature is disabled" in {
+        List(GOODS_SEIZED, GOODS_DESTROYED, RECEIVED).foreach { status =>
+          val view = createViewWithoutSeizedAndDestroyed(submissionWithAction(status))
+          Option(view.getElementById("read-more-about-declaration-status-seized")) mustBe None
+          Option(view.getElementById("read-more-about-declaration-status-destroyed")) mustBe None
+        }
       }
     }
 
@@ -732,5 +767,64 @@ class DeclarationDetailsViewSpec extends UnitViewSpec with GivenWhenThen with In
     link.hasClass("govuk-link")
     link.text() mustBe messages("declaration.details.cancel.amendment")
     link must haveHref(SubmissionController.cancelAmendment(action.decId.value))
+  }
+
+  "Declaration details page" when {
+    "the 'seizedAndDestroyed' feature is enabled" should {
+
+      "display the 'Seized' status expander" in {
+        val element =
+          createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED)).getElementById("read-more-about-declaration-status-seized")
+
+        element must containMessage(s"$msgKey.readMoreAboutDecStatus.seized.header")
+        element must containMessage(s"$msgKey.readMoreAboutDecStatus.seized.paragraph.1")
+        element must containMessage(s"$msgKey.readMoreAboutDecStatus.seized.paragraph.2", testEmail)
+      }
+
+      "display the 'Destroyed' status expander" in {
+        val element =
+          createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED)).getElementById("read-more-about-declaration-status-destroyed")
+
+        element must containMessage(s"$msgKey.readMoreAboutDecStatus.destroyed.header")
+        element must containMessage(s"$msgKey.readMoreAboutDecStatus.destroyed.paragraph.1")
+        element must containMessage(s"$msgKey.readMoreAboutDecStatus.destroyed.paragraph.2", testEmail)
+      }
+
+      "display the status expanders closed when the declaration is neither seized nor destroyed" in {
+        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED))
+        view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe false
+        view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe false
+      }
+
+      "open only the 'Seized' status expander when the declaration has been seized" in {
+        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, GOODS_SEIZED))
+        view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe true
+        view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe false
+      }
+
+      "open only the 'Destroyed' status expander when the declaration has been destroyed" in {
+        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, GOODS_DESTROYED))
+        view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe false
+        view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe true
+      }
+
+      "display 'Declaration status: Goods seized' as page heading and 'Goods seized' as latest timeline event" in {
+        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, GOODS_SEIZED))
+
+        view.getElementsByTag("h1").first.text mustBe messages(s"$msgKey.title", messages(s"$statusKey.GOODS_SEIZED"))
+
+        val latestEvent = view.getElementsByClass("hmrc-timeline__event").get(0)
+        latestEvent.getElementsByClass("hmrc-timeline__event-title").text mustBe messages(s"$statusKey.GOODS_SEIZED")
+      }
+
+      "display 'Declaration status: Goods destroyed' as page heading and 'Goods destroyed' as latest timeline event" in {
+        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, GOODS_DESTROYED))
+
+        view.getElementsByTag("h1").first.text mustBe messages(s"$msgKey.title", messages(s"$statusKey.GOODS_DESTROYED"))
+
+        val latestEvent = view.getElementsByClass("hmrc-timeline__event").get(0)
+        latestEvent.getElementsByClass("hmrc-timeline__event-title").text mustBe messages(s"$statusKey.GOODS_DESTROYED")
+      }
+    }
   }
 }

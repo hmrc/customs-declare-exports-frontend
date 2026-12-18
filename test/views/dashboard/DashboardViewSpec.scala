@@ -16,7 +16,7 @@
 
 package views.dashboard
 
-import base.OverridableInjector
+import com.codahale.metrics.SharedMetricRegistries
 import config.PaginationConfig
 import controllers.routes.{ChoiceController, DashboardController}
 import controllers.timeline.routes.DeclarationDetailsController
@@ -30,6 +30,7 @@ import org.mockito.Mockito.when
 import org.scalatest.{Assertion, BeforeAndAfterEach}
 import play.api.i18n.Lang
 import play.api.inject.bind
+import play.api.inject.guice.GuiceApplicationBuilder
 import play.api.mvc.AnyContentAsEmpty
 import play.api.test.FakeRequest
 import play.api.test.Helpers.{stubLangs, stubMessagesApi}
@@ -48,8 +49,6 @@ import scala.jdk.CollectionConverters.ListHasAsScala
 class DashboardViewSpec extends UnitViewSpec with BeforeAndAfterEach with ExportsTestHelper {
 
   private val mockPaginationConfig = mock[PaginationConfig]
-
-  private val injector = new OverridableInjector(bind[PaginationConfig].toInstance(mockPaginationConfig))
 
   private val itemsPerPage = 4
 
@@ -81,7 +80,18 @@ class DashboardViewSpec extends UnitViewSpec with BeforeAndAfterEach with Export
   def listOfSubmissions(status: EnhancedStatus = RECEIVED, size: Int = 1): Seq[Submission] =
     (1 to size).map(seconds => submission(dateTime.minusSeconds(seconds), status)).toList
 
-  private val page = injector.instanceOf[dashboard]
+  private def dashboardPage(seizedAndDestroyedEnabled: Boolean): dashboard = {
+    SharedMetricRegistries.clear()
+    GuiceApplicationBuilder()
+      .configure("features.seizedAndDestroyed" -> seizedAndDestroyedEnabled)
+      .overrides(bind[PaginationConfig].toInstance(mockPaginationConfig))
+      .injector()
+      .instanceOf[dashboard]
+  }
+
+  private val page = dashboardPage(seizedAndDestroyedEnabled = false)
+
+  private val pageWithSeizedAndDestroyed = dashboardPage(seizedAndDestroyedEnabled = true)
 
   private def request(statusGroup: StatusGroup, currentPage: Int): FakeRequest[AnyContentAsEmpty.type] =
     FakeRequest("GET", s"/dashboard?$Groups=$statusGroup&$Page=$currentPage")
@@ -405,6 +415,65 @@ class DashboardViewSpec extends UnitViewSpec with BeforeAndAfterEach with Export
           tableCell(view, 1, 3).text mustBe FromToTime.formatDateAtTime(lastStatusUpdate)
           tableCell(view, 1, 4).text mustBe messages("submission.enhancedStatus.PENDING")
         }
+      }
+    }
+  }
+
+  "Dashboard View" when {
+    "the 'seizedAndDestroyed' feature is enabled" should {
+
+      def createViewWithSeizedAndDestroyed(statusGroup: StatusGroup, submissions: Seq[Submission] = Seq.empty): Html =
+        pageWithSeizedAndDestroyed(PageOfSubmissions(statusGroup, submissions.size, submissions))(request(statusGroup, 1), messages)
+
+      "display 5 tabs, with the 'Seized or destroyed' tab last" in {
+        val links = createViewWithSeizedAndDestroyed(SubmittedStatuses).getElementById(filterId).getElementsByTag("a")
+        links.size mustBe 5
+
+        val seizedTab = links.get(4)
+        seizedTab.text mustBe messages("dashboard.seized.button.text")
+        seizedTab.attr("href") mustBe "/customs-declare-exports/dashboard?groups=seized&page=1"
+        seizedTab.id mustBe "seized-submissions-tab"
+      }
+
+      "display 'Cancelled or expired' as text of the cancelled tab" in {
+        val cancelledTab = createViewWithSeizedAndDestroyed(SubmittedStatuses).getElementById("cancelled-submissions-tab")
+        cancelledTab.text mustBe messages("dashboard.cancelled.button.text.or")
+      }
+
+      "refer to 'tabs' in the hint above the tabs" in {
+        val view = createViewWithSeizedAndDestroyed(SubmittedStatuses)
+        view.getElementsByClass("govuk-body").get(1).text mustBe messages("dashboard.check.status.hint.tabs")
+      }
+
+      "display the 'Seized or destroyed' tab as selected when the 'seized' status group is displayed" in {
+        val selectedTabs = createViewWithSeizedAndDestroyed(SeizedOrDestroyedStatuses).getElementsByClass("selected-status-group")
+        selectedTabs.size mustBe 1
+        selectedTabs.get(0).id mustBe "seized-submissions-tab"
+      }
+
+      "display the page title, intro, heading and hint of the 'seized' status group" in {
+        val view = createViewWithSeizedAndDestroyed(SeizedOrDestroyedStatuses, listOfSubmissions(GOODS_SEIZED))
+
+        view.getElementsByTag("h1").text mustBe messages("dashboard.title.seized")
+        view.getElementsByClass("govuk-body").get(0).text mustBe
+          messages("dashboard.notification.180.days", messages("dashboard.notification.180.days.seized"))
+
+        val panel = view.getElementById("seized-submissions")
+        panel.getElementsByClass("seized-heading").text mustBe messages("dashboard.seized.heading")
+        panel.getElementsByClass("seized-content-hint").text mustBe messages("dashboard.seized.content.hint")
+      }
+
+      "display the 'Goods seized' and 'Goods destroyed' statuses" in {
+        val submissions = List(submission(dateTime.minusSeconds(1), GOODS_SEIZED), submission(dateTime.minusSeconds(2), GOODS_DESTROYED))
+        val view = createViewWithSeizedAndDestroyed(SeizedOrDestroyedStatuses, submissions)
+
+        view.getElementsByClass("submission-tab-seized-row0-status").text mustBe messages("submission.enhancedStatus.GOODS_SEIZED")
+        view.getElementsByClass("submission-tab-seized-row1-status").text mustBe messages("submission.enhancedStatus.GOODS_DESTROYED")
+      }
+
+      "display a 'No declarations' message when there are no seized or destroyed declarations" in {
+        val view = createViewWithSeizedAndDestroyed(SeizedOrDestroyedStatuses)
+        view.getElementById("seized-submissions").getElementsByClass("page-summary").text mustBe messages("dashboard.status.group.empty")
       }
     }
   }

@@ -20,7 +20,7 @@ import controllers.routes.DashboardController
 import controllers.timeline.routes.DeclarationDetailsController
 import models.Page.MAX_DOCUMENT_PER_PAGE
 import models.PageOfSubmissions
-import models.declaration.submissions.StatusGroup.{statusGroups, StatusGroup}
+import models.declaration.submissions.StatusGroup.{dashboardStatusGroups, CancelledStatuses, StatusGroup}
 import models.declaration.submissions.Submission
 import play.api.i18n.Messages
 import play.api.mvc.{Call, Request}
@@ -132,9 +132,9 @@ object DashboardHelper {
 
   def toUTC(datetime: ZonedDateTime): Instant = datetime.withZoneSameInstant(ZoneId.of("UTC")).toInstant
 
-  def tabGroup(selectedStatusGroup: StatusGroup)(implicit messages: Messages): Html = {
+  def tabGroup(selectedStatusGroup: StatusGroup, seizedAndDestroyedEnabled: Boolean)(implicit messages: Messages): Html = {
 
-    val tabs = statusGroups.map { statusGroup =>
+    val tabs = dashboardStatusGroups(seizedAndDestroyedEnabled).map { statusGroup =>
       val selected = statusGroup == selectedStatusGroup
 
       val listSelectedClass =
@@ -153,7 +153,7 @@ object DashboardHelper {
          |    href="/customs-declare-exports/dashboard?$Groups=$statusGroup&$Page=1"
          |    id="$statusGroup-submissions-tab"
          |    $currentPage>
-         |    ${messages(s"dashboard.$statusGroup.button.text")}
+         |    ${messages(tabTextKey(statusGroup, seizedAndDestroyedEnabled))}
          |  </a>
          |</li>
          |""".stripMargin
@@ -170,6 +170,13 @@ object DashboardHelper {
          |</nav>
          |""".stripMargin)
   }
+
+  private def tabTextKey(statusGroup: StatusGroup, seizedAndDestroyedEnabled: Boolean): String =
+    if (seizedAndDestroyedEnabled && statusGroup == CancelledStatuses) "dashboard.cancelled.button.text.or"
+    else s"dashboard.$statusGroup.button.text"
+
+  def checkStatusHint(seizedAndDestroyedEnabled: Boolean)(implicit messages: Messages): String =
+    if (seizedAndDestroyedEnabled) messages("dashboard.check.status.hint.tabs") else messages("dashboard.check.status.hint")
 
   def currentPage(implicit request: Request[_]): Int = request.getQueryString(Page).fold(1)(_.toInt)
 

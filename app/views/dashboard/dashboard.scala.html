@@ -14,13 +14,13 @@
  * limitations under the License.
  *@
 
-@import config.PaginationConfig
+@import config.{AppConfig, PaginationConfig}
 @import controllers.routes.ChoiceController
 @import models.PageOfSubmissions
 @import uk.gov.hmrc.govukfrontend.views.html.components.{GovukButton, GovukTabs}
 @import views.components.gds.Styles.gdsPageHeading
 @import views.dashboard.DashboardHelper
-@import views.dashboard.DashboardHelper.{ currentPage, notification, panels, title, tabGroup}
+@import views.dashboard.DashboardHelper.{checkStatusHint, currentPage, notification, panels, title, tabGroup}
 @import views.helpers.{BackButton, Title}
 @import views.html.components.gds.{gdsMainTemplate, linkButton, pageTitle, paragraphBody}
 
@@ -30,7 +30,8 @@
         pageTitle: pageTitle,
         paragraph: paragraphBody,
         table: table,
-        paginationConfig: PaginationConfig
+        paginationConfig: PaginationConfig,
+        appConfig: AppConfig
 )
 
 @(pageOfSubmissions: PageOfSubmissions)(implicit request: Request[_], messages: Messages)
@@ -55,9 +56,9 @@
 
             @paragraph(notification(pageOfSubmissions.statusGroup), classes = "govuk-body govuk-!-margin-bottom-6")
 
-            @paragraph(messages("dashboard.check.status.hint"), classes = "govuk-body govuk-!-margin-bottom-4")
+            @paragraph(checkStatusHint(appConfig.isSeizedAndDestroyedEnabled), classes = "govuk-body govuk-!-margin-bottom-4")
 
-            @tabGroup(pageOfSubmissions.statusGroup)
+            @tabGroup(pageOfSubmissions.statusGroup, appConfig.isSeizedAndDestroyedEnabled)
 
             @panels(pageOfSubmissions, totalPagesInGroup, table)
 

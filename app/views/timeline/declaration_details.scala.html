@@ -14,14 +14,14 @@
  * limitations under the License.
  *@
 
-@import config.ExternalServicesConfig
+@import config.{AppConfig, ExternalServicesConfig}
 @import controllers.amendments.AmendDeclarationController
 @import controllers.routes.FileUploadController
 @import controllers.timeline.routes._
 @import forms.section1.AdditionalDeclarationType.AdditionalDeclarationType
 @import models.declaration.notifications.Notification
 @import models.declaration.submissions.Submission
-@import models.declaration.submissions.EnhancedStatus.{amendmentBlockingStatuses, cancelledStatuses, GOODS_ARRIVED, GOODS_ARRIVED_MESSAGE}
+@import models.declaration.submissions.EnhancedStatus.{amendmentBlockingStatuses, cancelledStatuses, GOODS_ARRIVED, GOODS_ARRIVED_MESSAGE, GOODS_DESTROYED, GOODS_SEIZED}
 @import models.requests.VerifiedEmailRequest
 @import play.api.mvc.Call
 @import uk.gov.hmrc.govukfrontend.views.html.components._
@@ -41,7 +41,8 @@
   paragraph: paragraphBody,
   bulletList: bulletList,
   govukDetails : GovukDetails,
-  externalServicesConfig: ExternalServicesConfig
+  externalServicesConfig: ExternalServicesConfig,
+  appConfig: AppConfig
 )
 
 @(submission: Submission, additionalDecType: AdditionalDeclarationType)(implicit request: VerifiedEmailRequest[_], messages: Messages)
@@ -170,6 +171,16 @@
   @paragraph(messages("declaration.details.readMoreAboutDecStatus.detained.paragraph.2", request.email))
 }
 
+@goodsSeizedDetailsContent = {
+  @paragraph(messages("declaration.details.readMoreAboutDecStatus.seized.paragraph.1"))
+  @paragraph(messages("declaration.details.readMoreAboutDecStatus.seized.paragraph.2", request.email))
+}
+
+@goodsDestroyedDetailsContent = {
+  @paragraph(messages("declaration.details.readMoreAboutDecStatus.destroyed.paragraph.1"))
+  @paragraph(messages("declaration.details.readMoreAboutDecStatus.destroyed.paragraph.2", request.email))
+}
+
 
 @uploadingDocumentsDetails = {
   @paragraph(messages("declaration.details.uploadDocuments.details.paragraph.1"))
@@ -234,6 +245,22 @@
     summary = Text(messages("declaration.details.readMoreAboutDecStatus.detained.header")),
     content = HtmlContent(goodsDetainedDetailsContent)
   ))
+
+  @if(appConfig.isSeizedAndDestroyedEnabled) {
+    @govukDetails(Details(
+      id = Some("read-more-about-declaration-status-seized"),
+      summary = Text(messages("declaration.details.readMoreAboutDecStatus.seized.header")),
+      content = HtmlContent(goodsSeizedDetailsContent),
+      open = submission.latestEnhancedStatus.contains(GOODS_SEIZED)
+    ))
+
+    @govukDetails(Details(
+      id = Some("read-more-about-declaration-status-destroyed"),
+      summary = Text(messages("declaration.details.readMoreAboutDecStatus.destroyed.header")),
+      content = HtmlContent(goodsDestroyedDetailsContent),
+      open = submission.latestEnhancedStatus.contains(GOODS_DESTROYED)
+    ))
+  }
 
 }
 

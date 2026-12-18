@@ -230,6 +230,9 @@ class AppConfig @Inject() (
   // Feature flags
   val isBetaBannerEnabled: Boolean = servicesConfig.getBoolean("features.betaBanner")
 
+  lazy val isSeizedAndDestroyedEnabled: Boolean =
+    runModeConfiguration.getOptional[Boolean]("features.seizedAndDestroyed").getOrElse(false)
+
   lazy val languages: Seq[String] = runModeConfiguration.get[Seq[String]]("play.i18n.langs")
 
   def languageMap: Map[String, Lang] = Map("english" -> Lang("en"), "cymraeg" -> Lang("cy"))
