@@ -790,7 +790,6 @@ class DeclarationDetailsViewSpec extends UnitViewSpec with GivenWhenThen with In
         element must containMessage(s"$msgKey.readMoreAboutDecStatus.destroyed.paragraph.2", testEmail)
       }
 
-      // Like the other 'Status of …' expanders, they are closed whatever the declaration's status
       List(GOODS_ARRIVED, GOODS_SEIZED, GOODS_DESTROYED).foreach { status =>
         s"display the 'Seized' and 'Destroyed' status expanders closed when the declaration's status is $status" in {
           val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, status))
