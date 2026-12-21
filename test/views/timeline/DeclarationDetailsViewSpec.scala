@@ -790,22 +790,13 @@ class DeclarationDetailsViewSpec extends UnitViewSpec with GivenWhenThen with In
         element must containMessage(s"$msgKey.readMoreAboutDecStatus.destroyed.paragraph.2", testEmail)
       }
 
-      "display the status expanders closed when the declaration is neither seized nor destroyed" in {
-        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED))
-        view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe false
-        view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe false
-      }
-
-      "open only the 'Seized' status expander when the declaration has been seized" in {
-        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, GOODS_SEIZED))
-        view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe true
-        view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe false
-      }
-
-      "open only the 'Destroyed' status expander when the declaration has been destroyed" in {
-        val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, GOODS_DESTROYED))
-        view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe false
-        view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe true
+      // Like the other 'Status of …' expanders, they are closed whatever the declaration's status
+      List(GOODS_ARRIVED, GOODS_SEIZED, GOODS_DESTROYED).foreach { status =>
+        s"display the 'Seized' and 'Destroyed' status expanders closed when the declaration's status is $status" in {
+          val view = createViewWithSeizedAndDestroyed(submissionWithStatuses(GOODS_ARRIVED, DETAINED, status))
+          view.getElementById("read-more-about-declaration-status-seized").hasAttr("open") mustBe false
+          view.getElementById("read-more-about-declaration-status-destroyed").hasAttr("open") mustBe false
+        }
       }
 
       "display 'Declaration status: Goods seized' as page heading and 'Goods seized' as latest timeline event" in {
