@@ -5,16 +5,6 @@
     "cy": "Swyddfa Ganolog Cludo yn y Gymuned"
   },
   {
-    "code": "GB000002",
-    "en": "Peter Bennett House",
-    "cy": "Peter Bennett House"
-  },
-  {
-    "code": "GB000003",
-    "en": "Castle Meadow",
-    "cy": "Castle Meadow"
-  },
-  {
     "code": "GB000011",
     "en": "Birmingham Airport",
     "cy": "Maes awyr Birmingham"
@@ -495,11 +485,6 @@
     "cy": "Maes Awyr Ashford (Lydd) Llundain"
   },
   {
-    "code": "GB003210",
-    "en": "Londonderry",
-    "cy": "Londonderry"
-  },
-  {
     "code": "GB003220",
     "en": "Manchester Docks",
     "cy": "Dociau Manceinion"
@@ -650,19 +635,14 @@
     "cy": "Canolfan Ranbarthol Croydon"
   },
   {
+    "code": "GB005220",
+    "en": "Larne",
+    "cy": "Larne"
+  },
+  {
     "code": "GBEORI01",
     "en": "EORI Team HMRC",
     "cy": "Tîm EORI CThEF"
-  },
-  {
-    "code": "GBREX001",
-    "en": "Dorchester House",
-    "cy": "Dorchester House"
-  },
-  {
-    "code": "GBREX002",
-    "en": "Peter Bennett House",
-    "cy": "Peter Bennett House"
   },
   {
     "code": "GBSOU001",
