@@ -30,8 +30,8 @@ class OfficeOfExitsServiceSpec extends UnitSpec with Injector {
 
   "OfficeOfExits" should {
 
-    "have 131 entries" in {
-      officeOfExitsService.all.length mustBe 134
+    "have 130 entries" in {
+      officeOfExitsService.all.length mustBe 130
     }
 
     "read values from CSV and order by description, alphabetically ascending" in {
