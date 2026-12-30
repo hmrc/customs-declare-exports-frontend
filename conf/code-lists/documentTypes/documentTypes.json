@@ -1,208 +1,217 @@
 [
-    {
-       "en": "Commercial Invoice",
-       "cy": "Anfoneb Fasnachol",
-       "code": "380"
-    },
-    {
-       "en": "Proforma Invoice",
-       "cy": "Anfoneb Profforma",
-       "code": "325"
-    },
-    {
-       "en": "Packing List",
-       "cy": "Rhestr Bacio",
-       "code": "271"
-    },
-
-    {
-       "en": "House Waybill",
-       "cy": "Bil Teithrestr a gyhoeddir gan y cwmni anfon nwyddau",
-       "code": "703"
-    },
-    {
-       "en": "Air Waybill",
-       "cy": "Bil Teithrestr Awyr",
-       "code": "740"
-    },
-    {
-       "en": "Master Air Waybill",
-       "cy": "Y Prif Fil Teithrestr Awyr",
-       "code": "741"
-    },
-    {
-       "en": "Cargo Manifest",
-       "cy": "Maniffest y Cargo",
-       "code": "785"
-    },
-    {
-       "en": "Other",
-       "cy": "Arall",
-       "code": "ZZZ"
-    },
-    {
-       "en": "Container List",
-       "cy": "Rhestr Cynhwysyddion",
-       "code": "235"
-    },
-    {
-       "en": "Delivery Note",
-       "cy": "Nodyn Dosbarthu",
-       "code": "270"
-    },
-    {
-       "en": "Temporary Storage Declaration",
-       "cy": "Datganiad Storio Dros Dro",
-       "code": "337"
-    },
-    {
-       "en": "Entry Summary Declaration (ENS)",
-       "cy": "Datganiad Cryno wrth Gyrraedd (ENS)",
-       "code": "355"
-    },
-    {
-       "en": "Master Bill of Lading",
-       "cy": "Y Prif Fil Llwytho",
-       "code": "704"
-    },
-    {
-       "en": "Bill of Lading",
-       "cy": "Bil Llwytho",
-       "code": "705"
-    },
-    {
-       "en": "House Bill of Lading",
-       "cy": "Bil Llwytho a gyhoeddir gan y cwmni anfon nwyddau",
-       "code": "714"
-    },
-    {
-       "en": "Rail Consignment Note",
-       "cy": "Nodyn Llwyth ar y Rheilffyrdd",
-       "code": "720"
-    },
-    {
-       "en": "Road list SMGS",
-       "cy": "Rhestr ar y ffordd – SMGS",
-       "code": "722"
-    },
-    {
-       "en": "Road Consignment Note",
-       "cy": "Nodyn Llwyth ar y Ffordd",
-       "code": "730"
-    },
-    {
-       "en": "Despatch Note (Post Parcels)",
-       "cy": "Nodyn Anfon (Postio Parseli)",
-       "code": "750"
-    },
-    {
-       "en": "Multimodal/Combined Transport Document",
-       "cy": "Dogfen Gludiant Gyfunol/Aml-ddull",
-       "code": "760"
-    },
-    {
-       "en": "Bordereau",
-       "cy": "Bordereau",
-       "code": "787"
-    },
-    {
-       "en": "Union/Common Transit Declaration - Mixed Consignments (T)",
-       "cy": "Datganiad Cludo yn yr Undeb/Cyffredin – Llwythi Cymysg (T)",
-       "code": "820"
-    },
-    {
-       "en": "External Union/Common Transit Declaration (T1)",
-       "cy": "Datganiad Cludo y Tu Allan i’r Undeb/Cyffredin (T1)",
-       "code": "821"
-    },
-    {
-       "en": "Internal Union/Common Transit Declaration (T2)",
-       "cy": "Datganiad Cludo y Tu Mewn i’r Undeb/Cyffredin (T2)",
-       "code": "822"
-    },
-    {
-       "en": "Proof of the Customs Status of Union Goods T2L",
-       "cy": "Tystiolaeth o Statws Tollau Nwyddau’r Undeb T2L",
-       "code": "825"
-    },
-    {
-       "en": "TIR Carnet",
-       "cy": "Carnet TIR",
-       "code": "952"
-    },
-    {
-       "en": "ATA Carnet",
-       "cy": "Carnet ATA",
-       "code": "955"
-    },
-    {
-       "en": "Reference/Date of Entry in the Declarant’s Records (EIDR)*",
-       "cy": "Cyfeirnod/Dyddiad Cofnodi yng Nghofnodion y Datganydd (EIDR)*",
-       "code": "CLE"
-    },
-    {
-       "en": "Information Sheet INF3",
-       "cy": "Taflen Wybodaeth INF3",
-       "code": "IF3"
-    },
-    {
-       "en": "Cargo Manifest - Simplified Procedure",
-       "cy": "Maniffest y Cargo – Gweithdrefn Symlach",
-       "code": "MNS"
-    },
-    {
-       "en": "Declaration/Notification MRN (including reference no. of any EAD)",
-       "cy": "Datganiad/Hysbysiad MRC (gan gynnwys cyfeirnod unrhyw EAD)",
-       "code": "MRN"
-    },
-    {
-       "en": "Internal Union Transit Declaration - Article 227 of the Code",
-       "cy": "Datganiad Cludo y Tu Mewn i’r Undeb – Erthygl 227 o’r Cod",
-       "code": "T2F"
-    },
-    {
-       "en": "Proof of the Customs Status of Union Goods T2LF",
-       "cy": "Tystiolaeth o Statws Tollau Nwyddau’r Undeb T2LF",
-       "code": "T2G"
-    },
-    {
-       "en": "T2M Proof",
-       "cy": "Tystiolaeth o T2M",
-       "code": "T2M"
-    },
-    {
-       "en": "Simplified Declaration** for Simplified Declaration Procedure (SDP)",
-       "cy": "Datganiad Symlach** ar gyfer Gweithdrefn Datganiadau Symlach (SDP)",
-       "code": "SDE"
-    },
-    {
-       "en": "Customs Supervised Export",
-       "cy": "Allforion Dan Oruchwyliaeth y Tollau",
-       "code": "CSE"
-    },
-    {
-       "en": "Master Unique Consignment Reference (MUCR) (Including any inventory reference where applicable)",
-       "cy": "Prif Gyfeirnod Unigryw y Llwyth (MUCR) (Gan gynnwys unrhyw gyfeirnod stocrestr, lle bo’n berthnasol)",
-       "code": "MCR"
-    },
-    {
-       "en": "Declaration Unique Consignment Reference Part Number (DUCR Part)",
-       "cy": "Rhan o Gyfeirnod Unigryw y Llwyth ar gyfer Datganiad (Rhan o DUCR)",
-       "code": "DCS"
-    },
-    {
-       "en": "Administrative Accompanying Document",
-       "cy": "Dogfen Ategol Weinyddol",
-       "code": "AAD"
-    },
-    {
-       "en": "Memorandum of Understanding (approved exporters only)",
-       "cy": "Memorandwm Cyd-ddealltwriaeth (allforwyr sydd wedi’u cymeradwyo yn unig)",
-       "code": "MOU"
-    },
-    {
-       "en": "Carnet de Passages en Douane (CPD)",
-       "cy": "Carnet de Passages en Douane (CPD)",
-       "code": "CPD"
-    }
+  {
+    "code": "235",
+    "en": "Container List",
+    "cy": "Rhestr Cynhwysyddion"
+  },
+  {
+    "code": "270",
+    "en": "Delivery Note",
+    "cy": "Nodyn Dosbarthu"
+  },
+  {
+    "code": "271",
+    "en": "Packing List",
+    "cy": "Rhestr Bacio"
+  },
+  {
+    "code": "325",
+    "en": "Proforma Invoice",
+    "cy": "Anfoneb Profforma"
+  },
+  {
+    "code": "337",
+    "en": "Temporary Storage Declaration",
+    "cy": "Datganiad Storio Dros Dro"
+  },
+  {
+    "code": "355",
+    "en": "Entry Summary Declaration (ENS)",
+    "cy": "Datganiad Cryno wrth Gyrraedd (ENS)"
+  },
+  {
+    "code": "356",
+    "en": "Exit Summary Declaration MRN",
+    "cy": "MRN y Datganiad Cryno wrth Ymadael"
+  },
+  {
+    "code": "380",
+    "en": "Commercial Invoice",
+    "cy": "Anfoneb Fasnachol"
+  },
+  {
+    "code": "703",
+    "en": "House Waybill",
+    "cy": "Bil Teithrestr a gyhoeddir gan y cwmni anfon nwyddau"
+  },
+  {
+    "code": "704",
+    "en": "Master Bill of Lading",
+    "cy": "Y Prif Fil Llwytho"
+  },
+  {
+    "code": "705",
+    "en": "Bill of Lading",
+    "cy": "Bil Llwytho"
+  },
+  {
+    "code": "714",
+    "en": "House Bill of Lading",
+    "cy": "Bil Llwytho a gyhoeddir gan y cwmni anfon nwyddau"
+  },
+  {
+    "code": "720",
+    "en": "Rail Consignment Note",
+    "cy": "Nodyn Llwyth ar y Rheilffyrdd"
+  },
+  {
+    "code": "722",
+    "en": "Road list SMGS",
+    "cy": "Rhestr ar y ffordd – SMGS"
+  },
+  {
+    "code": "730",
+    "en": "Road Consignment Note",
+    "cy": "Nodyn Llwyth ar y Ffordd"
+  },
+  {
+    "code": "740",
+    "en": "Air Waybill",
+    "cy": "Bil Teithrestr Awyr"
+  },
+  {
+    "code": "741",
+    "en": "Master Air Waybill",
+    "cy": "Y Prif Fil Teithrestr Awyr"
+  },
+  {
+    "code": "750",
+    "en": "Despatch Note (Post Parcels)",
+    "cy": "Nodyn Anfon (Postio Parseli)"
+  },
+  {
+    "code": "760",
+    "en": "Multimodal/Combined Transport Document",
+    "cy": "Dogfen Gludiant Gyfunol/Aml-ddull"
+  },
+  {
+    "code": "785",
+    "en": "Cargo Manifest",
+    "cy": "Maniffest y Cargo"
+  },
+  {
+    "code": "787",
+    "en": "Bordereau",
+    "cy": "Bordereau"
+  },
+  {
+    "code": "820",
+    "en": "Union/Common Transit Declaration — Mixed Consignments (T)",
+    "cy": "Datganiad Cludo yn yr Undeb/Cyffredin – Llwythi Cymysg (T)"
+  },
+  {
+    "code": "821",
+    "en": "External Union/Common Transit Declaration (T1)",
+    "cy": "Datganiad Cludo y Tu Allan i’r Undeb/Cyffredin (T1)"
+  },
+  {
+    "code": "822",
+    "en": "Internal Union/Common Transit Declaration (T2)",
+    "cy": "Datganiad Cludo y Tu Mewn i’r Undeb/Cyffredin (T2)"
+  },
+  {
+    "code": "825",
+    "en": "Proof of the Customs Status of Union Goods T2L",
+    "cy": "Tystiolaeth o Statws Tollau Nwyddau’r Undeb T2L"
+  },
+  {
+    "code": "952",
+    "en": "TIR Carnet",
+    "cy": "Carnet TIR"
+  },
+  {
+    "code": "955",
+    "en": "ATA Carnet",
+    "cy": "Carnet ATA"
+  },
+  {
+    "code": "AAD",
+    "en": "Administrative Accompanying Document",
+    "cy": "Dogfen Ategol Weinyddol"
+  },
+  {
+    "code": "CLE",
+    "en": "Reference/Date of Entry in the Declarant’s Records (EIDR)",
+    "cy": "Cyfeirnod/Dyddiad Cofnodi yng Nghofnodion y Datganydd (EIDR)"
+  },
+  {
+    "code": "CPD",
+    "en": "Carnet de Passages en Douane (CPD) ",
+    "cy": "Carnet de Passages en Douane (CPD)"
+  },
+  {
+    "code": "CSE",
+    "en": "Customs Supervised Export",
+    "cy": "Allforion Dan Oruchwyliaeth y Tollau"
+  },
+  {
+    "code": "DCR",
+    "en": "Declaration Unique Consignment Reference (DUCR)",
+    "cy": "Cyfeirnod Unigryw y Llwyth ar gyfer Datganiad (DUCR)"
+  },
+  {
+    "code": "DCS",
+    "en": "Declaration Unique Consignment Reference Part Number (DUCR Part)",
+    "cy": "Rhan o Gyfeirnod Unigryw y Llwyth ar gyfer Datganiad (Rhan o DUCR)"
+  },
+  {
+    "code": "IF3",
+    "en": "Information Sheet INF3",
+    "cy": "Taflen Wybodaeth INF3"
+  },
+  {
+    "code": "MCR",
+    "en": "Master Unique Consignment Reference (MUCR) (Including any inventory reference where applicable)",
+    "cy": "Prif Gyfeirnod Unigryw y Llwyth (MUCR) (Gan gynnwys unrhyw gyfeirnod stocrestr, lle bo’n berthnasol)"
+  },
+  {
+    "code": "MNS",
+    "en": "Cargo Manifest — Simplified Procedure",
+    "cy": "Maniffest y Cargo – Gweithdrefn Symlach"
+  },
+  {
+    "code": "MOU",
+    "en": "Memorandum of Understanding (approved exporters only)",
+    "cy": "Memorandwm Cyd-ddealltwriaeth (allforwyr sydd wedi’u cymeradwyo yn unig)"
+  },
+  {
+    "code": "MRN",
+    "en": "Declaration/Notification MRN (including reference no. of any EAD)",
+    "cy": "Datganiad/Hysbysiad MRC (gan gynnwys cyfeirnod unrhyw EAD)"
+  },
+  {
+    "code": "SDE",
+    "en": "Simplified Declaration for Simplified Declaration Procedure (SDP)",
+    "cy": "Datganiad Symlach ar gyfer Gweithdrefn Datganiadau Symlach (SDP)"
+  },
+  {
+    "code": "T2F",
+    "en": "Internal Union Transit Declaration — Article 227 of the Code",
+    "cy": "Datganiad Cludo y Tu Mewn i’r Undeb – Erthygl 227 o’r Cod"
+  },
+  {
+    "code": "T2G",
+    "en": "Proof of the Customs Status of Union Goods T2LF",
+    "cy": "Tystiolaeth o Statws Tollau Nwyddau’r Undeb T2LF"
+  },
+  {
+    "code": "T2M",
+    "en": "T2M Proof",
+    "cy": "Tystiolaeth o T2M"
+  },
+  {
+    "code": "ZZZ",
+    "en": "Other",
+    "cy": "Arall"
+  }
 ]
