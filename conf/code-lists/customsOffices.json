@@ -10,11 +10,6 @@
     "cy": "Avonmouth, Custom House"
   },
   {
-    "code": "GBBTH001",
-    "en": "Bathgate, Pyramids Business Centre",
-    "cy": "Pyramids, Business Centre, Bathgate"
-  },
-  {
     "code": "GBBEL002",
     "en": "Belfast, Carne House",
     "cy": "Belfast, Carne House"
@@ -26,8 +21,8 @@
   },
   {
     "code": "GBBEL004",
-    "en": "Belfast, Erskine House (NIRU)",
-    "cy": "Belfast, Erskine House (NIRU)"
+    "en": "Belfast, Erskine House (NIRU and BIRDS)",
+    "cy": "Belfast, Erskine House (NIRU a BIRDS)"
   },
   {
     "code": "GBBHM001",
@@ -65,11 +60,6 @@
     "cy": "Bradford, Centenary Court"
   },
   {
-    "code": "GBRIH001",
-    "en": "Brierley Hill, Merry Hill Contact Centre",
-    "cy": "Brierley Hill, Merry Hill Contact Centre"
-  },
-  {
     "code": "GBBRS001",
     "en": "Bristol, 101 Victoria Street",
     "cy": "Bryste, 101 Victoria Street"
@@ -85,9 +75,9 @@
     "cy": "Bryste, The Crescent Centre"
   },
   {
-    "code": "GBCNB001",
-    "en": "Canterbury, Charter House (re Sun Alliance House)",
-    "cy": "Caergaint, Charter House (re Sun Alliance House)"
+    "code": "GBBTH001",
+    "en": "Bathgate, Pyramids Business Centre",
+    "cy": "Pyramids, Business Centre, Bathgate"
   },
   {
     "code": "GBCDF001",
@@ -100,9 +90,14 @@
     "cy": "Caerdydd, Tŷ Glas"
   },
   {
-    "code": "GBCVT001",
-    "en": "Coventry, Sherbourne House",
-    "cy": "Coventry, Sherbourne House"
+    "code": "GBCLD001",
+    "en": "Cumbernauld, Accounts Office",
+    "cy": "Cumbernauld, Swyddfa Cyfrifon CThEF"
+  },
+  {
+    "code": "GBCNB001",
+    "en": "Canterbury, Charter House (re Sun Alliance House)",
+    "cy": "Caergaint, Charter House (re Sun Alliance House)"
   },
   {
     "code": "GBCRG001",
@@ -115,14 +110,9 @@
     "cy": "Croydon, 1 Ruskin Square"
   },
   {
-    "code": "GBCLD001",
-    "en": "Cumbernauld, Accounts Office",
-    "cy": "Cumbernauld, Swyddfa Cyfrifon CThEF"
-  },
-  {
-    "code": "GBDVR001",
-    "en": "Dover, Priory Court",
-    "cy": "Dover, Priory Court"
+    "code": "GBCVT001",
+    "en": "Coventry, Sherbourne House",
+    "cy": "Coventry, Sherbourne House"
   },
   {
     "code": "GBDUN002",
@@ -130,14 +120,9 @@
     "cy": "Dundee, Sidlaw House"
   },
   {
-    "code": "GBEKB001",
-    "en": "East Kilbride, Plaza Tower",
-    "cy": "Dwyrain Kilbride, Plaza Tower"
-  },
-  {
-    "code": "GBEKB002",
-    "en": "East Kilbride, Queensway House",
-    "cy": "Dwyrain Kilbride, Queensway House"
+    "code": "GBDVR001",
+    "en": "Dover, Priory Court",
+    "cy": "Dover, Priory Court"
   },
   {
     "code": "GBEDI001",
@@ -155,6 +140,16 @@
     "cy": "Caeredin, Meldrum House"
   },
   {
+    "code": "GBEKB001",
+    "en": "East Kilbride, Plaza Tower",
+    "cy": "Dwyrain Kilbride, Plaza Tower"
+  },
+  {
+    "code": "GBEKB002",
+    "en": "East Kilbride, Queensway House",
+    "cy": "Dwyrain Kilbride, Queensway House"
+  },
+  {
     "code": "GBERI001",
     "en": "Erith, Chaucer House",
     "cy": "Erith, Chaucer House"
@@ -163,11 +158,6 @@
     "code": "GBEXE001",
     "en": "Exeter, Longbrook House",
     "cy": "Caerwysg, Longbrook House"
-  },
-  {
-    "code": "GBGTC001",
-    "en": "Gartcosh, Scottish Crime Campus",
-    "cy": "Gartcosh, Campws Trosedd yr Alban"
   },
   {
     "code": "GBGLW001",
@@ -183,6 +173,11 @@
     "code": "GBGSY001",
     "en": "Grimsby, Imperial House",
     "cy": "Grimsby, Imperial House"
+  },
+  {
+    "code": "GBGTC001",
+    "en": "Gartcosh, Scottish Crime Campus",
+    "cy": "Gartcosh, Campws Trosedd yr Alban"
   },
   {
     "code": "GBHUL001",
@@ -225,14 +220,19 @@
     "cy": "Leeds, Windsor House"
   },
   {
+    "code": "GBLCN001",
+    "en": "Lincoln, Lawress Hall",
+    "cy": "Lincoln, Lawress Hall"
+  },
+  {
     "code": "GBLCS001",
     "en": "Leicester, Saxon House",
     "cy": "Caerlŷr, Saxon House"
   },
   {
-    "code": "GBLCN001",
-    "en": "Lincoln, Lawress Hall",
-    "cy": "Lincoln, Lawress Hall"
+    "code": "GBLDY001",
+    "en": "Londonderry, Foyle House",
+    "cy": "Londonderry, Foyle House"
   },
   {
     "code": "GBLIV001",
@@ -241,18 +241,8 @@
   },
   {
     "code": "GBLIV002",
-    "en": "Liverpool, Imperial Court",
-    "cy": "Lerpwl, Imperial Court"
-  },
-  {
-    "code": "GBLIV003",
-    "en": "Liverpool, Regian House",
-    "cy": "Lerpwl, Regian House"
-  },
-  {
-    "code": "GBTON001",
-    "en": "Livingston, Barbara Ritchie House",
-    "cy": "Livingston, Barbara Ritchie House"
+    "en": "Liverpool, India Buildings (Freeport Authorisations Team)",
+    "cy": "Lerpwl, India Buildings (Tîm Awdurdodiadau Porthladd Rhydd)"
   },
   {
     "code": "GBLON001",
@@ -283,11 +273,6 @@
     "code": "GBLON007",
     "en": "London, Euston Tower",
     "cy": "Llundain, Euston Tower"
-  },
-  {
-    "code": "GBLDY001",
-    "en": "Londonderry, Foyle House",
-    "cy": "Londonderry, Foyle House"
   },
   {
     "code": "GBLUT001",
@@ -355,11 +340,6 @@
     "cy": "Peterborough, Churchgate"
   },
   {
-    "code": "GBPTE001",
-    "en": "Peterlee, Emerald Court",
-    "cy": "Peterlee, Emerald Court"
-  },
-  {
     "code": "GBPME001",
     "en": "Portsmouth, Lynx House",
     "cy": "Portsmouth, Lynx House"
@@ -385,6 +365,11 @@
     "cy": "Preston, Unicentre"
   },
   {
+    "code": "GBPTE001",
+    "en": "Peterlee, Emerald Court",
+    "cy": "Peterlee, Emerald Court"
+  },
+  {
     "code": "GBRDN001",
     "en": "Reading, Sapphire Plaza",
     "cy": "Reading, Sapphire Plaza"
@@ -395,9 +380,19 @@
     "cy": "Redhill, Warwick House"
   },
   {
+    "code": "GBRIH001",
+    "en": "Brierley Hill, Merry Hill Contact Centre",
+    "cy": "Brierley Hill, Merry Hill Contact Centre"
+  },
+  {
+    "code": "GBSAA001",
+    "en": "Southend on Sea, Alexander House",
+    "cy": "Southend on Sea, Alexander House"
+  },
+  {
     "code": "GBSFY001",
-    "en": "Salford, Ralli Quays (NTAS)",
-    "cy": "Salford, Ralli Quays (NTAS)"
+    "en": "Salford, Ralli Quays (NTAS, including Transit Simplifications)",
+    "cy": "Salford, Ralli Quays (NTAS, gan gynnwys Symleiddiadau Cludo)"
   },
   {
     "code": "GBSFY002",
@@ -420,11 +415,6 @@
     "cy": "Solihull, Sapphire East"
   },
   {
-    "code": "GBSAA001",
-    "en": "Southend on Sea, Alexander House",
-    "cy": "Southend on Sea, Alexander House"
-  },
-  {
     "code": "GBSTT001",
     "en": "Stockton-on-Tees, George Stephenson House",
     "cy": "Stockton-on-Tees, George Stephenson House"
@@ -445,14 +435,9 @@
     "cy": "Telford, Plaza 2 - Floor 2"
   },
   {
-    "code": "GBWRN001",
-    "en": "Warrington, Mersey Bank House",
-    "cy": "Warrington, Mersey Bank House"
-  },
-  {
-    "code": "GBWNN001",
-    "en": "Washington, Waterview Park",
-    "cy": "Washington, Waterview Park"
+    "code": "GBTON001",
+    "en": "Livingston, Barbara Ritchie House",
+    "cy": "Livingston, Barbara Ritchie House"
   },
   {
     "code": "GBWAF001",
@@ -460,9 +445,9 @@
     "cy": "Watford, Cambridge House"
   },
   {
-    "code": "GBWOV001",
-    "en": "Wolverhampton, Crown House",
-    "cy": "Wolverhampton, Crown House"
+    "code": "GBWNN001",
+    "en": "Washington, Waterview Park",
+    "cy": "Washington, Waterview Park"
   },
   {
     "code": "GBWOT001",
@@ -475,8 +460,23 @@
     "cy": "Worthing, HMRC Barrington Road"
   },
   {
+    "code": "GBWOV001",
+    "en": "Wolverhampton, Crown House",
+    "cy": "Wolverhampton, Crown House"
+  },
+  {
+    "code": "GBWRN001",
+    "en": "Warrington, Mersey Bank House",
+    "cy": "Warrington, Mersey Bank House"
+  },
+  {
     "code": "GBWXH001",
     "en": "Wrexham, Plas Gororau",
     "cy": "Wrecsam, Plas Gororau"
+  },
+  {
+    "code": "IMDGS001",
+    "en": "Douglas, Custom House, Isle of Man",
+    "cy": "Douglas, Custom House, Isle of Man"
   }
 ]
