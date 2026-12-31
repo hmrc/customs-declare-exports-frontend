@@ -31,7 +31,7 @@ class GoodsLocationCodesServiceSpec extends UnitSpec with Injector {
   "GoodsLocationCodes" should {
 
     "have all entries" in {
-      goodsLocationCodesService.all.length mustBe 1741
+      goodsLocationCodesService.all.length mustBe 1737
       goodsLocationCodesService.all.head mustBe GoodsLocationCode(
         "GBAUSLSSTNTCL1",
         "3TC Logistics Limited / Unit 1, The Ferns, Common Road, Whiteparish, Wiltshire. SP5 2RD"
@@ -51,7 +51,7 @@ class GoodsLocationCodesServiceSpec extends UnitSpec with Injector {
         goodsLocationCodesService.airportsCodes.head mustBe GoodsLocationCode("GBAUDYCABZDYC", "Aberdeen Airport - Dyce")
       }
       "coa airports" in {
-        goodsLocationCodesService.coaAirportsCodes.length mustBe 113
+        goodsLocationCodesService.coaAirportsCodes.length mustBe 109
         goodsLocationCodesService.coaAirportsCodes.head mustBe GoodsLocationCode("GBCUSAWLSASAW", "Audley End Airfield – Saffron Walden")
       }
       "maritime" in {
