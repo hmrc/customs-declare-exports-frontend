@@ -30,7 +30,7 @@ class CustomsOfficesSpec extends UnitSpec with Injector {
 
   "SupervisingCustomsOffice" should {
 
-    "have 143 entries" in {
+    "have 96 entries" in {
       customsOfficesService.all.length mustBe 96
     }
 
